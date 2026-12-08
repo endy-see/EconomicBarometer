@@ -1,0 +1,302 @@
+"""Automated tests for Finance Fabric backend, LLM config loading, and APIs."""
+
+from __future__ import annotations
+
+import json
+import sys
+import tempfile
+import threading
+import unittest
+from pathlib import Path
+from urllib import error as urllib_error
+from urllib import request as urllib_request
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from llm_client import LlmConfig, load_llm_config
+from server import create_server
+
+
+class TestLlmConfig(unittest.TestCase):
+    def test_inherits_knowledge_fabric_env_and_respects_local_override(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            app_dir = base / "MyInvestigation"
+            kf_dir = base / "Hackathon-KnowledgeFabric"
+            app_dir.mkdir()
+            kf_dir.mkdir()
+
+            (kf_dir / ".env").write_text(
+                "\n".join([
+                    "PORT=4173",
+                    "LLM_API_URL=https://example.ai.azure.com/openai/v1/chat/completions",
+                    "LLM_API_KEY=test-kf-key",
+                    "LLM_AUTH_MODE=api-key",
+                    "LLM_MODEL=gpt-test-kf",
+                ]),
+                encoding="utf-8",
+            )
+            cfg = load_llm_config(app_dir, env={})
+            self.assertTrue(cfg.configured)
+            self.assertEqual(cfg.model, "gpt-test-kf")
+            self.assertEqual(cfg.auth_mode, "api-key")
+            self.assertIn("KnowledgeFabric-.env", cfg.source)
+
+            # Local override takes precedence over Knowledge Fabric
+            (app_dir / ".env").write_text("LLM_MODEL=local-override-model\n", encoding="utf-8")
+            cfg2 = load_llm_config(app_dir, env={})
+            self.assertEqual(cfg2.model, "local-override-model")
+            self.assertEqual(cfg2.key, "test-kf-key")
+
+
+class TestFinanceServer(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.portfolio_path = Path(self.tmp.name) / "portfolio.json"
+        mock_cfg = LlmConfig(
+            key="mock-key",
+            model="mock-model",
+            url="https://example.com/v1/chat/completions",
+            auth_mode="bearer",
+            configured=True,
+            source="test",
+        )
+        self.server = create_server(
+            root=ROOT,
+            port=0,
+            llm_config=mock_cfg,
+            portfolio_path=self.portfolio_path,
+            llm_analyzer=lambda detail, cfg: {"content": f"已分析：{detail['title']}", "model": cfg.model},
+            llm_chatter=lambda detail, q, h, cfg: {"content": f"关于{detail['title']}的回复：{q}", "model": cfg.model},
+            allow_network=False,
+        )
+        self.port = self.server.server_address[1]
+        self.base_url = f"http://127.0.0.1:{self.port}"
+        self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
+        self.thread.start()
+
+    def tearDown(self) -> None:
+        self.server.shutdown()
+        self.server.server_close()
+        self.tmp.cleanup()
+
+    def _request(self, method: str, path: str, body: dict | None = None):
+        data = json.dumps(body).encode("utf-8") if body is not None else None
+        headers = {"Content-Type": "application/json"} if data is not None else {}
+        req = urllib_request.Request(f"{self.base_url}{path}", data=data, headers=headers, method=method)
+        with urllib_request.urlopen(req, timeout=5) as resp:
+            return resp.status, json.loads(resp.read().decode("utf-8"))
+
+    def test_health_and_catalog_and_all_domains_details(self) -> None:
+        status, health = self._request("GET", "/api/health")
+        self.assertEqual(status, 200)
+        self.assertTrue(health["configured"])
+        self.assertEqual(health["model"], "mock-model")
+
+        status, catalog = self._request("GET", "/api/catalog")
+        self.assertEqual(status, 200)
+        domain_ids = [d["id"] for d in catalog["domains"]]
+        self.assertEqual(domain_ids, ["macro", "micro", "books", "mine"])
+
+        books_domain = catalog["domains"][2]
+        self.assertEqual(books_domain["label"], "读书")
+        self.assertEqual([c["id"] for c in books_domain["categories"]], ["invest", "business", "history", "other"])
+        self.assertEqual([c["label"] for c in books_domain["categories"]], ["投资", "商业", "格局和历史", "其他"])
+
+        # Verify 六个维度分析市场 is row 1, 中证全指 000985 is row 2, 中证全指全收益 H00985 is row 3
+        macro_indices = catalog["domains"][0]["categories"][0]["items"]
+        self.assertEqual(macro_indices[0]["id"], "six-dimensions-market")
+        self.assertEqual(macro_indices[0]["name"], "六个维度分析市场")
+        self.assertEqual(macro_indices[1]["id"], "csi-all-share")
+        self.assertEqual(macro_indices[1]["code"], "000985.CSI")
+        self.assertEqual(macro_indices[1]["name"], "中证全指")
+        self.assertEqual(macro_indices[2]["id"], "csi-all-share-tri")
+        self.assertEqual(macro_indices[2]["code"], "H00985.CSI")
+        self.assertEqual(macro_indices[2]["name"], "中证全指全收益")
+
+        st, six_dim = self._request("GET", "/api/detail?domain=macro&category=indices&id=six-dimensions-market")
+        self.assertEqual(st, 200)
+        self.assertTrue(six_dim["isSixDimensions"])
+        self.assertEqual(len(six_dim["conclusion"]["radarAxes"]), 6)
+        self.assertEqual(len(six_dim["dimensions"]), 6)
+        for dim in six_dim["dimensions"]:
+            self.assertTrue(dim["commentary"])
+            self.assertTrue(dim["metrics"])
+
+        st, csi_detail = self._request("GET", "/api/detail?domain=macro&category=indices&id=csi-all-share&range=ALL&freq=week")
+        self.assertEqual(st, 200)
+        self.assertTrue(csi_detail["isWindBoard"])
+        self.assertEqual(csi_detail["chart"]["type"], "kline-expma-channel")
+        self.assertEqual(len(csi_detail["chart"]["expma"]), 8)
+        self.assertIn("windBoard", csi_detail)
+        self.assertEqual(len(csi_detail["windBoard"]["earningsForecast"]["years"]), 6)
+
+        st, tri_detail = self._request("GET", "/api/detail?domain=macro&category=indices&id=csi-all-share-tri&range=ALL&freq=week")
+        self.assertEqual(st, 200)
+        self.assertTrue(tri_detail["isWindBoard"])
+        self.assertEqual(tri_detail["code"], "H00985.CSI")
+        self.assertEqual(len(tri_detail["chart"]["expma"]), 8)
+        self.assertIn("returnComparison", tri_detail)
+        self.assertEqual(len(tri_detail["returnComparison"]["rows"]), 3)
+        self.assertEqual(len(tri_detail["returnComparison"]["rows"][0]["annualized"]), 10)
+        self.assertEqual(len(tri_detail["returnComparison"]["rows"][0]["cumulative"]), 10)
+
+        # Verify POST /api/refresh updates all data sources cleanly
+        st, refreshed = self._request("POST", "/api/refresh", {})
+        self.assertEqual(st, 200)
+        self.assertTrue(refreshed["ok"])
+        self.assertIn("asOfDate", refreshed)
+        self.assertIn("latestTradingDate", refreshed)
+
+        # Verify every single category's first item resolves cleanly
+        for domain in catalog["domains"]:
+            for cat in domain["categories"]:
+                self.assertTrue(cat["items"], f"Empty items for {domain['id']}/{cat['id']}")
+                first = cat["items"][0]
+                st, detail = self._request(
+                    "GET",
+                    f"/api/detail?domain={domain['id']}&category={cat['id']}&id={first['id']}&range=3M",
+                )
+                self.assertEqual(st, 200)
+                self.assertEqual(detail["id"], first["id"])
+                self.assertTrue("chart" in detail or detail.get("isSixDimensions") or detail.get("isBookDetail") or detail.get("isPaperDetail") or detail.get("isMacroStrategy"))
+                self.assertIn("kpis", detail)
+
+    def test_portfolio_crud_and_ai_endpoints(self) -> None:
+        # Add a custom stock holding
+        status, res = self._request(
+            "POST",
+            "/api/portfolio",
+            {
+                "kind": "stocks",
+                "code": "601318.SH",
+                "name": "中国平安",
+                "sector": "非银金融",
+                "shares": 500,
+                "cost": 48.5,
+                "current": 54.2,
+                "dailyChangePct": 1.15,
+                "notes": "测试持仓",
+            },
+        )
+        self.assertEqual(status, 200)
+        saved_id = res["saved"]["id"]
+
+        # Fetch its detail
+        status, detail = self._request("GET", f"/api/detail?domain=mine&category=stocks&id={saved_id}&range=1M")
+        self.assertEqual(status, 200)
+        self.assertEqual(detail["title"], "中国平安")
+        self.assertEqual(detail["chart"]["markLineValue"], 48.5)
+
+        # AI analyze & chat
+        status, analysis = self._request(
+            "POST",
+            "/api/ai/analyze",
+            {"domain": "mine", "category": "stocks", "id": saved_id, "range": "1M"},
+        )
+        self.assertEqual(status, 200)
+        self.assertIn("中国平安", analysis["analysis"])
+
+        status, chat = self._request(
+            "POST",
+            "/api/ai/chat",
+            {"domain": "mine", "category": "stocks", "id": saved_id, "range": "1M", "question": "风险是什么？", "history": []},
+        )
+        self.assertEqual(status, 200)
+        self.assertIn("风险是什么？", chat["reply"])
+
+        # Delete holding
+        status, deleted = self._request("DELETE", f"/api/portfolio?kind=stocks&id={saved_id}")
+        self.assertEqual(status, 200)
+        self.assertTrue(deleted["deleted"])
+
+    def test_stock_freq_and_tencent_00700(self) -> None:
+        for freq, rng in (("day", "3M"), ("week", "3Y"), ("month", "ALL")):
+            status, detail = self._request(
+                "GET",
+                f"/api/detail?domain=mine&category=stocks&id=stk-00700&range={rng}&freq={freq}",
+            )
+            self.assertEqual(status, 200)
+            self.assertEqual(detail["code"], "00700.HK")
+            self.assertEqual(detail["title"], "腾讯控股")
+            self.assertEqual(detail["freq"], freq)
+            self.assertTrue(detail["supportsFreq"])
+            self.assertTrue(detail["supportsLongRange"])
+            self.assertEqual(detail["chart"]["unit"], "港元")
+            self.assertTrue(detail["chart"]["dates"])
+            self.assertEqual(detail["holding"]["shares"], 200)
+            self.assertAlmostEqual(detail["holding"]["costPrice"], 397.1, places=2)
+            markers = detail["chart"].get("tradeMarkers") or []
+            self.assertEqual(len(markers), 2, f"Expected 2 trade markers for {freq}/{rng}, got {markers}")
+            self.assertEqual([m["tradeDate"] for m in markers], ["2026-10-08", "2026-11-17"])
+            self.assertEqual([m["price"] for m in markers], [417.2, 377.0])
+
+    def test_functional_medicine_tab_and_paper_detail(self) -> None:
+        status, catalog = self._request("GET", "/api/catalog")
+        self.assertEqual(status, 200)
+        mine = next(d for d in catalog["domains"] if d["id"] == "mine")
+        cat_ids = [c["id"] for c in mine["categories"]]
+        self.assertEqual(cat_ids, ["stocks", "funds", "overview", "functional-medicine"])
+        fm_cat = mine["categories"][-1]
+        self.assertEqual(fm_cat["label"], "功能医学")
+        self.assertEqual([g["label"] for g in fm_cat["subGroups"]], ["孕期", "幼儿", "成人"])
+        for g in fm_cat["subGroups"]:
+            group_items = [it for it in fm_cat["items"] if it.get("subGroup") == g["id"]]
+            self.assertTrue(group_items, f"Expected papers in subGroup {g['id']}")
+            st, detail = self._request(
+                "GET",
+                f"/api/detail?domain=mine&category=functional-medicine&id={group_items[0]['id']}",
+            )
+            self.assertEqual(st, 200)
+            self.assertTrue(detail["isPaperDetail"])
+            self.assertIn("papers", detail["paper"]["localXmlPath"])
+
+    def test_macro_strategy_first_item_and_month_replay(self) -> None:
+        status, catalog = self._request("GET", "/api/catalog")
+        self.assertEqual(status, 200)
+        macro = next(d for d in catalog["domains"] if d["id"] == "macro")
+        indicators = next(c for c in macro["categories"] if c["id"] == "indicators")
+        self.assertEqual(indicators["items"][0]["id"], "macro-strategy")
+        self.assertEqual(indicators["items"][0]["name"], "宏观策略")
+
+        st1, d_nov = self._request(
+            "GET",
+            "/api/detail?domain=macro&category=indicators&id=macro-strategy&year=2026&month=11",
+        )
+        self.assertEqual(st1, 200)
+        self.assertTrue(d_nov["isMacroStrategy"])
+        self.assertEqual(d_nov["selector"]["year"], 2026)
+        self.assertEqual(d_nov["selector"]["month"], 11)
+        self.assertEqual(len(d_nov["macro"]["charts"]), 4)
+        self.assertTrue(d_nov["strategy"]["comm_pe"]["dates"])
+        self.assertTrue(d_nov["strategy"]["grow_val"]["dates"])
+        self.assertTrue(d_nov["strategy"]["size_div"]["dates"])
+        style_interp = d_nov["strategy"].get("style_interpretation") or {}
+        self.assertIn("grow_val", style_interp)
+        self.assertIn("size_div", style_interp)
+        self.assertTrue(style_interp["grow_val"]["status"])
+        self.assertTrue(style_interp["size_div"]["status"])
+        self.assertTrue(style_interp.get("cross"))
+        broad_codes = [row["code"] for row in d_nov["strategy"]["broad_snapshot"]]
+        self.assertIn("000510.SH", broad_codes)
+
+        st2, d_prev = self._request(
+            "GET",
+            "/api/detail?domain=macro&category=indicators&id=macro-strategy&year=2025&month=9",
+        )
+        self.assertEqual(st2, 200)
+        self.assertEqual(d_prev["selector"]["year"], 2025)
+        self.assertEqual(d_prev["selector"]["month"], 9)
+        self.assertNotEqual(d_nov["selector"]["nbs_latest_ym"], d_prev["selector"]["nbs_latest_ym"])
+        self.assertLessEqual(d_prev["strategy"]["comm_pe"]["dates"][-1], "2025-09-30")
+
+    def test_blocks_non_whitelisted_files(self) -> None:
+        req = urllib_request.Request(f"{self.base_url}/server.py", method="GET")
+        with self.assertRaises(urllib_error.HTTPError) as ctx:
+            urllib_request.urlopen(req, timeout=5)
+        self.assertEqual(ctx.exception.code, 404)
+
+
+if __name__ == "__main__":
+    unittest.main()

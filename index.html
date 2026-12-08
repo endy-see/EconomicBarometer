@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Finance Fabric financial intelligence workspace" />
+    <title>Finance Fabric</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand-group">
+          <a class="brand" href="#workspace" aria-label="Finance Fabric home">
+            <span class="brand-mark">F</span>
+            <span>Finance Fabric</span>
+          </a>
+          <p class="eyebrow">Financial intelligence workspace</p>
+        </div>
+        <div class="topbar-meta">
+          <button type="button" id="refresh-all-btn" class="refresh-btn" title="刷新所有模块数据至最新日期">
+            <span class="refresh-icon" aria-hidden="true">↻</span>
+            <span class="refresh-label">刷新</span>
+          </button>
+          <span class="meta-pill" id="data-mode-pill">官方数据源 · 已接入</span>
+          <span class="meta-pill llm-pill" id="llm-status-pill" role="status">
+            <span class="pulse" id="llm-pulse"></span>
+            <span id="llm-status-text">检查模型连接…</span>
+          </span>
+        </div>
+      </header>
+
+      <section id="workspace" class="workspace" aria-label="Finance Fabric workspace">
+        <!-- Left Sidebar: 2-layer Tab workspace (mirrored from Knowledge Fabric) -->
+        <aside class="side-column panel" aria-label="金融工作栏">
+          <div id="primary-tabs" class="primary-tabs" role="tablist" aria-label="一级分类"></div>
+          <div id="secondary-tabs" class="secondary-tabs" role="tablist" aria-label="二级分类"></div>
+          <div id="tertiary-tabs" class="tertiary-tabs" role="tablist" aria-label="功能医学子分类" hidden></div>
+
+          <div class="sidebar-toolbar">
+            <input
+              id="nav-search"
+              type="search"
+              placeholder="筛选代码或名称…"
+              aria-label="筛选当前列表"
+            />
+            <button id="add-holding-btn" type="button" class="btn-secondary" hidden>+ 添加持仓</button>
+          </div>
+
+          <div id="nav-list" class="nav-list" role="listbox" aria-label="指标与标的列表"></div>
+        </aside>
+
+        <!-- Draggable Vertical Divider -->
+        <div
+          id="workspace-divider"
+          role="separator"
+          tabindex="0"
+          aria-label="调整左侧工作栏与主展示区宽度"
+          aria-orientation="vertical"
+          aria-valuemin="240"
+          aria-valuemax="560"
+          aria-valuenow="370"
+          title="拖拽调整分栏宽度"
+        ></div>
+
+        <!-- Right Main Stage: Displays chart, metrics, table & AI analysis for selected item -->
+        <article class="main-stage panel" aria-label="主展示区">
+          <div class="stage-scroll" id="stage-scroll">
+            <header class="stage-header">
+              <div class="stage-title-block">
+                <div class="breadcrumb-row">
+                  <span id="stage-breadcrumb" class="source-chip">宏观 / 指数走势</span>
+                  <span id="stage-code" class="code-badge">--</span>
+                  <span id="stage-source-note" class="source-note"></span>
+                </div>
+                <h1 id="stage-title">加载中…</h1>
+                <p id="stage-subtitle" class="stage-subtitle"></p>
+              </div>
+              <div class="stage-actions">
+                <div id="freq-group" class="range-group" role="group" aria-label="K线周期" hidden>
+                  <button type="button" class="freq-btn" data-freq="day">日线</button>
+                  <button type="button" class="freq-btn active" data-freq="week">周线</button>
+                  <button type="button" class="freq-btn" data-freq="month">月线</button>
+                </div>
+                <button type="button" id="log-scale-btn" class="btn-ghost" hidden aria-pressed="true">对数坐标: 开</button>
+                <div id="range-group" class="range-group" role="group" aria-label="时间区间">
+                  <button type="button" class="range-btn" data-range="1M">1M</button>
+                  <button type="button" class="range-btn active" data-range="3M">3M</button>
+                  <button type="button" class="range-btn" data-range="6M">6M</button>
+                  <button type="button" class="range-btn" data-range="1Y">1Y</button>
+                  <button type="button" class="range-btn" data-range="3Y" data-wind-only="true" hidden>3Y</button>
+                  <button type="button" class="range-btn" data-range="5Y" data-wind-only="true" hidden>5Y</button>
+                  <button type="button" class="range-btn" data-range="ALL">ALL</button>
+                </div>
+                <div id="holding-actions" class="holding-actions" hidden>
+                  <button type="button" id="edit-holding-btn" class="btn-ghost">编辑持仓</button>
+                  <button type="button" id="delete-holding-btn" class="btn-danger-ghost">删除</button>
+                </div>
+              </div>
+            </header>
+
+            <section id="kpi-grid" class="kpi-grid" aria-label="核心指标"></section>
+
+            <section id="six-dimensions-view" class="six-dim-view" hidden aria-label="六个维度分析市场"></section>
+
+            <section id="book-detail-view" class="book-detail-view" hidden aria-label="书籍深度导读"></section>
+
+            <section id="paper-detail-view" class="paper-detail-view" hidden aria-label="功能医学论文双栏阅读"></section>
+
+            <section id="macro-strategy-view" class="macro-strategy-view" hidden aria-label="宏观策略月度复盘"></section>
+
+            <section id="chart-section" class="card-block chart-card" aria-label="走势图表">
+              <div class="card-header">
+                <h2 id="chart-title">趋势图</h2>
+                <span id="chart-hint" class="card-meta">悬停查看明细 · 滚轮/底部滑块可缩放</span>
+              </div>
+              <div id="wind-board-grid" class="wind-board-grid">
+                <div class="wind-chart-col">
+                  <div id="expma-strip" class="expma-strip" hidden></div>
+                  <div id="main-chart" class="main-chart"></div>
+                  <div id="amo-readout" class="amo-readout" hidden></div>
+                </div>
+                <aside id="wind-side-panel" class="wind-side-panel" hidden aria-label="指数盘口、关键比率与盈利预测">
+                  <div class="wind-panel-block">
+                    <div class="wind-block-title">
+                      <span>盘口与区间统计</span>
+                      <span id="wind-bar-date" class="card-meta"></span>
+                    </div>
+                    <div id="wind-quote-grid" class="wind-quote-grid"></div>
+                  </div>
+                  <div class="wind-panel-block" id="wind-ratios-block">
+                    <div class="wind-block-title"><span>关键比率</span></div>
+                    <table id="wind-ratios-table" class="wind-mini-table"></table>
+                  </div>
+                  <div class="wind-panel-block" id="wind-valuation-block">
+                    <div class="wind-block-title"><span>估值</span></div>
+                    <table id="wind-valuation-table" class="wind-mini-table"></table>
+                  </div>
+                  <div class="wind-panel-block" id="wind-forecast-block">
+                    <div class="wind-block-title">
+                      <span>盈利预测 · 归母净利润</span>
+                      <span class="card-meta">单位：十亿</span>
+                    </div>
+                    <div id="forecast-chart" class="forecast-chart"></div>
+                  </div>
+                </aside>
+              </div>
+            </section>
+
+            <section id="return-comparison-card" class="card-block" hidden aria-label="指数回报与风险特征">
+              <div class="card-header">
+                <div>
+                  <h2>指数回报与风险特征</h2>
+                  <span id="return-comp-date" class="card-meta">最新交易日：--</span>
+                </div>
+                <div id="return-mode-group" class="range-group" role="group" aria-label="收益计算方式">
+                  <button type="button" class="return-mode-btn active" data-return-mode="annualized">年化</button>
+                  <button type="button" class="return-mode-btn" data-return-mode="cumulative">累计</button>
+                </div>
+              </div>
+              <div class="table-scroll">
+                <table id="return-comp-table" class="detail-table return-comp-table">
+                  <thead id="return-comp-thead"></thead>
+                  <tbody id="return-comp-tbody"></tbody>
+                </table>
+              </div>
+            </section>
+
+            <section id="summary-section" class="card-block summary-card" aria-label="要点与明细">
+              <div class="card-header">
+                <h2>观察要点与数据明细</h2>
+              </div>
+              <p id="stage-summary" class="stage-summary"></p>
+              <ul id="stage-highlights" class="stage-highlights" hidden></ul>
+              <div class="table-scroll">
+                <table id="detail-table" class="detail-table">
+                  <thead id="detail-thead"></thead>
+                  <tbody id="detail-tbody"></tbody>
+                </table>
+              </div>
+            </section>
+
+            <section id="compound-growth-card" class="card-block compound-growth-card" hidden aria-label="中证全指全收益下的复利增长线">
+              <div class="card-header">
+                <div>
+                  <h2>中证全指全收益下的复利增长线</h2>
+                  <span id="compound-growth-meta" class="card-meta">基日 2004-12-31（1000.00 点）至今 · 官方日频精确对齐</span>
+                </div>
+              </div>
+              <div id="compound-growth-chart" class="compound-growth-chart" role="img" aria-label="中证全指全收益与年化复利增长线对比图"></div>
+              <p id="compound-growth-caption" class="compound-growth-caption"></p>
+            </section>
+
+            <section id="div-lowvol-compound-card" class="card-block compound-growth-card" hidden aria-label="中证红利低波全收益下的复利增长线">
+              <div class="card-header">
+                <div>
+                  <h2>中证红利低波全收益下的复利增长线</h2>
+                  <span id="div-lowvol-compound-meta" class="card-meta">中证红利低波全收益（H20269.CSI）自 2013-12-19 至今 · 官方日频精确对齐</span>
+                </div>
+              </div>
+              <div id="div-lowvol-compound-chart" class="compound-growth-chart" role="img" aria-label="中证红利低波全收益与年化复利增长线对比图"></div>
+              <p id="div-lowvol-compound-caption" class="compound-growth-caption"></p>
+            </section>
+
+            <section id="stats-analysis-card" class="card-block stats-analysis-card" hidden aria-label="中证全指 000985 CSI统计分析">
+              <div class="card-header">
+                <div>
+                  <h2>中证全指 000985 CSI统计分析</h2>
+                  <span id="stats-analysis-meta" class="card-meta">官方历史估值与股息率统计 · 数据来源：中证指数官网</span>
+                </div>
+              </div>
+
+              <div class="stats-toolbar" role="toolbar" aria-label="统计分析控制栏">
+                <div class="stats-tool-group" id="stats-range-group">
+                  <span class="stats-tool-label">时间范围</span>
+                  <button type="button" class="stats-btn" data-stats-range="3Y">3Y</button>
+                  <button type="button" class="stats-btn" data-stats-range="5Y">5Y</button>
+                  <button type="button" class="stats-btn active" data-stats-range="10Y">10Y</button>
+                  <button type="button" class="stats-btn" data-stats-range="ALL">上市以来</button>
+                  <button type="button" class="stats-btn" data-stats-range="CUSTOM">自定义</button>
+                </div>
+
+                <div class="stats-custom-dates" id="stats-custom-dates" hidden>
+                  <input type="date" id="stats-start-date" aria-label="开始日期" />
+                  <span>至</span>
+                  <input type="date" id="stats-end-date" aria-label="结束日期" />
+                </div>
+
+                <div class="stats-tool-group" id="stats-metric-group">
+                  <button type="button" class="stats-btn" data-stats-metric="pe">市盈率TTM</button>
+                  <button type="button" class="stats-btn" data-stats-metric="pb">市净率LF</button>
+                  <button type="button" class="stats-btn active" data-stats-metric="dy">股息率</button>
+                  <button type="button" class="stats-btn" data-stats-metric="erp">风险溢价</button>
+                  <button type="button" class="stats-btn" data-stats-metric="ps">市销率TTM</button>
+                  <button type="button" class="stats-btn" data-stats-metric="pcf">市现率TTM</button>
+                </div>
+
+                <div class="stats-tool-group">
+                  <label class="stats-tool-label" for="stats-freq-select">周期</label>
+                  <select id="stats-freq-select" class="stats-select">
+                    <option value="week" selected>周</option>
+                    <option value="day">日</option>
+                    <option value="month">月</option>
+                  </select>
+                </div>
+
+                <div class="stats-tool-group" id="stats-view-group">
+                  <button type="button" class="stats-btn active" data-stats-view="chart">统计分析</button>
+                  <button type="button" class="stats-btn" data-stats-view="table">明细数据</button>
+                </div>
+
+                <div class="stats-tool-group">
+                  <label class="stats-tool-label" for="stats-ma-select">移动平均值</label>
+                  <select id="stats-ma-select" class="stats-select">
+                    <option value="0" selected>无</option>
+                    <option value="5">MA5</option>
+                    <option value="10">MA10</option>
+                    <option value="20">MA20</option>
+                    <option value="60">MA60</option>
+                  </select>
+                </div>
+
+                <button type="button" id="stats-export-btn" class="stats-btn stats-export-btn" title="导出当前明细数据为 CSV">导出CSV</button>
+              </div>
+
+              <div class="stats-subbar">
+                <strong class="stats-subbar-title">中证全指 <span class="stats-subbar-code">000985.CSI</span></strong>
+                <span id="stats-subbar-quote" class="stats-subbar-quote">--</span>
+                <span class="stats-subbar-sep">|</span>
+                <span class="stats-subbar-tag">历史PE/PB</span>
+              </div>
+
+              <div class="stats-chart-bar">
+                <span id="stats-active-metric-title" class="stats-active-metric-title">股息率</span>
+                <div class="stats-mode-group" id="stats-mode-group" role="group" aria-label="图表展示维度">
+                  <button type="button" class="stats-mode-btn active" data-stats-mode="value" id="stats-mode-value-btn">股息率</button>
+                  <button type="button" class="stats-mode-btn" data-stats-mode="percentile">分位点</button>
+                  <button type="button" class="stats-mode-btn" data-stats-mode="std">标准差</button>
+                </div>
+              </div>
+
+              <div id="stats-chart-panel" class="stats-body-grid">
+                <aside class="stats-metrics-col" id="stats-metrics-col" aria-label="统计指标摘要"></aside>
+                <div id="stats-analysis-chart" class="stats-analysis-chart" role="img" aria-label="中证全指统计分析图"></div>
+              </div>
+
+              <div id="stats-table-panel" class="table-scroll stats-table-panel" hidden>
+                <table class="detail-table">
+                  <thead id="stats-detail-thead"></thead>
+                  <tbody id="stats-detail-tbody"></tbody>
+                </table>
+              </div>
+
+              <div id="stats-analysis-caption" class="stats-analysis-caption"></div>
+            </section>
+
+            <section id="dlv-stats-analysis-card" class="card-block stats-analysis-card" hidden aria-label="中证红利低波H30269 统计分析">
+              <div class="card-header">
+                <div>
+                  <h2>中证红利低波H30269 统计分析</h2>
+                  <span id="dlv-stats-analysis-meta" class="card-meta">官方历史估值与股息率统计 · 数据来源：中证指数官网</span>
+                </div>
+              </div>
+
+              <div class="stats-toolbar" role="toolbar" aria-label="中证红利低波统计分析控制栏">
+                <div class="stats-tool-group" id="dlv-stats-range-group">
+                  <span class="stats-tool-label">时间范围</span>
+                  <button type="button" class="stats-btn" data-stats-range="3Y">3Y</button>
+                  <button type="button" class="stats-btn" data-stats-range="5Y">5Y</button>
+                  <button type="button" class="stats-btn active" data-stats-range="10Y">10Y</button>
+                  <button type="button" class="stats-btn" data-stats-range="ALL">上市以来</button>
+                  <button type="button" class="stats-btn" data-stats-range="CUSTOM">自定义</button>
+                </div>
+
+                <div class="stats-custom-dates" id="dlv-stats-custom-dates" hidden>
+                  <input type="date" id="dlv-stats-start-date" aria-label="开始日期" />
+                  <span>至</span>
+                  <input type="date" id="dlv-stats-end-date" aria-label="结束日期" />
+                </div>
+
+                <div class="stats-tool-group" id="dlv-stats-metric-group">
+                  <button type="button" class="stats-btn" data-stats-metric="pe">市盈率TTM</button>
+                  <button type="button" class="stats-btn" data-stats-metric="pb">市净率LF</button>
+                  <button type="button" class="stats-btn active" data-stats-metric="dy">股息率</button>
+                  <button type="button" class="stats-btn" data-stats-metric="erp">风险溢价</button>
+                  <button type="button" class="stats-btn" data-stats-metric="ps">市销率TTM</button>
+                  <button type="button" class="stats-btn" data-stats-metric="pcf">市现率TTM</button>
+                </div>
+
+                <div class="stats-tool-group">
+                  <label class="stats-tool-label" for="dlv-stats-freq-select">周期</label>
+                  <select id="dlv-stats-freq-select" class="stats-select">
+                    <option value="week" selected>周</option>
+                    <option value="day">日</option>
+                    <option value="month">月</option>
+                  </select>
+                </div>
+
+                <div class="stats-tool-group" id="dlv-stats-view-group">
+                  <button type="button" class="stats-btn active" data-stats-view="chart">统计分析</button>
+                  <button type="button" class="stats-btn" data-stats-view="table">明细数据</button>
+                </div>
+
+                <div class="stats-tool-group">
+                  <label class="stats-tool-label" for="dlv-stats-ma-select">移动平均值</label>
+                  <select id="dlv-stats-ma-select" class="stats-select">
+                    <option value="0" selected>无</option>
+                    <option value="5">MA5</option>
+                    <option value="10">MA10</option>
+                    <option value="20">MA20</option>
+                    <option value="60">MA60</option>
+                  </select>
+                </div>
+
+                <button type="button" id="dlv-stats-export-btn" class="stats-btn stats-export-btn" title="导出当前明细数据为 CSV">导出CSV</button>
+              </div>
+
+              <div class="stats-subbar">
+                <strong class="stats-subbar-title">中证红利低波 <span class="stats-subbar-code">H30269.CSI</span></strong>
+                <span id="dlv-stats-subbar-quote" class="stats-subbar-quote">--</span>
+                <span class="stats-subbar-sep">|</span>
+                <span class="stats-subbar-tag">历史PE/PB</span>
+              </div>
+
+              <div class="stats-chart-bar">
+                <span id="dlv-stats-active-metric-title" class="stats-active-metric-title">股息率</span>
+                <div class="stats-mode-group" id="dlv-stats-mode-group" role="group" aria-label="图表展示维度">
+                  <button type="button" class="stats-mode-btn active" data-stats-mode="value" id="dlv-stats-mode-value-btn">股息率</button>
+                  <button type="button" class="stats-mode-btn" data-stats-mode="percentile">分位点</button>
+                  <button type="button" class="stats-mode-btn" data-stats-mode="std">标准差</button>
+                </div>
+              </div>
+
+              <div id="dlv-stats-chart-panel" class="stats-body-grid">
+                <aside class="stats-metrics-col" id="dlv-stats-metrics-col" aria-label="中证红利低波统计指标摘要"></aside>
+                <div id="dlv-stats-analysis-chart" class="stats-analysis-chart" role="img" aria-label="中证红利低波统计分析图"></div>
+              </div>
+
+              <div id="dlv-stats-table-panel" class="table-scroll stats-table-panel" hidden>
+                <table class="detail-table">
+                  <thead id="dlv-stats-detail-thead"></thead>
+                  <tbody id="dlv-stats-detail-tbody"></tbody>
+                </table>
+              </div>
+
+              <div id="dlv-stats-analysis-caption" class="stats-analysis-caption"></div>
+            </section>
+
+            <section class="card-block ai-card" aria-label="AI 深度解读与追问">
+              <div class="card-header">
+                <div>
+                  <h2>AI 研究助手</h2>
+                  <span id="ai-model-hint" class="card-meta">复用 Knowledge Fabric 同一套大模型配置</span>
+                </div>
+                <button id="ai-analyze-btn" type="button">一键 AI 解读</button>
+              </div>
+              <div id="ai-analysis-box" class="ai-analysis-box">
+                <p class="ai-placeholder">点击「一键 AI 解读」获取针对当前指标/标的的结构化分析，或在下方直接追问。</p>
+              </div>
+              <div id="ai-chat-messages" class="chat-messages" aria-live="polite"></div>
+              <form id="ai-chat-form" class="chat-form">
+                <label class="sr-only" for="ai-chat-input">向 AI 助手追问</label>
+                <input
+                  id="ai-chat-input"
+                  type="text"
+                  placeholder="针对当前标的继续追问，例如：当前估值处于什么水平？有哪些风险点？"
+                  autocomplete="off"
+                />
+                <button id="ai-chat-submit" type="submit">发送</button>
+              </form>
+            </section>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Add / Edit Holding Modal -->
+    <dialog id="holding-modal" class="holding-modal">
+      <form id="holding-form" class="holding-form" method="dialog">
+        <div class="modal-header">
+          <h3 id="modal-title">添加持仓</h3>
+          <button type="button" id="modal-close-btn" class="btn-ghost" aria-label="关闭">✕</button>
+        </div>
+        <input type="hidden" id="holding-id" />
+        <input type="hidden" id="holding-kind" />
+        <div class="form-grid">
+          <label>
+            <span>代码</span>
+            <input id="holding-code" type="text" required placeholder="如 600519.SH 或 000051" />
+          </label>
+          <label>
+            <span>名称</span>
+            <input id="holding-name" type="text" required placeholder="如 贵州茅台" />
+          </label>
+          <label>
+            <span id="holding-group-label">行业 / 分类</span>
+            <input id="holding-group" type="text" placeholder="如 白酒消费 / 宽基指数" />
+          </label>
+          <label>
+            <span id="holding-shares-label">持股数 / 持有份额</span>
+            <input id="holding-shares" type="number" step="any" min="0.01" required />
+          </label>
+          <label>
+            <span id="holding-cost-label">成本价 / 成本净值</span>
+            <input id="holding-cost" type="number" step="any" min="0.0001" required />
+          </label>
+          <label>
+            <span id="holding-current-label">最新价 / 最新净值</span>
+            <input id="holding-current" type="number" step="any" min="0.0001" required />
+          </label>
+          <label>
+            <span>今日涨跌幅 (%)</span>
+            <input id="holding-daily-pct" type="number" step="0.01" value="0" />
+          </label>
+          <label class="full-width">
+            <span>备注</span>
+            <input id="holding-notes" type="text" placeholder="记录买入逻辑或关注要点（可选）" />
+          </label>
+        </div>
+        <p id="modal-error" class="modal-error" hidden></p>
+        <div class="modal-actions">
+          <button type="button" id="modal-cancel-btn" class="btn-ghost">取消</button>
+          <button type="submit" id="modal-save-btn">保存持仓</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="./vendor/echarts.min.js"></script>
+    <script src="./vendor/markdown-it.umd.min.js"></script>
+    <script src="./vendor/purify.min.js"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
