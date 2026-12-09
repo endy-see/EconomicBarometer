@@ -45,6 +45,7 @@ const dom = {
   bookDetailView: document.getElementById('book-detail-view'),
   paperDetailView: document.getElementById('paper-detail-view'),
   macroStrategyView: document.getElementById('macro-strategy-view'),
+  indexValuationView: document.getElementById('index-valuation-view'),
   chartSection: document.getElementById('chart-section'),
   summarySection: document.getElementById('summary-section'),
   chartTitle: document.getElementById('chart-title'),
@@ -74,6 +75,10 @@ const dom = {
   compoundGrowthMeta: document.getElementById('compound-growth-meta'),
   compoundGrowthChart: document.getElementById('compound-growth-chart'),
   compoundGrowthCaption: document.getElementById('compound-growth-caption'),
+  csi300CompoundCard: document.getElementById('csi300-compound-card'),
+  csi300CompoundMeta: document.getElementById('csi300-compound-meta'),
+  csi300CompoundChart: document.getElementById('csi300-compound-chart'),
+  csi300CompoundCaption: document.getElementById('csi300-compound-caption'),
   divLowVolCompoundCard: document.getElementById('div-lowvol-compound-card'),
   divLowVolCompoundMeta: document.getElementById('div-lowvol-compound-meta'),
   divLowVolCompoundChart: document.getElementById('div-lowvol-compound-chart'),
@@ -533,6 +538,15 @@ function renderCompoundGrowth(detail) {
     renderCompoundGrowthChart(dom.compoundGrowthChart, cg);
   }
 
+  const csi300 = detail.csi300CompoundGrowth;
+  const hasCsi300 = Boolean(csi300 && csi300.dates?.length);
+  dom.csi300CompoundCard.hidden = !hasCsi300;
+  if (hasCsi300) {
+    dom.csi300CompoundMeta.textContent = `${csi300.indexName}（${csi300.code || '000300.SH'}）自 ${csi300.baseDate}（${csi300.baseValue.toFixed(2)} 点）至 ${csi300.latestDate}（${csi300.latestClose.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} 点 · 实际年化 ${csi300.actualCagr >= 0 ? '+' : ''}${csi300.actualCagr.toFixed(2)}%）· 数据来源：中证指数官网`;
+    dom.csi300CompoundCaption.textContent = csi300.caption || '';
+    renderCompoundGrowthChart(dom.csi300CompoundChart, csi300);
+  }
+
   const dlv = detail.divLowVolCompoundGrowth;
   const hasDlv = Boolean(dlv && dlv.dates?.length);
   dom.divLowVolCompoundCard.hidden = !hasDlv;
@@ -840,7 +854,8 @@ function renderStatsCard(sa, els, cfg, captionBuilder) {
   if (!computed) return;
 
   const { metricObj, dates, closes, values, percentiles, maValues, maPeriod, stats } = computed;
-  els.meta.textContent = `最新交易日：${sa.latestDate} · 区间 ${dates[0]} 至 ${dates[dates.length - 1]}（${dates.length} 样本）· 数据来源：中证指数官网`;
+  const srcLabel = sa.sourceLabel || '中证指数官网';
+  els.meta.textContent = `最新交易日：${sa.latestDate} · 区间 ${dates[0]} 至 ${dates[dates.length - 1]}（${dates.length} 样本）· 数据来源：${srcLabel}`;
   els.activeMetricTitle.textContent = metricObj.label;
   els.modeValueBtn.textContent = metricObj.label;
 
@@ -852,7 +867,7 @@ function renderStatsCard(sa, els, cfg, captionBuilder) {
       topRows.push(['1/市盈率(%)', fmt(sa.latestEarningsYield)]);
     }
     if (sa.bond10y !== undefined) {
-      topRows.push(['10年国债收益率', fmt(sa.bond10y)]);
+      topRows.push([sa.bondLabel || '10年国债收益率', fmt(sa.bond10y)]);
     }
   }
   topRows.push(
@@ -2084,6 +2099,342 @@ function renderMacroStrategy(detail) {
   renderMacroStrategyCharts(root, detail);
 }
 
+const IV_METRIC_BTNS = [
+  { key: 'pe', label: '市盈率TTM' },
+  { key: 'pb', label: '市净率LF' },
+  { key: 'dy', label: '股息率' },
+  { key: 'erp', label: '风险溢价' },
+  { key: 'ps', label: '市销率TTM' },
+  { key: 'pcf', label: '市现率TTM' },
+];
+
+const IV_MARKET_FILTERS = ['全部', 'A股宽基', 'A股红利', '成长科创', '港股', '美股'];
+
+function buildIvCaption(item, sa, els, cfg) {
+  if (!els.caption) return;
+  const computed = cfg.lastComputed;
+  const interp = item.interpretation || {};
+  if (!computed) {
+    els.caption.innerHTML = '';
+    return;
+  }
+  const { metricObj, stats } = computed;
+  const rangeLabel = cfg.range === 'ALL' ? '上市以来' : cfg.range === 'CUSTOM' ? '自定义区间' : `近${cfg.range}`;
+  const unit = metricObj.unit || '';
+  const liveLine = `当前动态窗口（${rangeLabel} · ${metricObj.label}）：最新值 ${stats.current.toFixed(2)}${unit}，分位点 ${stats.percentile.toFixed(2)}%，中位数 ${stats.median.toFixed(2)}${unit}，机会值 ${stats.opportunity.toFixed(2)}${unit}，危险值 ${stats.danger.toFixed(2)}${unit}，z 分数 ${stats.zScore >= 0 ? '+' : ''}${stats.zScore.toFixed(2)}。`;
+
+  els.caption.innerHTML = `
+    <div class="iv-interp-box">
+      <div class="iv-interp-head">
+        <span class="iv-interp-title">客观估值解读与投资建议</span>
+        <span class="iv-zone-pill is-${escapeHtml(interp.zoneLevel || 'fair')}">${escapeHtml(interp.zoneLabel || '合理中枢区')}</span>
+        <span class="iv-action-tag">${escapeHtml(interp.actionTag || '标准仓位观察')}</span>
+      </div>
+      <p class="iv-interp-live">${escapeHtml(liveLine)}</p>
+      <div class="iv-interp-grid">
+        <div class="iv-interp-item">
+          <div class="iv-interp-k">① 走势线与估值分位解读</div>
+          <div class="iv-interp-v">${escapeHtml(interp.lineReading || '')}</div>
+        </div>
+        <div class="iv-interp-item">
+          <div class="iv-interp-k">② 多指标交叉验证（PE / PB / 股息率 / ERP）</div>
+          <div class="iv-interp-v">${escapeHtml(interp.multiCheck || '')}</div>
+        </div>
+        <div class="iv-interp-item">
+          <div class="iv-interp-k">③ 跨模块宏观与市场温度印证</div>
+          <div class="iv-interp-v">${escapeHtml(interp.crossModule || '')}</div>
+        </div>
+        <div class="iv-interp-item is-advice">
+          <div class="iv-interp-k">④ 客观投资建议与仓位纪律</div>
+          <div class="iv-interp-v">${escapeHtml(interp.advice || '')}</div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderIndexValuation(detail) {
+  const root = dom.indexValuationView;
+  root.innerHTML = '';
+  const iv = detail.indexValuation;
+  if (!iv || !iv.indices?.length) {
+    root.innerHTML = '<section class="card-block"><p>暂无各大指数估值分位数据。</p></section>';
+    return;
+  }
+
+  const indices = iv.indices;
+  const ctx = iv.crossContext || {};
+  let activeMarket = '全部';
+
+  // 1. Top overview & cross-market valuation matrix card
+  const overviewCard = document.createElement('section');
+  overviewCard.className = 'card-block iv-overview-card';
+  const filterBtnsHtml = IV_MARKET_FILTERS.map((m) => {
+    const cnt = m === '全部' ? indices.length : indices.filter((x) => x.market === m).length;
+    return `<button type="button" class="iv-filter-btn${m === '全部' ? ' active' : ''}" data-iv-filter="${escapeHtml(m)}">${escapeHtml(m)} (${cnt})</button>`;
+  }).join('');
+
+  const jumpPillsHtml = indices
+    .map(
+      (it) =>
+        `<button type="button" class="iv-jump-pill is-${escapeHtml(it.interpretation?.zoneLevel || 'fair')}" data-iv-jump="${escapeHtml(it.id)}" data-iv-market="${escapeHtml(it.market)}">${it.order}. ${escapeHtml(it.name)}</button>`,
+    )
+    .join('');
+
+  const crossBadges = [
+    `中债10Y：${iv.cn10y ?? '--'}%`,
+    `美债10Y(FRED)：${iv.us10y ?? '--'}%`,
+    ctx.sixDimScore != null ? `六维评分：${ctx.sixDimScore}分（${ctx.sixDimStatus || '--'}）` : null,
+    ctx.csiAllPe != null ? `中证全指PE：${Number(ctx.csiAllPe).toFixed(2)}倍` : null,
+    ctx.macroMonth ? `宏观策略锚点：${ctx.macroMonth}` : null,
+  ]
+    .filter(Boolean)
+    .map((t) => `<span class="iv-ctx-pill">${escapeHtml(t)}</span>`)
+    .join('');
+
+  const matrixRowsHtml = indices
+    .map((it) => {
+      const sa = it.statsAnalysis;
+      const s10 = it.summary10y;
+      const interp = it.interpretation || {};
+      const chg = Number(sa.latestChangePct || 0);
+      const pmLabel = it.defaultMetric === 'dy' ? '股息率' : 'PE-TTM';
+      return `
+        <tr class="iv-matrix-row" data-iv-jump="${escapeHtml(it.id)}" data-iv-market="${escapeHtml(it.market)}">
+          <td>${it.order}</td>
+          <td><strong>${escapeHtml(it.name)}</strong> <span class="iv-code-muted">${escapeHtml(it.code)}</span></td>
+          <td><span class="iv-mkt-tag">${escapeHtml(it.market)}</span></td>
+          <td class="num">${Number(sa.latestClose).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} <span class="${chg >= 0 ? 'up' : 'down'}">${chg >= 0 ? '+' : ''}${chg.toFixed(2)}%</span></td>
+          <td>${pmLabel}</td>
+          <td class="num">${s10.pe.current.toFixed(2)} <span class="iv-pct-muted">(${s10.pe.percentile.toFixed(1)}%)</span></td>
+          <td class="num">${s10.pb.current.toFixed(2)} <span class="iv-pct-muted">(${s10.pb.percentile.toFixed(1)}%)</span></td>
+          <td class="num">${s10.dy.current.toFixed(2)}% <span class="iv-pct-muted">(${s10.dy.percentile.toFixed(1)}%)</span></td>
+          <td class="num">${s10.erp.current >= 0 ? '+' : ''}${s10.erp.current.toFixed(2)}%</td>
+          <td><span class="iv-zone-pill is-${escapeHtml(interp.zoneLevel || 'fair')}">${escapeHtml(interp.zoneLabel || '--')}</span></td>
+        </tr>
+      `;
+    })
+    .join('');
+
+  overviewCard.innerHTML = `
+    <div class="iv-overview-head">
+      <div>
+        <h2>全市场 15 大核心指数估值分位总览</h2>
+        <p class="iv-overview-summary">${escapeHtml(iv.overallSummary || '')}</p>
+      </div>
+      <div class="iv-ctx-bar">${crossBadges}</div>
+    </div>
+    <div class="iv-filter-bar">${filterBtnsHtml}</div>
+    <div class="iv-jump-bar">${jumpPillsHtml}</div>
+    <div class="table-wrap iv-matrix-wrap">
+      <table class="iv-matrix-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>指数名称</th>
+            <th>板块</th>
+            <th class="num">最新点位</th>
+            <th>主观测</th>
+            <th class="num">PE-TTM (10Y分位)</th>
+            <th class="num">PB-LF (10Y分位)</th>
+            <th class="num">股息率 (10Y分位)</th>
+            <th class="num">风险溢价ERP</th>
+            <th>10Y估值定位</th>
+          </tr>
+        </thead>
+        <tbody>${matrixRowsHtml}</tbody>
+      </table>
+    </div>
+  `;
+  root.appendChild(overviewCard);
+
+  // 2. Container for 15 Wind-style interactive valuation cards
+  const cardsWrap = document.createElement('div');
+  cardsWrap.className = 'iv-cards-wrap';
+  root.appendChild(cardsWrap);
+
+  const cardControllers = [];
+
+  indices.forEach((item) => {
+    const sa = item.statsAnalysis;
+    const featured = new Set(item.featuredMetrics || []);
+    const card = document.createElement('section');
+    card.className = 'card-block stats-analysis-card iv-index-card';
+    card.id = `iv-card-${item.id}`;
+    card.dataset.ivMarket = item.market;
+
+    const metricButtonsHtml = IV_METRIC_BTNS.map((m) => {
+      const isFeat = featured.has(m.key);
+      return `<button type="button" class="stats-btn${m.key === item.defaultMetric ? ' active' : ''}${isFeat ? ' is-featured' : ''}" data-stats-metric="${m.key}">${m.label}${isFeat ? '<span class="iv-feat-dot" title="文档重点复刻指标">●</span>' : ''}</button>`;
+    }).join('');
+
+    card.innerHTML = `
+      <div class="section-header">
+        <div class="iv-card-title-row">
+          <span class="iv-order-badge">${String(item.order).padStart(2, '0')}</span>
+          <h2>${escapeHtml(item.name)}（${escapeHtml(item.code)}）历史估值分位</h2>
+          <span class="iv-mkt-tag">${escapeHtml(item.market)}</span>
+          <span class="iv-zone-pill is-${escapeHtml(item.interpretation?.zoneLevel || 'fair')}">${escapeHtml(item.interpretation?.zoneLabel || '')}</span>
+        </div>
+        <span class="section-meta iv-meta"></span>
+      </div>
+
+      <div class="stats-toolbar">
+        <div class="stats-tool-group">
+          <span class="stats-tool-label">时间范围</span>
+          <div class="stats-btn-group iv-range-group">
+            <button type="button" class="stats-btn" data-stats-range="3Y">3Y</button>
+            <button type="button" class="stats-btn" data-stats-range="5Y">5Y</button>
+            <button type="button" class="stats-btn active" data-stats-range="10Y">10Y</button>
+            <button type="button" class="stats-btn" data-stats-range="ALL">上市以来</button>
+            <button type="button" class="stats-btn" data-stats-range="CUSTOM">自定义</button>
+          </div>
+          <div class="stats-custom-dates iv-custom-dates" hidden>
+            <input type="date" class="iv-start-date" aria-label="开始日期" />
+            <span>至</span>
+            <input type="date" class="iv-end-date" aria-label="结束日期" />
+          </div>
+        </div>
+
+        <div class="stats-tool-group">
+          <div class="stats-btn-group iv-metric-group">${metricButtonsHtml}</div>
+        </div>
+
+        <div class="stats-tool-group">
+          <span class="stats-tool-label">周期</span>
+          <select class="stats-select iv-freq-select" aria-label="统计周期">
+            <option value="week" selected>周</option>
+            <option value="day">日</option>
+            <option value="month">月</option>
+          </select>
+          <div class="stats-btn-group iv-view-group">
+            <button type="button" class="stats-btn active" data-stats-view="chart">统计分析</button>
+            <button type="button" class="stats-btn" data-stats-view="table">明细数据</button>
+          </div>
+          <span class="stats-tool-label">移动平均值</span>
+          <select class="stats-select iv-ma-select" aria-label="移动平均值">
+            <option value="0" selected>无</option>
+            <option value="5">MA5</option>
+            <option value="10">MA10</option>
+            <option value="20">MA20</option>
+            <option value="60">MA60</option>
+          </select>
+          <button type="button" class="stats-export-btn iv-export-btn" title="导出当前区间明细 CSV">导出CSV</button>
+        </div>
+      </div>
+
+      <div class="stats-subbar">
+        <div class="stats-subbar-left">
+          <span class="stats-subbar-name">${escapeHtml(item.name)}</span>
+          <span class="stats-subbar-code">${escapeHtml(item.code)}</span>
+          <span class="stats-subbar-quote iv-subbar-quote">--</span>
+          <span class="stats-subbar-tag">历史PE/PB · ${escapeHtml(item.role || '')}</span>
+        </div>
+      </div>
+
+      <div class="stats-chart-bar">
+        <span class="stats-active-metric iv-active-metric-title">市盈率TTM</span>
+        <div class="stats-mode-tabs iv-mode-group">
+          <button type="button" class="stats-mode-btn active iv-mode-value-btn" data-stats-mode="value">市盈率TTM</button>
+          <button type="button" class="stats-mode-btn" data-stats-mode="percentile">分位点</button>
+          <button type="button" class="stats-mode-btn" data-stats-mode="std">标准差</button>
+        </div>
+      </div>
+
+      <div class="stats-body-grid iv-chart-panel">
+        <aside class="stats-metrics-col iv-metrics-col" aria-label="统计指标摘要"></aside>
+        <div id="iv-chart-${escapeHtml(item.id)}" class="stats-analysis-chart iv-chart" role="img" aria-label="${escapeHtml(item.name)}历史估值分位图"></div>
+      </div>
+
+      <div class="table-scroll stats-table-panel iv-table-panel" hidden>
+        <table class="detail-table">
+          <thead class="iv-detail-thead"></thead>
+          <tbody class="iv-detail-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="iv-caption-wrap"></div>
+    `;
+
+    cardsWrap.appendChild(card);
+
+    const els = {
+      card,
+      meta: card.querySelector('.iv-meta'),
+      rangeGroup: card.querySelector('.iv-range-group'),
+      customDates: card.querySelector('.iv-custom-dates'),
+      startDate: card.querySelector('.iv-start-date'),
+      endDate: card.querySelector('.iv-end-date'),
+      metricGroup: card.querySelector('.iv-metric-group'),
+      freqSelect: card.querySelector('.iv-freq-select'),
+      viewGroup: card.querySelector('.iv-view-group'),
+      maSelect: card.querySelector('.iv-ma-select'),
+      exportBtn: card.querySelector('.iv-export-btn'),
+      subbarQuote: card.querySelector('.iv-subbar-quote'),
+      modeGroup: card.querySelector('.iv-mode-group'),
+      modeValueBtn: card.querySelector('.iv-mode-value-btn'),
+      activeMetricTitle: card.querySelector('.iv-active-metric-title'),
+      metricsCol: card.querySelector('.iv-metrics-col'),
+      chartPanel: card.querySelector('.iv-chart-panel'),
+      chart: card.querySelector('.iv-chart'),
+      tablePanel: card.querySelector('.iv-table-panel'),
+      detailThead: card.querySelector('.iv-detail-thead'),
+      detailTbody: card.querySelector('.iv-detail-tbody'),
+      caption: card.querySelector('.iv-caption-wrap'),
+    };
+
+    const cfg = {
+      range: item.defaultRange || '10Y',
+      metric: item.defaultMetric || 'pe',
+      freq: 'week',
+      view: 'chart',
+      ma: 0,
+      mode: 'value',
+      customStart: null,
+      customEnd: null,
+      lastComputed: null,
+      csvPrefix: item.id,
+    };
+
+    const captionFn = (saObj, elsObj, cfgObj) => buildIvCaption(item, saObj, elsObj, cfgObj);
+    bindStatsControls(els, cfg, () => sa, captionFn);
+    renderStatsCard(sa, els, cfg, captionFn);
+    cardControllers.push({ item, card, els, cfg, sa, captionFn });
+  });
+
+  // Category filter behavior
+  const applyMarketFilter = (market) => {
+    activeMarket = market;
+    overviewCard.querySelectorAll('[data-iv-filter]').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.ivFilter === market);
+    });
+    overviewCard.querySelectorAll('.iv-matrix-row, .iv-jump-pill').forEach((el) => {
+      const show = market === '全部' || el.dataset.ivMarket === market;
+      el.hidden = !show;
+    });
+    cardControllers.forEach(({ item, card }) => {
+      card.hidden = !(market === '全部' || item.market === market);
+    });
+    setTimeout(() => resizeChart(), 30);
+  };
+
+  overviewCard.querySelectorAll('[data-iv-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => applyMarketFilter(btn.dataset.ivFilter));
+  });
+
+  overviewCard.querySelectorAll('[data-iv-jump]').forEach((el) => {
+    el.addEventListener('click', () => {
+      const id = el.dataset.ivJump;
+      const target = document.getElementById(`iv-card-${id}`);
+      if (!target) return;
+      if (target.hidden && activeMarket !== '全部') {
+        applyMarketFilter('全部');
+      }
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+}
+
 function renderStage(detail) {
   dom.stageBreadcrumb.textContent = `${detail.domainLabel} / ${detail.categoryLabel}`;
   dom.stageCode.textContent = detail.code || '--';
@@ -2116,10 +2467,12 @@ function renderStage(detail) {
     dom.bookDetailView.hidden = true;
     dom.paperDetailView.hidden = true;
     dom.macroStrategyView.hidden = true;
+    dom.indexValuationView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
     dom.compoundGrowthCard.hidden = true;
+    dom.csi300CompoundCard.hidden = true;
     dom.divLowVolCompoundCard.hidden = true;
     csiStatsEls.card.hidden = true;
     dlvStatsEls.card.hidden = true;
@@ -2141,10 +2494,12 @@ function renderStage(detail) {
     dom.bookDetailView.hidden = true;
     dom.paperDetailView.hidden = true;
     dom.macroStrategyView.hidden = false;
+    dom.indexValuationView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
     dom.compoundGrowthCard.hidden = true;
+    dom.csi300CompoundCard.hidden = true;
     dom.divLowVolCompoundCard.hidden = true;
     csiStatsEls.card.hidden = true;
     dlvStatsEls.card.hidden = true;
@@ -2161,15 +2516,44 @@ function renderStage(detail) {
     return;
   }
 
+  if (detail.viewType === 'index-valuation') {
+    dom.sixDimensionsView.hidden = true;
+    dom.bookDetailView.hidden = true;
+    dom.paperDetailView.hidden = true;
+    dom.macroStrategyView.hidden = true;
+    dom.indexValuationView.hidden = false;
+    dom.chartSection.hidden = true;
+    dom.summarySection.hidden = true;
+    dom.returnCompCard.hidden = true;
+    dom.compoundGrowthCard.hidden = true;
+    dom.csi300CompoundCard.hidden = true;
+    dom.divLowVolCompoundCard.hidden = true;
+    csiStatsEls.card.hidden = true;
+    dlvStatsEls.card.hidden = true;
+    dom.freqGroup.hidden = true;
+    dom.logScaleBtn.hidden = true;
+    renderIndexValuation(detail);
+    resizeChart();
+    aiPanel.setTarget({
+      domain: detail.domain,
+      category: detail.category,
+      id: detail.id,
+      range: state.range,
+    });
+    return;
+  }
+
   if (detail.isBookDetail) {
     dom.sixDimensionsView.hidden = true;
     dom.bookDetailView.hidden = false;
     dom.paperDetailView.hidden = true;
     dom.macroStrategyView.hidden = true;
+    dom.indexValuationView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
     dom.compoundGrowthCard.hidden = true;
+    dom.csi300CompoundCard.hidden = true;
     dom.divLowVolCompoundCard.hidden = true;
     csiStatsEls.card.hidden = true;
     dlvStatsEls.card.hidden = true;
@@ -2191,10 +2575,12 @@ function renderStage(detail) {
     dom.bookDetailView.hidden = true;
     dom.paperDetailView.hidden = false;
     dom.macroStrategyView.hidden = true;
+    dom.indexValuationView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
     dom.compoundGrowthCard.hidden = true;
+    dom.csi300CompoundCard.hidden = true;
     dom.divLowVolCompoundCard.hidden = true;
     csiStatsEls.card.hidden = true;
     dlvStatsEls.card.hidden = true;
@@ -2214,6 +2600,7 @@ function renderStage(detail) {
   dom.bookDetailView.hidden = true;
   dom.paperDetailView.hidden = true;
   dom.macroStrategyView.hidden = true;
+  dom.indexValuationView.hidden = true;
   dom.chartSection.hidden = false;
   dom.summarySection.hidden = false;
 

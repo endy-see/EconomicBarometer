@@ -34,7 +34,15 @@ export function createAiPanel({
   function getState(target) {
     const key = targetKey(target);
     if (!memory.has(key)) {
-      memory.set(key, { analysis: null, model: null, messages: [] });
+      memory.set(key, {
+        analysis: null,
+        model: null,
+        updatedAt: null,
+        fromCache: false,
+        fallbackNotice: null,
+        cacheChecked: false,
+        messages: [],
+      });
     }
     return memory.get(key);
   }
@@ -43,7 +51,14 @@ export function createAiPanel({
     if (!currentTarget) return;
     const state = getState(currentTarget);
     if (state.analysis) {
-      analysisBox.innerHTML = renderSafeMarkdown(state.analysis);
+      const metaParts = [];
+      if (state.fromCache) metaParts.push(state.fallbackNotice || '已加载本地缓存解读');
+      if (state.updatedAt) metaParts.push(`更新于 ${state.updatedAt}`);
+      if (state.model) metaParts.push(`模型：${state.model}`);
+      const badgeHtml = metaParts.length
+        ? `<div class="ai-cache-meta">${metaParts.join(' · ')}</div>`
+        : '';
+      analysisBox.innerHTML = badgeHtml + renderSafeMarkdown(state.analysis);
     } else {
       analysisBox.innerHTML =
         '<p class="ai-placeholder">点击「一键 AI 解读」获取针对当前指标/标的的结构化分析，或在下方直接追问。</p>';
@@ -87,7 +102,11 @@ export function createAiPanel({
       if (!resp.ok) throw new Error(data.error || 'AI 解读请求失败。');
       state.analysis = data.analysis;
       state.model = data.model;
-      if (data.model) modelHint.textContent = `当前模型：${data.model}`;
+      state.updatedAt = data.updatedAt || null;
+      state.fromCache = Boolean(data.fromCache);
+      state.fallbackNotice = data.fallbackNotice || null;
+      state.cacheChecked = true;
+      if (data.model && !data.fromCache) modelHint.textContent = `当前模型：${data.model}`;
       if (currentTarget && targetKey(currentTarget) === targetKey(targetSnapshot)) {
         renderCurrent();
       }
@@ -139,16 +158,45 @@ export function createAiPanel({
     }
   });
 
+  async function loadCachedAnalysis(target) {
+    const state = getState(target);
+    if (state.analysis || state.cacheChecked) return;
+    state.cacheChecked = true;
+    try {
+      const qs = new URLSearchParams({
+        domain: target.domain || '',
+        category: target.category || '',
+        id: target.id || '',
+      });
+      const resp = await fetch(`/api/ai/cached?${qs.toString()}`);
+      if (!resp.ok) return;
+      const data = await resp.json();
+      if (data.cached && data.analysis && !state.analysis) {
+        state.analysis = data.analysis;
+        state.model = data.model || null;
+        state.updatedAt = data.updatedAt || null;
+        state.fromCache = true;
+        state.fallbackNotice = '已加载历史缓存解读（无网/无 Key 亦可直接查看）';
+        if (currentTarget && targetKey(currentTarget) === targetKey(target)) {
+          renderCurrent();
+        }
+      }
+    } catch {
+      // ignore cache lookup failure
+    }
+  }
+
   return {
     setTarget(target) {
       currentTarget = target;
       renderCurrent();
+      loadCachedAnalysis(target);
     },
     setModelInfo(health) {
       if (health.configured) {
         modelHint.textContent = `已连接模型：${health.model}（来源：${health.configSource}）`;
       } else {
-        modelHint.textContent = '尚未检测到可用 LLM 配置，请检查 .env';
+        modelHint.textContent = '离线/无 Key 模式 · 已启用本地缓存解读';
       }
     },
   };

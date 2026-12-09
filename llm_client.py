@@ -10,7 +10,9 @@ from __future__ import annotations
 import json
 import os
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
+import threading
 from typing import Any
 from urllib import error as urllib_error
 from urllib import parse as urllib_parse
@@ -248,3 +250,54 @@ def chat_about_item(
             messages.append({"role": role, "content": content[:4000]})
     messages.append({"role": "user", "content": question.strip()[:4000]})
     return call_chat_completions(messages, config, timeout_s=timeout_s)
+
+
+class LlmAnalysisCache:
+    """Thread-safe persistent cache for LLM item analyses (`data/llm_analysis_cache.json`).
+
+    Personal stock holdings (`mine:stocks:*`) are intentionally excluded from disk persistence
+    so private position data is never committed to git.
+    """
+
+    def __init__(self, cache_path: Path) -> None:
+        self.cache_path = cache_path
+        self._lock = threading.Lock()
+
+    @staticmethod
+    def _make_key(domain: str, category: str, item_id: str) -> str:
+        return f"{domain}:{category}:{item_id}"
+
+    @staticmethod
+    def _is_private(domain: str, category: str) -> bool:
+        return domain == "mine" and category == "stocks"
+
+    def _read_all(self) -> dict[str, dict[str, Any]]:
+        if not self.cache_path.is_file():
+            return {}
+        try:
+            data = json.loads(self.cache_path.read_text(encoding="utf-8"))
+            return data if isinstance(data, dict) else {}
+        except (OSError, ValueError):
+            return {}
+
+    def get(self, domain: str, category: str, item_id: str) -> dict[str, Any] | None:
+        if self._is_private(domain, category):
+            return None
+        with self._lock:
+            entry = self._read_all().get(self._make_key(domain, category, item_id))
+            return dict(entry) if isinstance(entry, dict) and entry.get("analysis") else None
+
+    def set(self, domain: str, category: str, item_id: str, analysis: str, model: str) -> dict[str, Any]:
+        now_iso = datetime.now().strftime("%Y-%m-%d %H:%M")
+        record = {"analysis": analysis, "model": model, "updatedAt": now_iso}
+        if self._is_private(domain, category):
+            return record
+        with self._lock:
+            data = self._read_all()
+            data[self._make_key(domain, category, item_id)] = record
+            self.cache_path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = self.cache_path.with_suffix(".json.tmp")
+            tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+            tmp.replace(self.cache_path)
+        return record
+

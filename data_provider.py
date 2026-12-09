@@ -22,6 +22,7 @@ from csindex_service import (
     load_csindex_bundle,
 )
 from functional_medicine_service import GROUP_DEFINITIONS, FunctionalMedicineService
+from index_valuation_service import get_index_valuation_data
 from live_market_service import LiveMarketService
 from macro_strategy_service import build_macro_strategy_detail, load_macro_strategy_dataset
 from portfolio_store import PortfolioStore
@@ -699,6 +700,32 @@ class FinanceDataProvider:
                     "changePct": r["changePct"],
                 })
 
+        index_val_item = {
+            "id": "index-valuation-percentiles",
+            "code": "VAL·15指数",
+            "name": "各大指数估值分位点",
+            "meta": "A股·红利·港股·美股 · 10Y历史PE/PB/股息率/ERP",
+            "value": "15 指数",
+            "changePct": 0.0,
+            "subBadge": "多维估值",
+        }
+        macro_index_items = [six_dim_item]
+        for x in live_indices:
+            macro_index_items.append({
+                "id": x["id"],
+                "code": x["code"],
+                "name": x["name"],
+                "meta": (
+                    f"PE {x['pe']} · 截至 {x['latestDate']}"
+                    if x.get("latestDate")
+                    else f"PE {x['pe']} · 分位 {x['pePercentile']}"
+                ),
+                "value": f"{x['last']:,.2f}",
+                "changePct": x["changePct"],
+            })
+            if x["id"] == "csi-all-share-tri":
+                macro_index_items.append(index_val_item)
+
         return {
             "domains": [
                 {
@@ -708,24 +735,7 @@ class FinanceDataProvider:
                         {
                             "id": "indices",
                             "label": "指数走势",
-                            "items": [
-                                six_dim_item,
-                                *[
-                                    {
-                                        "id": x["id"],
-                                        "code": x["code"],
-                                        "name": x["name"],
-                                        "meta": (
-                                            f"PE {x['pe']} · 截至 {x['latestDate']}"
-                                            if x.get("latestDate")
-                                            else f"PE {x['pe']} · 分位 {x['pePercentile']}"
-                                        ),
-                                        "value": f"{x['last']:,.2f}",
-                                        "changePct": x["changePct"],
-                                    }
-                                    for x in live_indices
-                                ],
-                            ],
+                            "items": macro_index_items,
                         },
                         {
                             "id": "margin",
@@ -897,6 +907,39 @@ class FinanceDataProvider:
                         freq=freq,
                         allow_network=self.allow_network,
                     )
+                if item_id == "index-valuation-percentiles":
+                    iv_data = get_index_valuation_data(
+                        live_market=self.live_market,
+                        allow_network=self.allow_network,
+                    )
+                    idxs = iv_data.get("indices") or []
+                    opp_cnt = sum(1 for x in idxs if (x.get("interpretation") or {}).get("zoneLevel") == "opportunity")
+                    low_cnt = sum(1 for x in idxs if (x.get("interpretation") or {}).get("zoneLevel") == "low")
+                    high_cnt = sum(1 for x in idxs if (x.get("interpretation") or {}).get("zoneLevel") in ("high", "danger"))
+                    return {
+                        "id": "index-valuation-percentiles",
+                        "domain": "macro",
+                        "domainLabel": "宏观",
+                        "category": "indices",
+                        "categoryLabel": "指数走势",
+                        "viewType": "index-valuation",
+                        "supportsRange": False,
+                        "title": "各大指数估值分位点",
+                        "code": "VAL·15大核心指数",
+                        "dataSourceNote": "官方/权威多源对齐（中证指数官网 · 国证/深交所 · 蛋卷官方估值 · Yahoo Finance · 美联储FRED）",
+                        "subtitle": (
+                            f"覆盖 A股宽基、A股红利、成长科创、港股、美股共 15 只核心指数 · "
+                            f"支持 3Y/5Y/10Y/上市以来/自定义 · PE/PB/股息率/风险溢价/PS/PCF 全指标切换 · "
+                            f"截至 {iv_data.get('updatedDate', '--')}"
+                        ),
+                        "kpis": [
+                            {"label": "覆盖核心指数", "value": f"{len(idxs)} 只", "tone": "neutral"},
+                            {"label": "机会/低估区指数", "value": f"{opp_cnt + low_cnt} 只（机会 {opp_cnt}）", "tone": "up"},
+                            {"label": "偏高/风险区指数", "value": f"{high_cnt} 只", "tone": "down" if high_cnt >= 6 else "neutral"},
+                            {"label": "中美10Y国债锚", "value": f"中 {iv_data.get('cn10y', '--')}% / 美 {iv_data.get('us10y', '--')}%", "tone": "neutral"},
+                        ],
+                        "indexValuation": iv_data,
+                    }
                 return self._detail_macro_index(item_id, range_key)
             if category == "margin":
                 return self._detail_macro_margin(item_id, range_key)

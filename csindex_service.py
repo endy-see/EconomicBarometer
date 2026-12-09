@@ -302,45 +302,91 @@ def _generate_offline_bond_10y() -> dict[str, float]:
     return {dt: val for dt, val in anchors}
 
 
+def _merge_series_incremental(
+    existing: list[dict[str, Any]],
+    incoming: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    by_date: dict[str, dict[str, Any]] = {r["date"]: r for r in existing if r.get("date")}
+    for r in incoming:
+        if r.get("date"):
+            by_date[r["date"]] = r
+    return [by_date[k] for k in sorted(by_date.keys())]
+
+
 def load_csindex_bundle(
     cache_path: Path,
     allow_network: bool = True,
     force_refresh: bool = False,
 ) -> dict[str, Any]:
-    """Load official daily series for CSIndex indices + China 10Y Treasury yield history."""
+    """Load official daily series for CSIndex indices + China 10Y Treasury yield history.
+
+    Supports incremental date-based refresh when an existing cache is present (only fetching
+    dates from `last_cached_date - 7 days` onwards and merging by date), and falls back to
+    existing cache cleanly when offline or if any upstream source fails.
+    """
     cached: dict[str, Any] | None = None
+    has_full_cache = False
     if cache_path.is_file():
         try:
             cached = json.loads(cache_path.read_text(encoding="utf-8"))
+            has_full_cache = bool(
+                all((cached.get("series") or {}).get(c) for c in OFFICIAL_CODES)
+                and len(cached.get("bond10yHistory") or {}) >= 100
+            )
             if (
                 not force_refresh
+                and has_full_cache
                 and time.time() - float(cached.get("fetchedAt", 0)) < CACHE_TTL_SECONDS
-                and all((cached.get("series") or {}).get(c) for c in OFFICIAL_CODES)
-                and len(cached.get("bond10yHistory") or {}) >= 100
             ):
                 return cached
         except (OSError, ValueError):
             cached = None
+            has_full_cache = False
 
     if allow_network:
         try:
+            cached_series = (cached or {}).get("series") or {}
+            cached_bond = (cached or {}).get("bond10yHistory") or {}
+
+            def _fetch_code(code: str) -> list[dict[str, Any]]:
+                old_rows = cached_series.get(code) or []
+                if old_rows and len(old_rows) >= 60:
+                    last_d = date.fromisoformat(old_rows[-1]["date"])
+                    inc_start = (last_d - timedelta(days=7)).strftime("%Y%m%d")
+                    new_rows = _fetch_csindex_daily(code, start_date=inc_start)
+                    return _merge_series_incremental(old_rows, new_rows)
+                return _fetch_csindex_daily(code)
+
+            def _fetch_bond() -> dict[str, float]:
+                if cached_bond and len(cached_bond) >= 100:
+                    last_bd = date.fromisoformat(max(cached_bond.keys()))
+                    inc_start = (last_bd - timedelta(days=7)).isoformat()
+                    new_bond = _fetch_china_bond_10y_history(inc_start)
+                    merged = dict(cached_bond)
+                    merged.update(new_bond)
+                    return merged
+                return _fetch_china_bond_10y_history("2004-12-31")
+
             with ThreadPoolExecutor(max_workers=len(OFFICIAL_CODES) + 1) as pool:
-                futures = {code: pool.submit(_fetch_csindex_daily, code) for code in OFFICIAL_CODES}
-                bond_fut = pool.submit(_fetch_china_bond_10y_history, "2004-12-31")
+                futures = {code: pool.submit(_fetch_code, code) for code in OFFICIAL_CODES}
+                bond_fut = pool.submit(_fetch_bond)
                 series: dict[str, list[dict[str, Any]]] = {}
                 for code, fut in futures.items():
-                    rows = fut.result()
+                    try:
+                        rows = fut.result()
+                    except Exception:
+                        rows = cached_series.get(code) or []
                     if not rows:
                         raise RuntimeError(f"Empty CSIndex response for {code}")
                     series[code] = rows
                 try:
                     bond_history = bond_fut.result()
                 except Exception:
-                    bond_history = (cached or {}).get("bond10yHistory") or _generate_offline_bond_10y()
+                    bond_history = cached_bond or _generate_offline_bond_10y()
             payload = {
                 "series": series,
                 "bond10yHistory": bond_history,
-                "source": "中证指数官网官方数据（csindex.com.cn，基日 2004-12-31 至今）",
+                "source": "中证指数官网官方数据（csindex.com.cn，基日 2004-12-31 至今，支持增量更新）",
                 "fetchedAt": time.time(),
             }
             cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -545,6 +591,56 @@ def build_compound_growth_spec(daily: list[dict[str, Any]]) -> dict[str, Any]:
             {"name": "14%复利增长线", "rate": 14, "color": "#0ea5e9", "data": c14},
         ],
         "caption": "把复利曲线叠加在指数上，其实非常清晰：中证全指就围绕着年化10%的复利增长曲线在波动。未来随着时间的推移，会越来越难达到12%，也很难跌到8%。时间越长，这条线也就越稳",
+    }
+
+
+def build_csi300_compound_growth_spec(daily: list[dict[str, Any]]) -> dict[str, Any]:
+    """Build exact 1:1 aligned compound growth curves (6%/8%/10%/12%) overlaid on 000300 from base date."""
+    if not daily:
+        return {}
+    base_date = date.fromisoformat(daily[0]["date"])
+    base_val = float(daily[0]["close"]) or 1000.0
+
+    dates: list[str] = []
+    closes: list[float] = []
+    c6: list[float] = []
+    c8: list[float] = []
+    c10: list[float] = []
+    c12: list[float] = []
+
+    for row in daily:
+        dt = date.fromisoformat(row["date"])
+        years = max(0.0, (dt - base_date).days / 365.25)
+        dates.append(row["date"])
+        closes.append(round(float(row["close"]), 2))
+        c6.append(round(base_val * (1.06 ** years), 2))
+        c8.append(round(base_val * (1.08 ** years), 2))
+        c10.append(round(base_val * (1.10 ** years), 2))
+        c12.append(round(base_val * (1.12 ** years), 2))
+
+    last_years = max(1e-6, (date.fromisoformat(dates[-1]) - base_date).days / 365.25)
+    actual_cagr = round(((closes[-1] / base_val) ** (1.0 / last_years) - 1.0) * 100.0, 2)
+
+    return {
+        "code": "000300.SH",
+        "baseDate": dates[0],
+        "baseValue": round(base_val, 2),
+        "latestDate": dates[-1],
+        "latestClose": closes[-1],
+        "actualCagr": actual_cagr,
+        "yMin": 0,
+        "yMax": max(7000, int(math.ceil(max(closes) / 1000.0)) * 1000),
+        "yInterval": 1000,
+        "dates": dates,
+        "indexName": "沪深300指数",
+        "indexData": closes,
+        "curves": [
+            {"name": "6%复利增长线", "rate": 6, "color": "#f59e0b", "data": c6},
+            {"name": "8%复利增长线", "rate": 8, "color": "#eab308", "data": c8},
+            {"name": "10%复利增长线", "rate": 10, "color": "#84cc16", "data": c10},
+            {"name": "12%复利增长线", "rate": 12, "color": "#0ea5e9", "data": c12},
+        ],
+        "caption": "沪深300作为A股大盘蓝筹核心价格指数（不含现金分红再投资），自2004年底基日以来长期围绕年化 6%~8% 的复利增长曲线波动：牛市情绪高涨时曾向上突破 10%~12% 复利线，而在估值低迷期则往往回落至 6% 复利线附近获得长期支撑。若再叠加沪深300约 2%~2.5% 的历史股息率，其全收益长期回报中枢约在 8%~10%，正好衔接上方中证全指全收益与下方高股息红利低波全收益的收益阶梯。",
     }
 
 
@@ -960,6 +1056,11 @@ def build_csi_index_detail(
 
     return_comparison = build_return_comparison(bundle)
     compound_growth = build_compound_growth_spec(daily) if is_tri else None
+    csi300_compound_growth = (
+        build_csi300_compound_growth_spec(bundle["series"].get("000300") or [])
+        if is_tri
+        else None
+    )
     div_lowvol_compound_growth = (
         build_div_lowvol_compound_growth_spec(bundle["series"].get("H20269") or [])
         if is_tri
@@ -1005,6 +1106,7 @@ def build_csi_index_detail(
         "showFundamentals": not is_tri,
         "dataSourceNote": bundle["source"],
         "compoundGrowth": compound_growth,
+        "csi300CompoundGrowth": csi300_compound_growth,
         "divLowVolCompoundGrowth": div_lowvol_compound_growth,
         "statsAnalysis": stats_analysis,
         "divLowVolStatsAnalysis": div_lowvol_stats_analysis,

@@ -16,6 +16,7 @@ from urllib import parse as urllib_parse
 
 from data_provider import FinanceDataProvider
 from llm_client import (
+    LlmAnalysisCache,
     LlmConfig,
     LlmError,
     analyze_item,
@@ -75,12 +76,14 @@ def create_server(
     port: int = 4174,
     llm_config: LlmConfig | None = None,
     portfolio_path: Path | None = None,
+    llm_cache_path: Path | None = None,
     llm_analyzer=analyze_item,
     llm_chatter=chat_about_item,
     allow_network: bool = True,
 ) -> ThreadingHTTPServer:
     config = llm_config or load_llm_config(root)
     store = PortfolioStore(portfolio_path or (root / "data" / "portfolio.json"))
+    llm_cache = LlmAnalysisCache(llm_cache_path or (root / "data" / "llm_analysis_cache.json"))
     provider = FinanceDataProvider(store, allow_network=allow_network)
 
     class FinanceHandler(BaseHTTPRequestHandler):
@@ -142,6 +145,22 @@ def create_server(
             query = urllib_parse.parse_qs(parsed.query)
 
             if self.command in ("GET", "HEAD"):
+                if pathname == "/api/ai/cached":
+                    domain = (query.get("domain") or [""])[0]
+                    category = (query.get("category") or [""])[0]
+                    item_id = (query.get("id") or [""])[0]
+                    cached = llm_cache.get(domain, category, item_id)
+                    if cached:
+                        return self._send_json(
+                            200,
+                            {
+                                "cached": True,
+                                "analysis": cached["analysis"],
+                                "model": cached.get("model") or "",
+                                "updatedAt": cached.get("updatedAt") or "",
+                            },
+                        )
+                    return self._send_json(200, {"cached": False})
                 if pathname == "/api/health":
                     return self._send_json(
                         200,
@@ -208,8 +227,32 @@ def create_server(
                         detail = provider.get_detail(domain, category, item_id, range_key)
                     except KeyError as exc:
                         raise HttpError(404, str(exc)) from exc
-                    result = llm_analyzer(detail, config)
-                    return self._send_json(200, {"analysis": result["content"], "model": result["model"]})
+                    try:
+                        result = llm_analyzer(detail, config)
+                        rec = llm_cache.set(domain, category, item_id, result["content"], result["model"])
+                        return self._send_json(
+                            200,
+                            {
+                                "analysis": result["content"],
+                                "model": result["model"],
+                                "updatedAt": rec["updatedAt"],
+                                "fromCache": False,
+                            },
+                        )
+                    except LlmError:
+                        cached = llm_cache.get(domain, category, item_id)
+                        if cached:
+                            return self._send_json(
+                                200,
+                                {
+                                    "analysis": cached["analysis"],
+                                    "model": cached.get("model") or "cached",
+                                    "updatedAt": cached.get("updatedAt") or "",
+                                    "fromCache": True,
+                                    "fallbackNotice": "当前大模型不可用，已自动加载历史最新缓存解读。",
+                                },
+                            )
+                        raise
 
                 if pathname == "/api/ai/chat":
                     domain = str(body.get("domain") or "")

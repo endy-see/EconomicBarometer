@@ -624,10 +624,11 @@ class FunctionalMedicineService:
             raise KeyError(f"未找到论文：{pmcid}")
 
         zh_path = self.papers_dir / f"{meta['pmcid']}.zh.json"
-        if not force:
-            cached = self._read_json(zh_path)
-            if cached and cached.get("aiInterpretation"):
-                return cached
+        cached = self._read_json(zh_path)
+        if not force and cached and cached.get("aiInterpretation"):
+            return cached
+        if not llm_config.configured and cached and cached.get("aiInterpretation"):
+            return {**cached, "fromCache": True}
 
         downloaded = self.ensure_paper_downloaded(meta)
         abstract_text = "\n\n".join(downloaded.get("abstractParagraphs") or []) or meta.get("abstract") or ""

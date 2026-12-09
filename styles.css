@@ -2698,3 +2698,377 @@ td.cell-down {
   }
 }
 
+/* ===== Index Valuation Percentiles View (各大指数估值分位点) ===== */
+.iv-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.iv-view[hidden] {
+  display: none !important;
+}
+
+.iv-overview-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.iv-overview-head h2 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: #172321;
+}
+
+.iv-overview-summary {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #364741;
+}
+
+.iv-ctx-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.iv-ctx-pill {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #eff5f2;
+  color: #175c49;
+  border: 1px solid #d1e4dc;
+  white-space: nowrap;
+}
+
+.iv-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.iv-filter-btn {
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid #d6dfd9;
+  background: #ffffff;
+  color: #364741;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.iv-filter-btn:hover {
+  border-color: var(--moss, #176b55);
+  color: var(--moss, #176b55);
+}
+
+.iv-filter-btn.active {
+  background: var(--moss, #176b55);
+  border-color: var(--moss, #176b55);
+  color: #ffffff;
+}
+
+.iv-jump-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.iv-jump-pill {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #dfe5e0;
+  background: #f8faf8;
+  color: #243631;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.iv-jump-pill:hover {
+  transform: translateY(-1px);
+  border-color: var(--moss, #176b55);
+}
+
+.iv-jump-pill.is-opportunity {
+  background: #e9f7f0;
+  border-color: #a9dfc4;
+  color: #126143;
+}
+
+.iv-jump-pill.is-low {
+  background: #eef6f7;
+  border-color: #b7dbe0;
+  color: #145e68;
+}
+
+.iv-jump-pill.is-high {
+  background: #fef6e7;
+  border-color: #f3d296;
+  color: #935b0a;
+}
+
+.iv-jump-pill.is-danger {
+  background: #fdeceb;
+  border-color: #f2bdb9;
+  color: #a62f26;
+}
+
+.iv-matrix-wrap {
+  max-height: 440px;
+  overflow: auto;
+  border: 1px solid #e4e9e4;
+  border-radius: 8px;
+}
+
+.iv-matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.iv-matrix-table th,
+.iv-matrix-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #edf0ec;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.iv-matrix-table th {
+  position: sticky;
+  top: 0;
+  background: #f5f8f6;
+  color: #4a5b55;
+  font-weight: 700;
+  z-index: 1;
+}
+
+.iv-matrix-table th.num,
+.iv-matrix-table td.num {
+  text-align: right;
+  font-family: "DM Mono", monospace;
+}
+
+.iv-matrix-row {
+  cursor: pointer;
+  transition: background 0.12s ease;
+}
+
+.iv-matrix-row:hover {
+  background: #f2f8f5;
+}
+
+.iv-code-muted {
+  font-family: "DM Mono", monospace;
+  font-size: 11px;
+  color: #6b7c76;
+  margin-left: 4px;
+}
+
+.iv-pct-muted {
+  font-size: 11px;
+  color: #6b7c76;
+}
+
+.iv-mkt-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: #eef2f0;
+  color: #3f514b;
+}
+
+.iv-zone-pill {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.iv-zone-pill.is-opportunity {
+  background: #e6f6ee;
+  color: #0f6847;
+  border: 1px solid #a6dec2;
+}
+
+.iv-zone-pill.is-low {
+  background: #e8f4f7;
+  color: #135e6c;
+  border: 1px solid #b0d9e2;
+}
+
+.iv-zone-pill.is-fair {
+  background: #eff2f5;
+  color: #3d5160;
+  border: 1px solid #cfd8e0;
+}
+
+.iv-zone-pill.is-high {
+  background: #fef4e2;
+  color: #965908;
+  border: 1px solid #f2cf91;
+}
+
+.iv-zone-pill.is-danger {
+  background: #fdeae8;
+  color: #b12e24;
+  border: 1px solid #f0b8b3;
+}
+
+.iv-cards-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.iv-card-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.iv-card-title-row h2 {
+  margin: 0;
+  font-size: 15.5px;
+}
+
+.iv-order-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #176b55;
+  color: #ffffff;
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.iv-feat-dot {
+  margin-left: 3px;
+  font-size: 8px;
+  color: #d97706;
+  vertical-align: middle;
+}
+
+.stats-btn.active .iv-feat-dot {
+  color: #fde68a;
+}
+
+.iv-caption-wrap {
+  margin-top: 12px;
+}
+
+.iv-interp-box {
+  background: #f9fbf9;
+  border: 1px solid #e1e8e2;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.iv-interp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed #dbe3dc;
+}
+
+.iv-interp-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #172321;
+}
+
+.iv-action-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: #176b55;
+  background: #eaf5f0;
+  padding: 2px 9px;
+  border-radius: 6px;
+}
+
+.iv-interp-live {
+  margin: 0;
+  font-size: 12px;
+  font-family: "DM Mono", "PingFang SC", sans-serif;
+  color: #4b5c56;
+  background: #f1f5f2;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.iv-interp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.iv-interp-item {
+  background: #ffffff;
+  border: 1px solid #e5ebe6;
+  border-radius: 8px;
+  padding: 9px 11px;
+}
+
+.iv-interp-item.is-advice {
+  background: #f2f8f5;
+  border-color: #c5e0d5;
+}
+
+.iv-interp-k {
+  font-size: 12px;
+  font-weight: 700;
+  color: #176b55;
+  margin-bottom: 4px;
+}
+
+.iv-interp-v {
+  font-size: 12.5px;
+  line-height: 1.66;
+  color: #25342f;
+}
+
+@media (max-width: 1120px) {
+  .iv-interp-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ai-cache-meta {
+  font-size: 11.5px;
+  color: #176b55;
+  background: #edf6f2;
+  border: 1px solid #cce3d8;
+  border-radius: 6px;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+

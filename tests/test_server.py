@@ -118,6 +118,14 @@ class TestFinanceServer(unittest.TestCase):
         st, six_dim = self._request("GET", "/api/detail?domain=macro&category=indices&id=six-dimensions-market")
         self.assertEqual(st, 200)
         self.assertTrue(six_dim["isSixDimensions"])
+
+        st, tri_detail = self._request("GET", "/api/detail?domain=macro&category=indices&id=csi-all-share-tri")
+        self.assertEqual(st, 200)
+        self.assertTrue(tri_detail["compoundGrowth"]["dates"])
+        self.assertTrue(tri_detail["csi300CompoundGrowth"]["dates"])
+        self.assertEqual(tri_detail["csi300CompoundGrowth"]["code"], "000300.SH")
+        self.assertEqual(len(tri_detail["csi300CompoundGrowth"]["curves"]), 4)
+        self.assertTrue(tri_detail["divLowVolCompoundGrowth"]["dates"])
         self.assertEqual(len(six_dim["conclusion"]["radarAxes"]), 6)
         self.assertEqual(len(six_dim["dimensions"]), 6)
         for dim in six_dim["dimensions"]:
@@ -290,6 +298,86 @@ class TestFinanceServer(unittest.TestCase):
         self.assertEqual(d_prev["selector"]["month"], 9)
         self.assertNotEqual(d_nov["selector"]["nbs_latest_ym"], d_prev["selector"]["nbs_latest_ym"])
         self.assertLessEqual(d_prev["strategy"]["comm_pe"]["dates"][-1], "2025-09-30")
+
+    def test_index_valuation_percentiles_item_and_payload(self) -> None:
+        status, catalog = self._request("GET", "/api/catalog")
+        self.assertEqual(status, 200)
+        macro = next(d for d in catalog["domains"] if d["id"] == "macro")
+        indices_cat = next(c for c in macro["categories"] if c["id"] == "indices")
+        ids = [it["id"] for it in indices_cat["items"]]
+        tri_idx = ids.index("csi-all-share-tri")
+        self.assertEqual(ids[tri_idx + 1], "index-valuation-percentiles")
+        self.assertEqual(indices_cat["items"][tri_idx + 1]["name"], "各大指数估值分位点")
+
+        st, detail = self._request(
+            "GET",
+            "/api/detail?domain=macro&category=indices&id=index-valuation-percentiles",
+        )
+        self.assertEqual(st, 200)
+        self.assertEqual(detail["viewType"], "index-valuation")
+        iv = detail["indexValuation"]
+        self.assertEqual(len(iv["indices"]), 15)
+        self.assertEqual(iv["indices"][0]["id"], "csi-a500")
+        self.assertEqual(iv["indices"][-1]["id"], "ndx")
+        for it in iv["indices"]:
+            sa = it["statsAnalysis"]
+            self.assertTrue(sa["dates"])
+            for mk in ("pe", "pb", "dy", "erp", "ps", "pcf"):
+                self.assertIn(mk, sa["metrics"])
+                self.assertEqual(len(sa["metrics"][mk]["data"]), len(sa["dates"]))
+            interp = it["interpretation"]
+            self.assertTrue(interp["lineReading"])
+            self.assertTrue(interp["multiCheck"])
+            self.assertTrue(interp["crossModule"])
+            self.assertTrue(interp["advice"])
+
+    def test_llm_cache_fallback_and_privacy_isolation(self) -> None:
+            # 1. Verify cached analysis is returned when LLM is unavailable (simulating no API key / offline machine)
+            from llm_client import LlmAnalysisCache, LlmConfig, LlmError
+
+            with tempfile.TemporaryDirectory() as tmp:
+                cache_file = Path(tmp) / "llm_cache.json"
+                c = LlmAnalysisCache(cache_file)
+                c.set("macro", "indices", "csi-all-share", "历史缓存深度解读文本", "gpt-6-astra")
+                # Private stock analysis must NOT be persisted to git-tracked cache
+                c.set("mine", "stocks", "stk-00700", "私密持仓分析", "gpt-6-astra")
+                self.assertIsNone(c.get("mine", "stocks", "stk-00700"))
+                self.assertIsNotNone(c.get("macro", "indices", "csi-all-share"))
+
+                def _failing_llm(_detail, _cfg):
+                    raise LlmError(503, "LLM offline")
+
+                offline_cfg = LlmConfig(key="", model="", url="", auth_mode="bearer", configured=False, source="none")
+                srv = create_server(
+                    port=0,
+                    llm_config=offline_cfg,
+                    portfolio_path=Path(tmp) / "portfolio.json",
+                    llm_cache_path=cache_file,
+                    llm_analyzer=_failing_llm,
+                    allow_network=False,
+                )
+                t = threading.Thread(target=srv.serve_forever, daemon=True)
+                t.start()
+                try:
+                    base = f"http://127.0.0.1:{srv.server_address[1]}"
+                    with urllib_request.urlopen(f"{base}/api/ai/cached?domain=macro&category=indices&id=csi-all-share", timeout=5) as r:
+                        cached_resp = json.loads(r.read().decode("utf-8"))
+                    self.assertTrue(cached_resp["cached"])
+                    self.assertEqual(cached_resp["analysis"], "历史缓存深度解读文本")
+
+                    req = urllib_request.Request(
+                        f"{base}/api/ai/analyze",
+                        data=json.dumps({"domain": "macro", "category": "indices", "id": "csi-all-share", "range": "1Y"}).encode("utf-8"),
+                        headers={"Content-Type": "application/json"},
+                        method="POST",
+                    )
+                    with urllib_request.urlopen(req, timeout=5) as r:
+                        fb_resp = json.loads(r.read().decode("utf-8"))
+                    self.assertTrue(fb_resp["fromCache"])
+                    self.assertEqual(fb_resp["analysis"], "历史缓存深度解读文本")
+                finally:
+                    srv.shutdown()
+                    srv.server_close()
 
     def test_blocks_non_whitelisted_files(self) -> None:
         req = urllib_request.Request(f"{self.base_url}/server.py", method="GET")
