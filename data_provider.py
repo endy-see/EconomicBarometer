@@ -13,6 +13,7 @@ import hashlib
 import math
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
+from pathlib import Path
 from typing import Any
 
 from books_service import BOOK_CATEGORY_LABELS, VipBooksService
@@ -25,6 +26,7 @@ from functional_medicine_service import GROUP_DEFINITIONS, FunctionalMedicineSer
 from index_valuation_service import get_index_valuation_data
 from live_market_service import LiveMarketService
 from macro_strategy_service import build_macro_strategy_detail, load_macro_strategy_dataset
+from my_ebooks_service import MyEbooksService
 from portfolio_store import PortfolioStore
 from six_dimensions_service import (
     build_six_dimensions_detail,
@@ -407,6 +409,9 @@ class FinanceDataProvider:
         self.func_med = FunctionalMedicineService(
             papers_dir,
             allow_network=allow_network,
+        )
+        self.my_ebooks = MyEbooksService(
+            Path(__file__).resolve().parent / "data" / "cache" / "my_ebooks",
         )
         self._custom_handlers: dict[tuple[str, str], Any] = {}
 
@@ -824,23 +829,30 @@ class FinanceDataProvider:
                     "id": "books",
                     "label": "读书",
                     "categories": [
+                        *[
+                            {
+                                "id": cat_id,
+                                "label": BOOK_CATEGORY_LABELS[cat_id],
+                                "items": [
+                                    {
+                                        "id": f"book-{b['seq_no']}",
+                                        "code": f"#{b['seq_no']}",
+                                        "name": b["title"],
+                                        "meta": str(b.get("authors_text") or "").strip()[:24],
+                                        "value": f"豆瓣 {b['douban_rating']}" if b.get("douban_rating") else "精讲好书",
+                                        "changePct": None,
+                                        "subRight": f"{b['book_publish_year']}年" if b.get("book_publish_year") else "",
+                                    }
+                                    for b in self.books.get_books_by_category(cat_id)
+                                ],
+                            }
+                            for cat_id in ("invest", "business", "history", "other")
+                        ],
                         {
-                            "id": cat_id,
-                            "label": BOOK_CATEGORY_LABELS[cat_id],
-                            "items": [
-                                {
-                                    "id": f"book-{b['seq_no']}",
-                                    "code": f"#{b['seq_no']}",
-                                    "name": b["title"],
-                                    "meta": str(b.get("authors_text") or "").strip()[:24],
-                                    "value": f"豆瓣 {b['douban_rating']}" if b.get("douban_rating") else "精讲好书",
-                                    "changePct": None,
-                                    "subRight": f"{b['book_publish_year']}年" if b.get("book_publish_year") else "",
-                                }
-                                for b in self.books.get_books_by_category(cat_id)
-                            ],
-                        }
-                        for cat_id in ("invest", "business", "history", "other")
+                            "id": "my-ebooks",
+                            "label": "我的",
+                            "items": self.my_ebooks.get_catalog_items(),
+                        },
                     ],
                 },
                 {
@@ -945,7 +957,7 @@ class FinanceDataProvider:
                 return self._detail_macro_margin(item_id, range_key)
             if category == "indicators":
                 if item_id == "macro-strategy":
-                    return build_macro_strategy_detail(year=year, month=month)
+                    return build_macro_strategy_detail(year=year, month=month, allow_network=self.allow_network)
                 return self._detail_macro_indicator(item_id, range_key)
         elif domain == "micro":
             if category == "industries":
@@ -955,6 +967,8 @@ class FinanceDataProvider:
             if category == "reports":
                 return self._detail_micro_report(item_id, range_key)
         elif domain == "books":
+            if category == "my-ebooks":
+                return self.my_ebooks.get_ebook_detail(item_id)
             return self.books.get_book_detail(category, item_id)
         elif domain == "mine":
             if category == "stocks":

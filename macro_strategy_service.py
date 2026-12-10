@@ -410,7 +410,7 @@ def _is_dataset_complete(data: dict[str, Any]) -> bool:
     return True
 
 
-def load_macro_strategy_dataset(force_refresh: bool = False) -> dict[str, Any]:
+def load_macro_strategy_dataset(force_refresh: bool = False, allow_network: bool = True) -> dict[str, Any]:
     """Load or refresh the complete authoritative dataset for Macro Strategy.
 
     Guarantees per-series fallback: a transient network failure on one series
@@ -421,10 +421,14 @@ def load_macro_strategy_dataset(force_refresh: bool = False) -> dict[str, Any]:
         try:
             old = json.loads(CACHE_FILE.read_text(encoding="utf-8"))
             age = time.time() - CACHE_FILE.stat().st_mtime
+            if not allow_network and old:
+                return old
             if not force_refresh and age < CACHE_TTL and _is_dataset_complete(old):
                 return old
         except Exception:
             old = {}
+    if not allow_network:
+        return old
 
     old_cs = old.get("csindex") or {}
     old_tc = old.get("tencent") or {}
@@ -1091,9 +1095,10 @@ def build_macro_strategy_detail(
     year: int | None = None,
     month: int | None = None,
     force_refresh: bool = False,
+    allow_network: bool = True,
 ) -> dict[str, Any]:
     """Build full Macro Strategy payload sliced strictly to the selected (year, month)."""
-    dataset = load_macro_strategy_dataset(force_refresh=force_refresh)
+    dataset = load_macro_strategy_dataset(force_refresh=force_refresh, allow_network=allow_network)
     nbs_rows: list[dict[str, Any]] = dataset.get("nbs_rows") or []
     ppi_map: dict[str, float] = dataset.get("ppi_monthly") or {}
     cs = dataset.get("csindex") or {}

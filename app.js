@@ -46,6 +46,8 @@ const dom = {
   paperDetailView: document.getElementById('paper-detail-view'),
   macroStrategyView: document.getElementById('macro-strategy-view'),
   indexValuationView: document.getElementById('index-valuation-view'),
+  myEbookView: document.getElementById('my-ebook-view'),
+  ebookJumpBookmarkBtn: document.getElementById('ebook-jump-bookmark-btn'),
   chartSection: document.getElementById('chart-section'),
   summarySection: document.getElementById('summary-section'),
   chartTitle: document.getElementById('chart-title'),
@@ -2435,6 +2437,1009 @@ function renderIndexValuation(detail) {
   });
 }
 
+let _ebookKeyHandler = null;
+let _ebookResizeHandler = null;
+let _ebookDocClickHandler = null;
+
+function paginateEbookChapters(chapters, metrics) {
+  const fontPx = metrics?.fontPx || 17;
+  const lineH = fontPx * 1.92;
+  const contentW = Math.min(820, Math.max(380, (metrics?.width || 760) - 88));
+  const charsPerLine = Math.max(18, Math.floor(contentW / (fontPx * 1.03)));
+  // Reserve space for top/bottom padding, running header, and page folio so 1 page ALWAYS fits in 1 screen with 0 scroll
+  const bodyH = Math.max(360, (metrics?.height || 620) - 128);
+
+  const pages = [];
+  const chapterFirstPage = new Map();
+
+  for (const ch of chapters) {
+    chapterFirstPage.set(ch.index, pages.length);
+    let buf = [];
+    let usedH = 0;
+    let partIdx = 0;
+
+    const getMaxH = () => (partIdx === 0 ? bodyH - 72 : bodyH);
+
+    const flush = () => {
+      if (!buf.length) return;
+      pages.push({
+        chapterIndex: ch.index,
+        chapterTitle: ch.title,
+        isChapterStart: partIdx === 0,
+        blocks: buf,
+      });
+      buf = [];
+      usedH = 0;
+      partIdx += 1;
+    };
+
+    const estimateBlockH = (b) => {
+      const txt = b.text || '';
+      if (b.type === 'h2') {
+        const lines = Math.max(1, Math.ceil(txt.length / Math.max(12, Math.floor(charsPerLine * 0.82))));
+        return lines * (fontPx * 1.18 * 1.55) + fontPx * 1.7;
+      }
+      if (b.type === 'h3') {
+        const lines = Math.max(1, Math.ceil(txt.length / Math.max(14, Math.floor(charsPerLine * 0.92))));
+        return lines * (fontPx * 1.05 * 1.55) + fontPx * 1.3;
+      }
+      if (b.type === 'quote') {
+        const lines = Math.max(1, Math.ceil(txt.length / Math.max(14, charsPerLine - 3)));
+        return lines * lineH + fontPx * 2.1;
+      }
+      const lines = Math.max(1, Math.ceil((txt.length + 2) / charsPerLine));
+      return lines * lineH + fontPx * 0.95;
+    };
+
+    for (const origBlock of ch.blocks || []) {
+      const maxH = getMaxH();
+      const bh = estimateBlockH(origBlock);
+      if (bh <= maxH) {
+        if (buf.length > 0 && usedH + bh > maxH) {
+          flush();
+        }
+        buf.push(origBlock);
+        usedH += bh;
+      } else {
+        // Split very long paragraph cleanly along sentence boundaries so it never overflows a single page
+        const text = origBlock.text || '';
+        const maxCharsChunk = Math.max(120, Math.floor((maxH / lineH - 1.5) * charsPerLine));
+        let cursor = 0;
+        while (cursor < text.length) {
+          let end = Math.min(text.length, cursor + maxCharsChunk);
+          if (end < text.length) {
+            const slice = text.slice(cursor, end);
+            const lastStop = Math.max(slice.lastIndexOf('。'), slice.lastIndexOf('！'), slice.lastIndexOf('？'), slice.lastIndexOf('；'));
+            if (lastStop > maxCharsChunk * 0.45) {
+              end = cursor + lastStop + 1;
+            }
+          }
+          const subBlock = { type: origBlock.type, text: text.slice(cursor, end) };
+          const sh = estimateBlockH(subBlock);
+          if (buf.length > 0 && usedH + sh > getMaxH()) {
+            flush();
+          }
+          buf.push(subBlock);
+          usedH += sh;
+          cursor = end;
+        }
+      }
+    }
+    flush();
+  }
+  return { pages, chapterFirstPage };
+}
+
+function renderBlocksHtml(blocks) {
+  return (blocks || [])
+    .map((b) => {
+      const t = escapeHtml(b.text || '');
+      if (b.type === 'h2') return `<h3 class="ebook-sub-h2">${t}</h3>`;
+      if (b.type === 'h3') return `<h4 class="ebook-sub-h3">${t}</h4>`;
+      if (b.type === 'quote') return `<blockquote class="ebook-quote">${t}</blockquote>`;
+      return `<p class="ebook-para">${t}</p>`;
+    })
+    .join('');
+}
+
+function renderMyEbookView(detail) {
+  disposeBookMindmap();
+  if (_ebookKeyHandler) {
+    window.removeEventListener('keydown', _ebookKeyHandler);
+    _ebookKeyHandler = null;
+  }
+  if (_ebookResizeHandler) {
+    window.removeEventListener('resize', _ebookResizeHandler);
+    _ebookResizeHandler = null;
+  }
+  if (_ebookDocClickHandler) {
+    document.removeEventListener('mousedown', _ebookDocClickHandler);
+    _ebookDocClickHandler = null;
+  }
+  document.getElementById('eb-selection-popover')?.remove();
+
+  const root = dom.myEbookView;
+  root.innerHTML = '';
+  const eb = detail.ebook;
+  if (!eb) return;
+
+  const chapters = eb.chapters || [];
+  const FONT_PX_MAP = { sm: 15, md: 17, lg: 19.5 };
+
+  // Restore saved reading state, bookmark & reading notes per book
+  const storeKey = `ff_ebook_state_${eb.id}`;
+  const bmKey = `ff_ebook_bm_${eb.id}`;
+  const notesKey = `ff_ebook_notes_${eb.id}`;
+  let saved = {};
+  let localBm = null;
+  let localNotes = [];
+  try {
+    saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
+    localBm = JSON.parse(localStorage.getItem(bmKey) || 'null');
+    localNotes = JSON.parse(localStorage.getItem(notesKey) || '[]');
+  } catch {
+    saved = {};
+    localBm = null;
+    localNotes = [];
+  }
+
+  const serverNotes = Array.isArray(detail.notes) ? detail.notes : [];
+  const initialNotes = serverNotes.length ? serverNotes : (Array.isArray(localNotes) ? localNotes : []);
+  // Server bookmark is authoritative: default is null (no bookmark) unless user explicitly clicked to save one.
+  const hasServerBmField = Object.prototype.hasOwnProperty.call(detail, 'bookmark');
+  const initialBookmark = hasServerBmField ? (detail.bookmark || null) : (localBm || null);
+  if (hasServerBmField) {
+    try {
+      if (initialBookmark) localStorage.setItem(bmKey, JSON.stringify(initialBookmark));
+      else localStorage.removeItem(bmKey);
+    } catch {
+      // ignore storage errors
+    }
+  }
+
+  const rState = {
+    mode: saved.mode === 'scroll' ? 'scroll' : 'page', // 'page' | 'scroll'
+    theme: ['paper', 'sepia', 'dark'].includes(saved.theme) ? saved.theme : 'sepia',
+    fontSize: ['sm', 'md', 'lg'].includes(saved.fontSize) ? saved.fontSize : 'md',
+    pageIdx: 0,
+    chapterIdx: 1,
+    bookmark: initialBookmark,
+    notes: initialNotes,
+    expandedNoteChapters: new Set(initialNotes.map((n) => Number(n.chapterIdx))),
+    showAllNoteChapters: false,
+    asideTab: 'toc', // 'toc' | 'intro' | 'mindmap'
+    mmDepth: 2,
+    mmExpanded: false,
+  };
+
+  let pages = [];
+  let chapterFirstPage = new Map();
+  let totalPages = 1;
+
+  // Persist only display preferences; browsing/skipping pages never alters the user's explicit bookmark.
+  const persist = () => {
+    try {
+      localStorage.setItem(
+        storeKey,
+        JSON.stringify({
+          mode: rState.mode,
+          theme: rState.theme,
+          fontSize: rState.fontSize,
+        }),
+      );
+    } catch {
+      // ignore storage errors
+    }
+  };
+
+  const layout = document.createElement('div');
+  layout.className = 'ebook-layout';
+  layout.innerHTML = `
+    <section class="ebook-reader-pane theme-${rState.theme} font-${rState.fontSize}" aria-label="电子书正文阅读区">
+      <div class="ebook-toolbar">
+        <div class="ebook-tool-group">
+          <div class="ebook-seg" data-eb-mode-group>
+            <button type="button" class="ebook-seg-btn${rState.mode === 'page' ? ' active' : ''}" data-eb-mode="page">翻页阅读</button>
+            <button type="button" class="ebook-seg-btn${rState.mode === 'scroll' ? ' active' : ''}" data-eb-mode="scroll">滚动阅读</button>
+          </div>
+          <div class="ebook-seg" data-eb-font-group title="字号大小">
+            <button type="button" class="ebook-seg-btn${rState.fontSize === 'sm' ? ' active' : ''}" data-eb-font="sm">A-</button>
+            <button type="button" class="ebook-seg-btn${rState.fontSize === 'md' ? ' active' : ''}" data-eb-font="md">A</button>
+            <button type="button" class="ebook-seg-btn${rState.fontSize === 'lg' ? ' active' : ''}" data-eb-font="lg">A+</button>
+          </div>
+          <div class="ebook-seg" data-eb-theme-group title="阅读背景">
+            <button type="button" class="ebook-seg-btn${rState.theme === 'paper' ? ' active' : ''}" data-eb-theme="paper">纸白</button>
+            <button type="button" class="ebook-seg-btn${rState.theme === 'sepia' ? ' active' : ''}" data-eb-theme="sepia">护眼</button>
+            <button type="button" class="ebook-seg-btn${rState.theme === 'dark' ? ' active' : ''}" data-eb-theme="dark">夜间</button>
+          </div>
+        </div>
+        <div class="ebook-tool-right">
+          <div class="ebook-progress-label" id="eb-progress-label">--</div>
+          <button type="button" class="ebook-bookmark-btn" id="eb-bookmark-btn" aria-pressed="false" title="将当前页设为阅读书签">
+            <svg class="ebook-bm-icon" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+              <path d="M3.5 2A1.5 1.5 0 0 1 5 0.5h6A1.5 1.5 0 0 1 12.5 2v13.1a.4.4 0 0 1-.64.32L8 12.6l-3.86 2.82a.4.4 0 0 1-.64-.32V2z" stroke="currentColor" stroke-width="1.35" fill="none"/>
+            </svg>
+            <span class="ebook-bm-text">书签</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="ebook-progress-track"><div class="ebook-progress-fill" id="eb-progress-fill"></div></div>
+
+      <div class="ebook-paper-body" id="eb-paper-body" tabindex="0"></div>
+
+      <div class="ebook-footer-nav" id="eb-footer-nav">
+        <button type="button" class="ebook-nav-btn" id="eb-prev-btn">← 上一页</button>
+        <div class="ebook-page-jump" id="eb-page-jump-wrap">
+          <span>第</span>
+          <input type="number" id="eb-page-input" min="1" max="1" value="1" />
+          <span id="eb-page-total">/ 1 页</span>
+          <span class="ebook-key-hint">（支持键盘 ← / → 翻页）</span>
+        </div>
+        <button type="button" class="ebook-nav-btn" id="eb-next-btn">下一页 →</button>
+      </div>
+    </section>
+
+    <aside class="ebook-aside-pane" aria-label="目录、简介与核心要点脑图">
+      <div class="ebook-aside-tabs">
+        <button type="button" class="ebook-aside-tab active" data-eb-aside="toc">目录 (${chapters.length})</button>
+        <button type="button" class="ebook-aside-tab" data-eb-aside="intro" id="eb-aside-intro-tab">内容简介</button>
+        <button type="button" class="ebook-aside-tab" data-eb-aside="mindmap">核心脑图</button>
+      </div>
+
+      <div class="ebook-aside-panel" data-eb-panel="toc">
+        <div class="ebook-toc-search-wrap">
+          <input type="search" id="eb-toc-search" class="ebook-toc-search" placeholder="筛选章节目录…" />
+        </div>
+        <div class="ebook-toc-list" id="eb-toc-list"></div>
+      </div>
+
+      <div class="ebook-aside-panel" data-eb-panel="intro" hidden>
+        <div class="ebook-intro-card">
+          <h3 class="ebook-intro-title">${escapeHtml(eb.title)}</h3>
+          <div class="ebook-intro-meta">
+            <span><strong>作者：</strong>${escapeHtml(eb.author || '--')}</span>
+            <span><strong>格式：</strong>${escapeHtml(eb.format || 'EPUB')} (${Number(eb.fileSizeMb || 0).toFixed(2)} MB)</span>
+            <span><strong>篇幅：</strong>${eb.chapterCount || 0} 章 · 约 ${((eb.wordCount || 0) / 10000).toFixed(1)} 万字</span>
+            <span><strong>缓存：</strong>data/cache/my_ebooks/${escapeHtml(eb.id)}.json</span>
+          </div>
+          <div class="ebook-intro-section-title">内容简介</div>
+          <p class="ebook-intro-text">${escapeHtml(eb.intro || '暂无内容简介。')}</p>
+
+          <div class="ebook-notes-block" id="eb-notes-block">
+            <div class="ebook-notes-head">
+              <div class="ebook-notes-title-wrap">
+                <span class="ebook-intro-section-title" style="margin:0">读书笔记</span>
+                <span class="ebook-notes-count" id="eb-notes-count">0</span>
+              </div>
+              <div class="ebook-notes-actions">
+                <button type="button" class="ebook-notes-mini-btn" id="eb-notes-toggle-scope" title="切换仅显示有笔记章节或全部目录">全部章节</button>
+                <button type="button" class="ebook-notes-mini-btn" id="eb-notes-expand-all">展开</button>
+                <button type="button" class="ebook-notes-mini-btn" id="eb-notes-collapse-all">收起</button>
+              </div>
+            </div>
+            <div class="ebook-notes-tree" id="eb-notes-tree"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ebook-aside-panel" data-eb-panel="mindmap" hidden>
+        <div class="ebook-mm-toolbar">
+          <button type="button" class="ebook-mm-btn active" data-eb-mm-depth="3">全展开</button>
+          <button type="button" class="ebook-mm-btn" data-eb-mm-depth="1">一级</button>
+          <button type="button" class="ebook-mm-btn" data-eb-mm-reset="1">重置</button>
+          <button type="button" class="ebook-mm-btn is-accent" id="eb-mm-fullscreen">放大查看 ⤢</button>
+        </div>
+        <div id="eb-mindmap-chart" class="ebook-mindmap-chart" role="img" aria-label="${escapeHtml(eb.title)} 核心要点脑图"></div>
+        <p class="ebook-mm-hint">提示：支持滚轮缩放、拖拽平移、点击节点折叠/展开，或点击「放大查看」全屏浏览。</p>
+      </div>
+    </aside>
+  `;
+  root.appendChild(layout);
+
+  const readerPane = layout.querySelector('.ebook-reader-pane');
+  const paperBody = layout.querySelector('#eb-paper-body');
+  const progressLabel = layout.querySelector('#eb-progress-label');
+  const bookmarkBtn = layout.querySelector('#eb-bookmark-btn');
+  const bookmarkTextEl = bookmarkBtn.querySelector('.ebook-bm-text');
+  const progressFill = layout.querySelector('#eb-progress-fill');
+  const prevBtn = layout.querySelector('#eb-prev-btn');
+  const nextBtn = layout.querySelector('#eb-next-btn');
+  const pageJumpWrap = layout.querySelector('#eb-page-jump-wrap');
+  const pageInput = layout.querySelector('#eb-page-input');
+  const pageTotalEl = layout.querySelector('#eb-page-total');
+  const tocListEl = layout.querySelector('#eb-toc-list');
+  const tocSearchEl = layout.querySelector('#eb-toc-search');
+  const mmChartEl = layout.querySelector('#eb-mindmap-chart');
+  const introTabBtn = layout.querySelector('#eb-aside-intro-tab');
+  const notesCountEl = layout.querySelector('#eb-notes-count');
+  const notesTreeEl = layout.querySelector('#eb-notes-tree');
+  const notesScopeBtn = layout.querySelector('#eb-notes-toggle-scope');
+  const notesExpandAllBtn = layout.querySelector('#eb-notes-expand-all');
+  const notesCollapseAllBtn = layout.querySelector('#eb-notes-collapse-all');
+
+  function persistLocalNotes() {
+    try {
+      localStorage.setItem(notesKey, JSON.stringify(rState.notes));
+    } catch {
+      // ignore storage errors
+    }
+  }
+
+  function showEbookToast(msg) {
+    let toast = document.getElementById('eb-toast');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.id = 'eb-toast';
+      toast.className = 'ebook-toast';
+      document.body.appendChild(toast);
+    }
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toast._timer);
+    toast._timer = setTimeout(() => toast.classList.remove('is-show'), 2200);
+  }
+
+  function renderNotesTree() {
+    const notes = rState.notes || [];
+    notesCountEl.textContent = String(notes.length);
+    introTabBtn.textContent = notes.length ? `简介·笔记(${notes.length})` : '内容简介';
+    notesScopeBtn.textContent = rState.showAllNoteChapters ? '仅看有笔记' : '全部章节';
+
+    // Group notes by chapterIdx, each sorted by pageNo ascending
+    const grouped = new Map();
+    for (const n of notes) {
+      const cIdx = Number(n.chapterIdx) || 1;
+      if (!grouped.has(cIdx)) grouped.set(cIdx, []);
+      grouped.get(cIdx).push(n);
+    }
+    for (const arr of grouped.values()) {
+      arr.sort((a, b) => (Number(a.pageNo) || 1) - (Number(b.pageNo) || 1));
+    }
+
+    const visibleChapters = rState.showAllNoteChapters
+      ? chapters
+      : chapters.filter((ch) => grouped.has(ch.index));
+
+    notesTreeEl.innerHTML = '';
+    if (!visibleChapters.length) {
+      notesTreeEl.innerHTML =
+        '<p class="ebook-notes-empty">暂无读书笔记。在左侧正文中划选任意文字，点击弹出框第一项「加入笔记」，即可按章节与页码自动归档到这里。</p>';
+      return;
+    }
+
+    for (const ch of visibleChapters) {
+      const chNotes = grouped.get(ch.index) || [];
+      const isOpen = rState.expandedNoteChapters.has(ch.index);
+      const node = document.createElement('div');
+      node.className = `ebook-note-branch${isOpen ? ' is-open' : ''}${chNotes.length ? ' has-notes' : ''}`;
+
+      const headerBtn = document.createElement('button');
+      headerBtn.type = 'button';
+      headerBtn.className = 'ebook-note-branch-head';
+      headerBtn.setAttribute('aria-expanded', String(isOpen));
+      headerBtn.innerHTML = `
+        <span class="ebook-note-chevron">${isOpen ? '▾' : '▸'}</span>
+        <span class="ebook-note-ch-num">${String(ch.index).padStart(2, '0')}</span>
+        <span class="ebook-note-ch-title">${escapeHtml(ch.title)}</span>
+        <span class="ebook-note-ch-cnt">${chNotes.length}</span>
+      `;
+      headerBtn.addEventListener('click', () => {
+        if (rState.expandedNoteChapters.has(ch.index)) {
+          rState.expandedNoteChapters.delete(ch.index);
+        } else {
+          rState.expandedNoteChapters.add(ch.index);
+        }
+        renderNotesTree();
+      });
+      node.appendChild(headerBtn);
+
+      if (isOpen) {
+        const list = document.createElement('ul');
+        list.className = 'ebook-notes-list';
+        if (!chNotes.length) {
+          list.innerHTML = '<li class="ebook-note-empty-ch">该章节暂无笔记</li>';
+        } else {
+          for (const note of chNotes) {
+            const li = document.createElement('li');
+            li.className = 'ebook-note-item';
+            const pNo = Math.max(1, Number(note.pageNo) || 1);
+            li.innerHTML = `
+              <div class="ebook-note-item-top">
+                <button type="button" class="ebook-note-page-btn" title="跳回第 ${pNo} 页原文">P.${pNo}</button>
+                <span class="ebook-note-time">${escapeHtml(note.createdAt || '')}</span>
+                <button type="button" class="ebook-note-del-btn" title="删除此条笔记" aria-label="删除笔记">✕</button>
+              </div>
+              <div class="ebook-note-quote">${escapeHtml(note.text || '')}</div>
+            `;
+            li.querySelector('.ebook-note-page-btn').addEventListener('click', () => {
+              rState.chapterIdx = ch.index;
+              const targetPage = Math.min(totalPages - 1, Math.max(0, pNo - 1));
+              rState.pageIdx = targetPage;
+              persist();
+              renderReaderBody();
+              if (rState.mode === 'scroll') {
+                const targetSec = paperBody.querySelector(`[data-scroll-ch="${ch.index}"]`);
+                if (targetSec) targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }
+            });
+            li.querySelector('.ebook-note-del-btn').addEventListener('click', async () => {
+              rState.notes = rState.notes.filter((x) => x.id !== note.id);
+              persistLocalNotes();
+              renderNotesTree();
+              try {
+                await fetch(
+                  `/api/ebooks/notes?bookId=${encodeURIComponent(eb.id)}&noteId=${encodeURIComponent(note.id)}`,
+                  { method: 'DELETE' },
+                );
+              } catch {
+                // ignore offline delete error
+              }
+            });
+            list.appendChild(li);
+          }
+        }
+        node.appendChild(list);
+      }
+      notesTreeEl.appendChild(node);
+    }
+  }
+
+  notesScopeBtn.addEventListener('click', () => {
+    rState.showAllNoteChapters = !rState.showAllNoteChapters;
+    renderNotesTree();
+  });
+  notesExpandAllBtn.addEventListener('click', () => {
+    const targetChs = rState.showAllNoteChapters
+      ? chapters.map((c) => c.index)
+      : [...new Set((rState.notes || []).map((n) => Number(n.chapterIdx)))];
+    rState.expandedNoteChapters = new Set(targetChs);
+    renderNotesTree();
+  });
+  notesCollapseAllBtn.addEventListener('click', () => {
+    rState.expandedNoteChapters.clear();
+    renderNotesTree();
+  });
+
+  // Floating text-selection popover inside the reading area ("加入笔记" as the 1st option)
+  const popover = document.createElement('div');
+  popover.id = 'eb-selection-popover';
+  popover.className = 'ebook-sel-popover';
+  popover.hidden = true;
+  popover.innerHTML = `
+    <button type="button" class="ebook-sel-btn is-primary" data-sel-act="add-note">📝 加入笔记</button>
+    <span class="ebook-sel-sep"></span>
+    <button type="button" class="ebook-sel-btn" data-sel-act="copy">复制</button>
+    <button type="button" class="ebook-sel-btn" data-sel-act="ask-ai">问 AI</button>
+  `;
+  document.body.appendChild(popover);
+
+  let pendingSelection = null;
+
+  function hideSelectionPopover() {
+    popover.hidden = true;
+    pendingSelection = null;
+  }
+
+  function switchAsideTab(tab) {
+    rState.asideTab = tab;
+    layout.querySelectorAll('[data-eb-aside]').forEach((b) => b.classList.toggle('active', b.dataset.ebAside === tab));
+    layout.querySelectorAll('[data-eb-panel]').forEach((p) => {
+      p.hidden = p.dataset.ebPanel !== tab;
+    });
+    if (tab === 'mindmap') {
+      setTimeout(() => renderMindmap(mmChartEl), 40);
+    }
+  }
+
+  paperBody.addEventListener('mouseup', () => {
+    setTimeout(() => {
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed) {
+        hideSelectionPopover();
+        return;
+      }
+      const selectedText = sel.toString().replace(/\s+/g, ' ').trim();
+      if (!selectedText || selectedText.length < 2) {
+        hideSelectionPopover();
+        return;
+      }
+      const anchorNode = sel.anchorNode;
+      if (!anchorNode || !paperBody.contains(anchorNode)) {
+        hideSelectionPopover();
+        return;
+      }
+      const range = sel.getRangeAt(0);
+      const rect = range.getBoundingClientRect();
+      if (!rect || (rect.width === 0 && rect.height === 0)) {
+        hideSelectionPopover();
+        return;
+      }
+
+      // Detect chapter & page accurately in both Page mode and Scroll mode
+      let chIdx = rState.chapterIdx;
+      let pageNo = rState.pageIdx + 1;
+      if (rState.mode === 'scroll') {
+        const el = anchorNode.nodeType === 1 ? anchorNode : anchorNode.parentElement;
+        const sec = el?.closest?.('[data-scroll-ch]');
+        if (sec) {
+          chIdx = Number(sec.dataset.scrollCh) || rState.chapterIdx;
+          pageNo = (chapterFirstPage.get(chIdx) ?? rState.pageIdx) + 1;
+        }
+      }
+      const chObj = chapters.find((c) => c.index === chIdx);
+      pendingSelection = {
+        text: selectedText,
+        chapterIdx: chIdx,
+        chapterTitle: chObj?.title || pages[rState.pageIdx]?.chapterTitle || `第 ${chIdx} 章`,
+        pageNo,
+      };
+
+      popover.hidden = false;
+      const popW = popover.offsetWidth || 220;
+      const popH = popover.offsetHeight || 36;
+      const left = Math.min(window.innerWidth - popW - 12, Math.max(12, rect.left + rect.width / 2 - popW / 2));
+      const top = Math.max(12, rect.top - popH - 10);
+      popover.style.left = `${left}px`;
+      popover.style.top = `${top}px`;
+    }, 10);
+  });
+
+  popover.addEventListener('mousedown', (e) => {
+    e.preventDefault(); // Keep selection visually intact while clicking toolbar buttons
+  });
+
+  popover.addEventListener('click', async (e) => {
+    const btn = e.target.closest('[data-sel-act]');
+    if (!btn || !pendingSelection) return;
+    const act = btn.dataset.selAct;
+    const snap = { ...pendingSelection };
+    hideSelectionPopover();
+    window.getSelection()?.removeAllRanges();
+
+    if (act === 'copy') {
+      try {
+        await navigator.clipboard.writeText(snap.text);
+        showEbookToast('已复制选中文字');
+      } catch {
+        showEbookToast('复制失败，请使用 Ctrl+C');
+      }
+      return;
+    }
+
+    if (act === 'ask-ai') {
+      const chatInput = document.getElementById('ai-chat-input');
+      if (chatInput) {
+        chatInput.value = `请帮我深入解读《${eb.title}》中这段话：\n「${snap.text}」`;
+        chatInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        chatInput.focus();
+      }
+      return;
+    }
+
+    if (act === 'add-note') {
+      const tempId = `note-local-${Date.now()}`;
+      const localRec = {
+        id: tempId,
+        chapterIdx: snap.chapterIdx,
+        chapterTitle: snap.chapterTitle,
+        pageNo: snap.pageNo,
+        text: snap.text,
+        createdAt: new Date().toLocaleString('zh-CN', { hour12: false }).slice(0, 16),
+      };
+      rState.notes = [...rState.notes, localRec].sort(
+        (a, b) => (Number(a.chapterIdx) || 1) - (Number(b.chapterIdx) || 1) || (Number(a.pageNo) || 1) - (Number(b.pageNo) || 1),
+      );
+      rState.expandedNoteChapters.add(snap.chapterIdx);
+      persistLocalNotes();
+      switchAsideTab('intro');
+      renderNotesTree();
+      layout.querySelector('#eb-notes-block')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      showEbookToast(`已加入「${snap.chapterTitle}」读书笔记 (P.${snap.pageNo})`);
+
+      try {
+        const resp = await fetch('/api/ebooks/notes', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ bookId: eb.id, note: snap }),
+        });
+        if (resp.ok) {
+          const res = await resp.json();
+          if (Array.isArray(res.notes)) {
+            rState.notes = res.notes;
+            persistLocalNotes();
+            renderNotesTree();
+          }
+        }
+      } catch {
+        // Keep local note if offline
+      }
+    }
+  });
+
+  _ebookDocClickHandler = (e) => {
+    if (!popover.hidden && !popover.contains(e.target) && !paperBody.contains(e.target)) {
+      hideSelectionPopover();
+    }
+  };
+  document.addEventListener('mousedown', _ebookDocClickHandler);
+
+  function isCurrentPageBookmarked() {
+    const bm = rState.bookmark;
+    if (!bm) return false;
+    if (rState.mode === 'page') {
+      return Number(bm.pageIdx) === rState.pageIdx;
+    }
+    return Number(bm.chapterIdx) === rState.chapterIdx;
+  }
+
+  function syncBookmarkUI() {
+    const bm = rState.bookmark;
+    const activeHere = isCurrentPageBookmarked();
+    bookmarkBtn.classList.toggle('is-bookmarked', activeHere);
+    bookmarkBtn.setAttribute('aria-pressed', String(activeHere));
+    bookmarkTextEl.textContent = activeHere ? '已设书签' : '书签';
+    bookmarkBtn.title = activeHere
+      ? '当前页已设为书签（再次点击可取消）'
+      : '点击将当前页设为阅读书签';
+
+    if (dom.ebookJumpBookmarkBtn) {
+      dom.ebookJumpBookmarkBtn.hidden = false;
+      if (bm) {
+        const targetPage = Math.min(totalPages, Math.max(1, Number(bm.pageIdx || 0) + 1));
+        dom.ebookJumpBookmarkBtn.disabled = false;
+        dom.ebookJumpBookmarkBtn.classList.add('has-bookmark');
+        dom.ebookJumpBookmarkBtn.textContent = `跳到书签页 · P.${targetPage}`;
+        dom.ebookJumpBookmarkBtn.title = `跳回上次书签：${bm.chapterTitle || ''}（第 ${targetPage} 页${bm.savedAt ? ' · ' + bm.savedAt : ''}）`;
+      } else {
+        dom.ebookJumpBookmarkBtn.disabled = true;
+        dom.ebookJumpBookmarkBtn.classList.remove('has-bookmark');
+        dom.ebookJumpBookmarkBtn.textContent = '跳到书签页（未设置）';
+        dom.ebookJumpBookmarkBtn.title = '请先在阅读页右上角点击「书签」记录当前阅读位置';
+      }
+    }
+
+    // Highlight bookmarked chapter badge in right TOC
+    tocListEl.querySelectorAll('.ebook-toc-item').forEach((btn) => {
+      const idx = Number(btn.dataset.chIndex);
+      btn.classList.toggle('has-bm', Boolean(bm && Number(bm.chapterIdx) === idx));
+    });
+  }
+
+  async function saveBookmarkState(nextBm) {
+    rState.bookmark = nextBm;
+    try {
+      if (nextBm) localStorage.setItem(bmKey, JSON.stringify(nextBm));
+      else localStorage.removeItem(bmKey);
+    } catch {
+      // ignore localStorage errors
+    }
+    syncBookmarkUI();
+    try {
+      await fetch('/api/ebooks/bookmark', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ bookId: eb.id, bookmark: nextBm }),
+      });
+    } catch {
+      // keep local bookmark even if offline
+    }
+  }
+
+  bookmarkBtn.addEventListener('click', () => {
+    if (isCurrentPageBookmarked()) {
+      saveBookmarkState(null);
+      return;
+    }
+    const curCh = chapters.find((c) => c.index === rState.chapterIdx);
+    const curPageObj = pages[rState.pageIdx];
+    const nextBm = {
+      pageIdx: rState.mode === 'page' ? rState.pageIdx : (chapterFirstPage.get(rState.chapterIdx) ?? 0),
+      chapterIdx: rState.chapterIdx,
+      chapterTitle: (curPageObj?.chapterTitle || curCh?.title || '').slice(0, 60),
+      mode: rState.mode,
+      totalPages,
+      savedAt: new Date().toLocaleString('zh-CN', { hour12: false }),
+    };
+    saveBookmarkState(nextBm);
+  });
+
+  if (dom.ebookJumpBookmarkBtn) {
+    dom.ebookJumpBookmarkBtn.onclick = () => {
+      const bm = rState.bookmark;
+      if (!bm) return;
+      const targetCh = Math.min(chapters.length, Math.max(1, Number(bm.chapterIdx) || 1));
+      let targetPage = Number(bm.pageIdx);
+      if (!Number.isFinite(targetPage) || targetPage < 0 || targetPage >= totalPages) {
+        targetPage = chapterFirstPage.get(targetCh) ?? 0;
+      }
+      rState.chapterIdx = targetCh;
+      rState.pageIdx = targetPage;
+      persist();
+      renderReaderBody();
+      if (rState.mode === 'scroll') {
+        const targetSec = paperBody.querySelector(`[data-scroll-ch="${targetCh}"]`);
+        if (targetSec) targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+  }
+
+  function recomputePagination(keepChapter = false) {
+    const prevChapter = rState.chapterIdx;
+    const rect = paperBody.getBoundingClientRect();
+    const res = paginateEbookChapters(chapters, {
+      fontPx: FONT_PX_MAP[rState.fontSize] || 17,
+      width: rect.width || 780,
+      height: rect.height || 640,
+    });
+    pages = res.pages;
+    chapterFirstPage = res.chapterFirstPage;
+    totalPages = Math.max(1, pages.length);
+    pageInput.max = String(totalPages);
+    pageTotalEl.textContent = `/ ${totalPages} 页`;
+    if (keepChapter && chapterFirstPage.has(prevChapter)) {
+      rState.pageIdx = chapterFirstPage.get(prevChapter);
+    } else {
+      rState.pageIdx = Math.min(totalPages - 1, Math.max(0, rState.pageIdx));
+    }
+  }
+
+  function syncTocHighlight() {
+    tocListEl.querySelectorAll('.ebook-toc-item').forEach((btn) => {
+      const idx = Number(btn.dataset.chIndex);
+      const isActive = idx === rState.chapterIdx;
+      btn.classList.toggle('active', isActive);
+    });
+  }
+
+  function renderToc(filterText = '') {
+    const q = filterText.trim().toLowerCase();
+    tocListEl.innerHTML = '';
+    for (const ch of chapters) {
+      if (q && !ch.title.toLowerCase().includes(q)) continue;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `ebook-toc-item${ch.index === rState.chapterIdx ? ' active' : ''}`;
+      btn.dataset.chIndex = String(ch.index);
+      const pNo = (chapterFirstPage.get(ch.index) ?? 0) + 1;
+      btn.innerHTML = `
+        <span class="ebook-toc-num">${String(ch.index).padStart(2, '0')}</span>
+        <span class="ebook-toc-title">${escapeHtml(ch.title)}</span>
+        <span class="ebook-toc-meta">P.${pNo}</span>
+      `;
+      btn.addEventListener('click', () => {
+        rState.chapterIdx = ch.index;
+        rState.pageIdx = chapterFirstPage.get(ch.index) ?? 0;
+        persist();
+        renderReaderBody();
+        if (rState.mode === 'scroll') {
+          const targetSec = paperBody.querySelector(`[data-scroll-ch="${ch.index}"]`);
+          if (targetSec) targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+      tocListEl.appendChild(btn);
+    }
+  }
+
+  function renderReaderBody() {
+    if (rState.mode === 'page') {
+      const p = pages[rState.pageIdx] || pages[0];
+      if (!p) return;
+      rState.chapterIdx = p.chapterIndex;
+      const pct = (((rState.pageIdx + 1) / totalPages) * 100).toFixed(1);
+      progressLabel.textContent = `${p.chapterTitle} · 第 ${rState.pageIdx + 1} / ${totalPages} 页 (${pct}%)`;
+      progressFill.style.width = `${pct}%`;
+
+      paperBody.className = 'ebook-paper-body mode-page';
+      paperBody.innerHTML = `
+        <article class="ebook-page-sheet">
+          <div class="ebook-page-running-head">
+            <span>${escapeHtml(eb.title)}</span>
+            <span>${escapeHtml(p.chapterTitle)}</span>
+          </div>
+          ${p.isChapterStart ? `<h2 class="ebook-chapter-heading">${escapeHtml(p.chapterTitle)}</h2>` : ''}
+          <div class="ebook-content-flow">${renderBlocksHtml(p.blocks)}</div>
+          <div class="ebook-page-folio">— ${rState.pageIdx + 1} / ${totalPages} —</div>
+        </article>
+      `;
+      paperBody.scrollTop = 0;
+
+      prevBtn.textContent = '← 上一页';
+      nextBtn.textContent = '下一页 →';
+      prevBtn.disabled = rState.pageIdx <= 0;
+      nextBtn.disabled = rState.pageIdx >= totalPages - 1;
+      pageJumpWrap.hidden = false;
+      pageInput.value = String(rState.pageIdx + 1);
+    } else {
+      // Scroll mode: render current chapter + smooth vertical wheel scrolling with chapter navigation
+      const ch = chapters.find((c) => c.index === rState.chapterIdx) || chapters[0];
+      if (!ch) return;
+      const pct = ((ch.index / Math.max(1, chapters.length)) * 100).toFixed(1);
+      progressLabel.textContent = `滚动阅读 · 第 ${ch.index} / ${chapters.length} 章 · ${ch.title} (${pct}%)`;
+      progressFill.style.width = `${pct}%`;
+
+      paperBody.className = 'ebook-paper-body mode-scroll';
+      // Render a window of up to 5 chapters around current chapter for smooth continuous wheel scrolling without DOM bloat
+      const startI = Math.max(0, ch.index - 1);
+      const endI = Math.min(chapters.length, startI + 5);
+      const slice = chapters.slice(startI, endI);
+      paperBody.innerHTML = slice
+        .map(
+          (c) => `
+          <article class="ebook-scroll-chapter" data-scroll-ch="${c.index}">
+            <div class="ebook-scroll-ch-tag">第 ${c.index} / ${chapters.length} 章 · 约 ${c.wordCount} 字</div>
+            <h2 class="ebook-chapter-heading">${escapeHtml(c.title)}</h2>
+            <div class="ebook-content-flow">${renderBlocksHtml(c.blocks)}</div>
+          </article>
+        `,
+        )
+        .join('');
+      paperBody.scrollTop = 0;
+
+      prevBtn.textContent = '← 上一章';
+      nextBtn.textContent = '下一章 →';
+      prevBtn.disabled = ch.index <= 1;
+      nextBtn.disabled = ch.index >= chapters.length;
+      pageJumpWrap.hidden = true;
+    }
+    syncTocHighlight();
+    syncBookmarkUI();
+  }
+
+  function renderMindmap(targetEl = mmChartEl) {
+    if (!eb.mindmap || !targetEl) return;
+    renderBookMindmapChart(targetEl, eb.mindmap, { initialDepth: rState.mmDepth });
+  }
+
+  // Toolbar bindings
+  layout.querySelectorAll('[data-eb-mode]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const m = btn.dataset.ebMode;
+      if (m === rState.mode) return;
+      rState.mode = m;
+      layout.querySelectorAll('[data-eb-mode]').forEach((b) => b.classList.toggle('active', b.dataset.ebMode === m));
+      persist();
+      renderReaderBody();
+    });
+  });
+
+  layout.querySelectorAll('[data-eb-font]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.ebFont;
+      rState.fontSize = f;
+      readerPane.classList.remove('font-sm', 'font-md', 'font-lg');
+      readerPane.classList.add(`font-${f}`);
+      layout.querySelectorAll('[data-eb-font]').forEach((b) => b.classList.toggle('active', b.dataset.ebFont === f));
+      recomputePagination(true);
+      persist();
+      renderToc(tocSearchEl.value);
+      renderReaderBody();
+    });
+  });
+
+  layout.querySelectorAll('[data-eb-theme]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const th = btn.dataset.ebTheme;
+      rState.theme = th;
+      readerPane.classList.remove('theme-paper', 'theme-sepia', 'theme-dark');
+      readerPane.classList.add(`theme-${th}`);
+      layout.querySelectorAll('[data-eb-theme]').forEach((b) => b.classList.toggle('active', b.dataset.ebTheme === th));
+      persist();
+    });
+  });
+
+  prevBtn.addEventListener('click', () => {
+    if (rState.mode === 'page') {
+      if (rState.pageIdx > 0) {
+        rState.pageIdx -= 1;
+        persist();
+        renderReaderBody();
+      }
+    } else if (rState.chapterIdx > 1) {
+      rState.chapterIdx -= 1;
+      rState.pageIdx = chapterFirstPage.get(rState.chapterIdx) ?? 0;
+      persist();
+      renderReaderBody();
+    }
+  });
+
+  nextBtn.addEventListener('click', () => {
+    if (rState.mode === 'page') {
+      if (rState.pageIdx < totalPages - 1) {
+        rState.pageIdx += 1;
+        persist();
+        renderReaderBody();
+      }
+    } else if (rState.chapterIdx < chapters.length) {
+      rState.chapterIdx += 1;
+      rState.pageIdx = chapterFirstPage.get(rState.chapterIdx) ?? 0;
+      persist();
+      renderReaderBody();
+    }
+  });
+
+  pageInput.addEventListener('change', () => {
+    const target = Math.min(totalPages, Math.max(1, Number(pageInput.value) || 1));
+    rState.pageIdx = target - 1;
+    persist();
+    renderReaderBody();
+  });
+
+  // Keyboard arrow navigation in page mode
+  _ebookKeyHandler = (e) => {
+    if (dom.myEbookView.hidden || rState.mode !== 'page') return;
+    if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+    if (e.key === 'ArrowRight') {
+      nextBtn.click();
+    } else if (e.key === 'ArrowLeft') {
+      prevBtn.click();
+    }
+  };
+  window.addEventListener('keydown', _ebookKeyHandler);
+
+  // Right aside tab switching
+  layout.querySelectorAll('[data-eb-aside]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      switchAsideTab(btn.dataset.ebAside);
+    });
+  });
+
+  tocSearchEl.addEventListener('input', () => renderToc(tocSearchEl.value));
+
+  layout.querySelectorAll('[data-eb-mm-depth]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      rState.mmDepth = Number(btn.dataset.ebMmDepth) || 2;
+      layout.querySelectorAll('[data-eb-mm-depth]').forEach((b) => b.classList.toggle('active', b === btn));
+      renderMindmap(mmChartEl);
+    });
+  });
+  layout.querySelector('[data-eb-mm-reset]')?.addEventListener('click', () => renderMindmap(mmChartEl));
+
+  // Fullscreen mindmap modal
+  layout.querySelector('#eb-mm-fullscreen')?.addEventListener('click', () => {
+    const modal = document.createElement('div');
+    modal.className = 'ebook-mm-modal';
+    modal.innerHTML = `
+      <div class="ebook-mm-modal-card">
+        <div class="ebook-mm-modal-head">
+          <h3>${escapeHtml(eb.title)} · 核心要点脑图</h3>
+          <button type="button" class="ebook-mm-close">关闭 ✕</button>
+        </div>
+        <div class="ebook-mm-modal-chart"></div>
+      </div>
+    `;
+    document.body.appendChild(modal);
+    const chartBox = modal.querySelector('.ebook-mm-modal-chart');
+    setTimeout(() => renderBookMindmapChart(chartBox, eb.mindmap, { initialDepth: 3 }), 30);
+    const closeModal = () => {
+      disposeBookMindmap();
+      modal.remove();
+      if (rState.asideTab === 'mindmap') setTimeout(() => renderMindmap(mmChartEl), 30);
+    };
+    modal.querySelector('.ebook-mm-close').addEventListener('click', closeModal);
+    modal.addEventListener('click', (ev) => {
+      if (ev.target === modal) closeModal();
+    });
+  });
+
+  let resizeTimer = null;
+  _ebookResizeHandler = () => {
+    if (dom.myEbookView.hidden) return;
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      recomputePagination(true);
+      renderToc(tocSearchEl.value);
+      renderReaderBody();
+    }, 150);
+  };
+  window.addEventListener('resize', _ebookResizeHandler);
+
+  recomputePagination(false);
+  renderToc('');
+  renderNotesTree();
+  renderReaderBody();
+}
+
 function renderStage(detail) {
   dom.stageBreadcrumb.textContent = `${detail.domainLabel} / ${detail.categoryLabel}`;
   dom.stageCode.textContent = detail.code || '--';
@@ -2451,6 +3456,11 @@ function renderStage(detail) {
   dom.holdingActions.hidden = !canEditHolding;
 
   dom.kpiGrid.innerHTML = '';
+  dom.kpiGrid.hidden = false;
+  if (dom.ebookJumpBookmarkBtn) {
+    dom.ebookJumpBookmarkBtn.hidden = true;
+    dom.ebookJumpBookmarkBtn.onclick = null;
+  }
   for (const kpi of detail.kpis || []) {
     const card = document.createElement('div');
     card.className = 'kpi-card';
@@ -2468,6 +3478,7 @@ function renderStage(detail) {
     dom.paperDetailView.hidden = true;
     dom.macroStrategyView.hidden = true;
     dom.indexValuationView.hidden = true;
+    dom.myEbookView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
@@ -2495,6 +3506,7 @@ function renderStage(detail) {
     dom.paperDetailView.hidden = true;
     dom.macroStrategyView.hidden = false;
     dom.indexValuationView.hidden = true;
+    dom.myEbookView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
@@ -2522,6 +3534,7 @@ function renderStage(detail) {
     dom.paperDetailView.hidden = true;
     dom.macroStrategyView.hidden = true;
     dom.indexValuationView.hidden = false;
+    dom.myEbookView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
@@ -2543,12 +3556,41 @@ function renderStage(detail) {
     return;
   }
 
+  if (detail.isMyEbook) {
+    dom.kpiGrid.hidden = true;
+    dom.sixDimensionsView.hidden = true;
+    dom.bookDetailView.hidden = true;
+    dom.paperDetailView.hidden = true;
+    dom.macroStrategyView.hidden = true;
+    dom.indexValuationView.hidden = true;
+    dom.myEbookView.hidden = false;
+    dom.chartSection.hidden = true;
+    dom.summarySection.hidden = true;
+    dom.returnCompCard.hidden = true;
+    dom.compoundGrowthCard.hidden = true;
+    dom.csi300CompoundCard.hidden = true;
+    dom.divLowVolCompoundCard.hidden = true;
+    csiStatsEls.card.hidden = true;
+    dlvStatsEls.card.hidden = true;
+    dom.freqGroup.hidden = true;
+    dom.logScaleBtn.hidden = true;
+    renderMyEbookView(detail);
+    aiPanel.setTarget({
+      domain: detail.domain,
+      category: detail.category,
+      id: detail.id,
+      range: state.range,
+    });
+    return;
+  }
+
   if (detail.isBookDetail) {
     dom.sixDimensionsView.hidden = true;
     dom.bookDetailView.hidden = false;
     dom.paperDetailView.hidden = true;
     dom.macroStrategyView.hidden = true;
     dom.indexValuationView.hidden = true;
+    dom.myEbookView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
@@ -2576,6 +3618,7 @@ function renderStage(detail) {
     dom.paperDetailView.hidden = false;
     dom.macroStrategyView.hidden = true;
     dom.indexValuationView.hidden = true;
+    dom.myEbookView.hidden = true;
     dom.chartSection.hidden = true;
     dom.summarySection.hidden = true;
     dom.returnCompCard.hidden = true;
@@ -2601,6 +3644,7 @@ function renderStage(detail) {
   dom.paperDetailView.hidden = true;
   dom.macroStrategyView.hidden = true;
   dom.indexValuationView.hidden = true;
+  dom.myEbookView.hidden = true;
   dom.chartSection.hidden = false;
   dom.summarySection.hidden = false;
 

@@ -101,8 +101,8 @@ class TestFinanceServer(unittest.TestCase):
 
         books_domain = catalog["domains"][2]
         self.assertEqual(books_domain["label"], "读书")
-        self.assertEqual([c["id"] for c in books_domain["categories"]], ["invest", "business", "history", "other"])
-        self.assertEqual([c["label"] for c in books_domain["categories"]], ["投资", "商业", "格局和历史", "其他"])
+        self.assertEqual([c["id"] for c in books_domain["categories"]], ["invest", "business", "history", "other", "my-ebooks"])
+        self.assertEqual([c["label"] for c in books_domain["categories"]], ["投资", "商业", "格局和历史", "其他", "我的"])
 
         # Verify 六个维度分析市场 is row 1, 中证全指 000985 is row 2, 中证全指全收益 H00985 is row 3
         macro_indices = catalog["domains"][0]["categories"][0]["items"]
@@ -168,7 +168,7 @@ class TestFinanceServer(unittest.TestCase):
                 )
                 self.assertEqual(st, 200)
                 self.assertEqual(detail["id"], first["id"])
-                self.assertTrue("chart" in detail or detail.get("isSixDimensions") or detail.get("isBookDetail") or detail.get("isPaperDetail") or detail.get("isMacroStrategy"))
+                self.assertTrue("chart" in detail or detail.get("isSixDimensions") or detail.get("isBookDetail") or detail.get("isMyEbook") or detail.get("isPaperDetail") or detail.get("isMacroStrategy") or detail.get("viewType") == "index-valuation")
                 self.assertIn("kpis", detail)
 
     def test_portfolio_crud_and_ai_endpoints(self) -> None:
@@ -378,6 +378,65 @@ class TestFinanceServer(unittest.TestCase):
                 finally:
                     srv.shutdown()
                     srv.server_close()
+
+    def test_books_my_ebooks_tab_and_reader_detail(self) -> None:
+        status, catalog = self._request("GET", "/api/catalog")
+        self.assertEqual(status, 200)
+        books_dom = next(d for d in catalog["domains"] if d["id"] == "books")
+        cat_ids = [c["id"] for c in books_dom["categories"]]
+        self.assertEqual(cat_ids, ["invest", "business", "history", "other", "my-ebooks"])
+        my_cat = books_dom["categories"][-1]
+        self.assertEqual(my_cat["label"], "我的")
+        self.assertTrue(my_cat["items"], "Expected cached ebooks under 读书 -> 我的")
+
+        first_id = my_cat["items"][0]["id"]
+        st, detail = self._request(
+                "GET",
+                f"/api/detail?domain=books&category=my-ebooks&id={first_id}",
+        )
+        self.assertEqual(st, 200)
+        self.assertTrue(detail["isMyEbook"])
+        eb = detail["ebook"]
+        self.assertTrue(eb["chapters"])
+        self.assertTrue(eb["toc"])
+        self.assertTrue(eb["intro"])
+        self.assertTrue(eb["mindmap"]["children"])
+
+        # Save bookmark, verify persisted in detail, then restore original state
+        orig_bm = detail.get("bookmark")
+        st_bm, bm_res = self._request(
+            "POST",
+            "/api/ebooks/bookmark",
+            {
+                "bookId": first_id,
+                "bookmark": {"pageIdx": 12, "chapterIdx": 4, "chapterTitle": "圆圈正义", "mode": "page", "totalPages": 242},
+            },
+        )
+        self.assertEqual(st_bm, 200)
+        self.assertEqual(bm_res["bookmark"]["pageIdx"], 12)
+        st2, detail2 = self._request("GET", f"/api/detail?domain=books&category=my-ebooks&id={first_id}")
+        self.assertEqual(st2, 200)
+        self.assertEqual(detail2["bookmark"]["pageIdx"], 12)
+        self._request("POST", "/api/ebooks/bookmark", {"bookId": first_id, "bookmark": orig_bm})
+
+        # Add two reading notes in reverse page order, verify sorted by pageNo ascending, then delete both
+        st_n1, n1_res = self._request(
+            "POST",
+            "/api/ebooks/notes",
+            {"bookId": first_id, "note": {"chapterIdx": 4, "chapterTitle": "圆圈正义", "pageNo": 15, "text": "后页笔记测试"}},
+        )
+        self.assertEqual(st_n1, 200)
+        st_n2, n2_res = self._request(
+            "POST",
+            "/api/ebooks/notes",
+            {"bookId": first_id, "note": {"chapterIdx": 4, "chapterTitle": "圆圈正义", "pageNo": 13, "text": "前页笔记测试"}},
+        )
+        self.assertEqual(st_n2, 200)
+        ch4_notes = [n for n in n2_res["notes"] if n["chapterIdx"] == 4 and n["text"] in ("前页笔记测试", "后页笔记测试")]
+        self.assertEqual([n["pageNo"] for n in ch4_notes], [13, 15])
+        for n in ch4_notes:
+            st_del, _ = self._request("DELETE", f"/api/ebooks/notes?bookId={first_id}&noteId={n['id']}")
+            self.assertEqual(st_del, 200)
 
     def test_blocks_non_whitelisted_files(self) -> None:
         req = urllib_request.Request(f"{self.base_url}/server.py", method="GET")

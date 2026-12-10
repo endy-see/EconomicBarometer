@@ -899,7 +899,7 @@ def _collect_cross_module_context(live_market: Any = None) -> dict[str, Any]:
 
     try:
         from macro_strategy_service import build_macro_strategy_detail
-        ms = build_macro_strategy_detail()
+        ms = build_macro_strategy_detail(allow_network=False)
         sel = ms.get("selector") or {}
         ctx["macroMonth"] = sel.get("label") or f"{sel.get('year', '')}年{sel.get('month', '')}月"
         si = ((ms.get("strategy") or {}).get("style_interpretation")) or {}

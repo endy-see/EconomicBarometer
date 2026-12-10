@@ -218,6 +218,30 @@ def create_server(
                         raise HttpError(404, str(exc)) from exc
                     return self._send_json(200, result)
 
+                if pathname == "/api/ebooks/bookmark":
+                    book_id = str(body.get("bookId") or "").strip()
+                    if not book_id:
+                        raise HttpError(400, "缺少电子书 ID。")
+                    bm_raw = body.get("bookmark")
+                    if bm_raw is not None and not isinstance(bm_raw, dict):
+                        raise HttpError(400, "书签格式无效。")
+                    saved = provider.my_ebooks.save_bookmark(book_id, bm_raw)
+                    return self._send_json(200, {"bookId": book_id, "bookmark": saved})
+
+                if pathname == "/api/ebooks/notes":
+                    book_id = str(body.get("bookId") or "").strip()
+                    note_raw = body.get("note")
+                    if not book_id or not isinstance(note_raw, dict):
+                        raise HttpError(400, "缺少电子书 ID 或笔记内容。")
+                    try:
+                        saved_note = provider.my_ebooks.add_note(book_id, note_raw)
+                    except ValueError as exc:
+                        raise HttpError(400, str(exc)) from exc
+                    return self._send_json(
+                        200,
+                        {"bookId": book_id, "note": saved_note, "notes": provider.my_ebooks.get_notes(book_id)},
+                    )
+
                 if pathname == "/api/ai/analyze":
                     domain = str(body.get("domain") or "")
                     category = str(body.get("category") or "")
@@ -273,6 +297,18 @@ def create_server(
                 raise HttpError(404, "未找到该 API 接口。")
 
             if self.command == "DELETE":
+                if pathname == "/api/ebooks/notes":
+                    book_id = (query.get("bookId") or [""])[0].strip()
+                    note_id = (query.get("noteId") or [""])[0].strip()
+                    if not book_id or not note_id:
+                        raise HttpError(400, "缺少电子书 ID 或笔记 ID。")
+                    deleted = provider.my_ebooks.delete_note(book_id, note_id)
+                    if not deleted:
+                        raise HttpError(404, "未找到要删除的读书笔记。")
+                    return self._send_json(
+                        200,
+                        {"deleted": True, "notes": provider.my_ebooks.get_notes(book_id)},
+                    )
                 if pathname == "/api/portfolio":
                     kind = (query.get("kind") or [""])[0]
                     item_id = (query.get("id") or [""])[0]
