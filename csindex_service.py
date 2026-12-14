@@ -127,6 +127,9 @@ def _fetch_csindex_daily(
             "val": round(float(r.get("tradingValue") or 0.0), 2),
             "pe": round(float(r["peg"]), 2) if r.get("peg") is not None else None,
         })
+        if index_code == "000985" and (any(r.get(k) is None for k in ("open", "high", "low"))
+                                       or not 0 < l <= min(o, c) <= max(o, c) <= h):
+            out[-1]["hasOfficialOhlc"] = False
     out.sort(key=lambda x: x["date"])
     return out
 
@@ -982,6 +985,138 @@ def get_csi_index_summary(
     }
 
 
+def build_csi_daily_monitor(bundle: dict[str, Any]) -> dict[str, Any]:
+    if not bundle.get("source", "").startswith("中证指数官网"):
+        return {"error": "暂无可核验的官方日行情，不展示模拟走势。"}
+    series = bundle["series"]
+    full_daily = series.get("000985", [])
+    daily = full_daily[-250:]
+    if not daily:
+        return {"error": "官方缓存中没有中证全指日行情。"}
+    bars = []
+    for idx, row in enumerate(daily):
+        prices = [row.get(k) for k in ("open", "close", "low", "high")]
+        if (row.get("hasOfficialOhlc") is False
+                or not all(isinstance(v, (int, float)) and math.isfinite(v) for v in prices)
+                or not 0 < prices[2] <= min(prices[:2]) <= max(prices[:2]) <= prices[3]
+                or (bars and row["date"] <= bars[-1]["date"])):
+            return {"error": "官方日线价格或日期不完整，暂不展示该区间。"}
+        vol = row.get("vol")
+        # Older cache entries encode missing volume as zero.
+        volume = vol / 1e8 if isinstance(vol, (int, float)) and math.isfinite(vol) and vol > 0 else None
+        val_raw = row.get("val")
+        val = round(float(val_raw), 2) if isinstance(val_raw, (int, float)) and math.isfinite(val_raw) and val_raw > 0 else None
+        full_idx = len(full_daily) - len(daily) + idx
+        prev_close = float(full_daily[full_idx - 1]["close"]) if full_idx > 0 else float(prices[0])
+        chg = row.get("change")
+        if not isinstance(chg, (int, float)) or not math.isfinite(chg):
+            chg = round(float(prices[1]) - prev_close, 2)
+        chg_pct = row.get("changePct")
+        if not isinstance(chg_pct, (int, float)) or not math.isfinite(chg_pct):
+            chg_pct = round(((float(prices[1]) - prev_close) / prev_close) * 100.0, 2) if prev_close else 0.0
+        bars.append({
+            "date": row["date"],
+            "ohlc": prices,
+            "volume": volume,
+            "val": val,
+            "change": round(float(chg), 2),
+            "changePct": round(float(chg_pct), 2),
+            "prevClose": round(prev_close, 2),
+        })
+
+    start_idx = len(full_daily) - len(daily)
+    full_closes = [float(r["close"]) for r in full_daily]
+    full_vals = [
+        float(r["val"]) if isinstance(r.get("val"), (int, float)) and math.isfinite(r["val"]) and r["val"] > 0 else 0.0
+        for r in full_daily
+    ]
+    expma_periods = (10, 20, 30, 60, 250, 800, 200, 450)
+    expma = {
+        str(p): compute_expma(full_closes, p)[start_idx:]
+        for p in expma_periods
+    }
+    amo_ma5 = compute_sma(full_vals, 5)[start_idx:]
+    amo_ma10 = compute_sma(full_vals, 10)[start_idx:]
+    amo_ma20 = compute_sma(full_vals, 20)[start_idx:]
+
+    last = daily[-1]
+    prev_day = full_daily[-2] if len(full_daily) >= 2 else last
+    prev_c = float(prev_day["close"])
+    last_c = float(last["close"])
+    last_bar = bars[-1]
+    amp_pct = round(((float(last["high"]) - float(last["low"])) / prev_c) * 100.0, 2) if prev_c else 0.0
+    high_52w = max(float(r["high"]) for r in daily)
+    low_52w = min(float(r["low"]) for r in daily)
+    quote = {
+        "code": "000985.CSI",
+        "shortCode": "000985",
+        "name": "中证全指",
+        "date": last["date"],
+        "close": round(last_c, 2),
+        "open": round(float(last["open"]), 2),
+        "high": round(float(last["high"]), 2),
+        "low": round(float(last["low"]), 2),
+        "prevClose": round(prev_c, 2),
+        "change": last_bar["change"],
+        "changePct": last_bar["changePct"],
+        "amplitude": amp_pct,
+        "openPct": round(((float(last["open"]) - prev_c) / prev_c) * 100.0, 2) if prev_c else 0.0,
+        "highPct": round(((float(last["high"]) - prev_c) / prev_c) * 100.0, 2) if prev_c else 0.0,
+        "lowPct": round(((float(last["low"]) - prev_c) / prev_c) * 100.0, 2) if prev_c else 0.0,
+        "amountTrillion": round(last_bar["val"] / 10000.0, 2) if last_bar["val"] is not None else None,
+        "volumeBillion": round(last_bar["volume"], 2) if last_bar["volume"] is not None else None,
+        "pe": round(float(last["pe"]), 2) if isinstance(last.get("pe"), (int, float)) and math.isfinite(last["pe"]) else None,
+        "ret5d": _pct_return_days(full_daily, 5),
+        "ret20d": _pct_return_days(full_daily, 20),
+        "ret60d": _pct_return_days(full_daily, 60),
+        "retYtd": _ytd_return(full_daily),
+        "high52w": round(high_52w, 2),
+        "low52w": round(low_52w, 2),
+    }
+
+    closes = [row["close"] for row in daily]
+    readings = [f"{last['date']} 收盘 {closes[-1]:,.2f} 点"]
+    if len(closes) >= 2:
+        readings.append(f"较前收盘 {(closes[-1] / closes[-2] - 1) * 100:+.2f}%")
+    readings.append(f"成交量 {bars[-1]['volume']:,.2f} 亿股" if bars[-1]["volume"] is not None else "当日成交量缺失")
+    context = []
+    risk_note = ""
+    if len(closes) >= 21:
+        ret = (closes[-1] / closes[-21] - 1) * 100
+        context.append(f"近20个交易日中证全指涨跌 {ret:+.2f}%")
+        benchmark = {r["date"]: r["close"] for r in series.get("000300", [])}
+        start, end = benchmark.get(daily[-21]["date"]), benchmark.get(last["date"])
+        if start and end and start > 0 and end > 0:
+            bench_ret = (end / start - 1) * 100
+            context.append(f"对照收益比较看板：同期沪深300 {bench_ret:+.2f}%，全指相对差 {ret - bench_ret:+.2f} 个百分点")
+            if ret < bench_ret:
+                risk_note = " 全指同期弱于沪深300，可检查组合对不同市值股票的暴露，避免将大盘股表现外推至全市场。"
+            elif ret > bench_ret:
+                risk_note = " 全指同期强于沪深300，但相对领先不等于绝对收益为正，不宜据此集中配置。"
+        else:
+            context.append("沪深300同日数据不齐，不作相对强弱判断")
+        volumes = [b["volume"] for b in bars[-21:-1]]
+        if bars[-1]["volume"] is not None and all(v is not None for v in volumes):
+            context.append(f"当日成交量为此前20日均量的 {bars[-1]['volume'] / (sum(volumes) / 20):.2f} 倍")
+    advice = "样本有限，宜继续观察，不从单日涨跌推断趋势。"
+    if len(closes) >= 21:
+        advice = ("近20日价格上涨，可观察后续成交量能否持续配合，不宜仅因上涨追价。"
+                  if ret > 0 else "近20日价格未上行，可观察回撤及成交量变化，不宜把单日反弹视为趋势反转。")
+    return {
+        "bars": bars,
+        "expma": expma,
+        "expmaOrder": list(expma_periods),
+        "expmaColors": {str(p): EXPMA_COLORS[p] for p in expma_periods},
+        "amoMa5": amo_ma5,
+        "amoMa10": amo_ma10,
+        "amoMa20": amo_ma20,
+        "quote": quote,
+        "reading": "；".join(readings) + "。",
+        "context": "；".join(context),
+        "advice": advice + risk_note + " 配置时结合持有期限、分散程度和可承受回撤。",
+    }
+
+
 def build_csi_index_detail(
     cache_path: Path,
     index_code: str = "000985",
@@ -1103,6 +1238,7 @@ def build_csi_index_detail(
         "freq": freq,
         "supportsRange": True,
         "isWindBoard": True,
+        "dailyMonitor": build_csi_daily_monitor(bundle) if index_code == "000985" else None,
         "showFundamentals": not is_tri,
         "dataSourceNote": bundle["source"],
         "compoundGrowth": compound_growth,

@@ -16,6 +16,47 @@ sys.path.insert(0, str(ROOT))
 
 from llm_client import LlmConfig, load_llm_config
 from server import create_server
+from my_ebooks_service import MyEbooksService
+from csindex_service import build_csi_daily_monitor
+
+
+class TestDailyMarketMonitor(unittest.TestCase):
+    def test_volume_and_matched_benchmark(self) -> None:
+        rows = [{"date": f"2026-01-{i:02}", "open": 100, "low": 99, "high": 125,
+                 "close": 99 + i, "vol": (2 if i == 21 else 1) * 1e8, "val": 999}
+                for i in range(1, 22)]
+        series = {"000985": rows, "000300": [dict(row, close=100) for row in rows]}
+        snapshot = build_csi_daily_monitor({"source": "中证指数官网", "series": series})
+        self.assertEqual(snapshot["bars"][-1]["ohlc"], [100, 120, 99, 125])
+        self.assertEqual(snapshot["bars"][-1]["volume"], 2)
+        self.assertIn("2.00 倍", snapshot["context"])
+        self.assertIn("+20.00 个百分点", snapshot["context"])
+        self.assertEqual(snapshot["expmaOrder"], [10, 20, 30, 60, 250, 800, 200, 450])
+        self.assertEqual(len(snapshot["expma"]["10"]), 21)
+        self.assertEqual(len(snapshot["amoMa5"]), 21)
+        self.assertEqual(snapshot["quote"]["close"], 120.0)
+        self.assertEqual(snapshot["quote"]["amountTrillion"], 0.1)
+        series["000300"].pop()
+        rows[-1]["vol"] = 0
+        missing = build_csi_daily_monitor({"source": "中证指数官网", "series": series})
+        self.assertIsNone(missing["bars"][-1]["volume"])
+        self.assertNotIn("倍", missing["context"])
+        self.assertIn("同日数据不齐", missing["context"])
+
+    def test_offline_estimates_and_invalid_prices_not_plotted(self) -> None:
+        self.assertIn("error", build_csi_daily_monitor({"source": "离线历史里程碑缓存"}))
+        invalid = {"date": "2026-12-11", "close": 100, "open": 100, "low": 98, "high": 97}
+        self.assertIn("error", build_csi_daily_monitor({"source": "中证指数官网", "series": {"000985": [invalid]}}))
+
+
+class TestEbookNotePositions(unittest.TestCase):
+    def test_positions_survive_reload_in_reading_order(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            service = MyEbooksService(Path(tmp))
+            for page, start in [(3, 80), (2, 42), (2, 0)]:
+                service.add_note("book", {"text": "重复", "pageNo": page, "start": start, "end": start + 2})
+            saved = MyEbooksService(Path(tmp)).get_notes("book")
+            self.assertEqual([(n["pageNo"], n["start"], n["end"]) for n in saved], [(2, 0, 2), (2, 42, 44), (3, 80, 82)])
 
 
 class TestLlmConfig(unittest.TestCase):
@@ -307,6 +348,19 @@ class TestFinanceServer(unittest.TestCase):
         ids = [it["id"] for it in indices_cat["items"]]
         tri_idx = ids.index("csi-all-share-tri")
         self.assertEqual(ids[tri_idx + 1], "index-valuation-percentiles")
+        self.assertEqual(ids[tri_idx + 2], "market-bottom-check")
+
+        st_mb, mb_detail = self._request(
+            "GET",
+            "/api/detail?domain=macro&category=indices&id=market-bottom-check",
+        )
+        self.assertEqual(st_mb, 200)
+        self.assertTrue(mb_detail["isMarketBottom"])
+        bd = mb_detail["bottomData"]
+        self.assertEqual(len(bd["factors"]), 5)
+        self.assertTrue(bd["verdict"])
+        self.assertTrue(bd["adviceAction"])
+        self.assertTrue(bd["capitalChart"]["dates"])
         self.assertEqual(indices_cat["items"][tri_idx + 1]["name"], "各大指数估值分位点")
 
         st, detail = self._request(
@@ -443,6 +497,76 @@ class TestFinanceServer(unittest.TestCase):
         with self.assertRaises(urllib_error.HTTPError) as ctx:
             urllib_request.urlopen(req, timeout=5)
         self.assertEqual(ctx.exception.code, 404)
+
+
+class TestFunctionalMedicineWorkflow(unittest.TestCase):
+    def test_delete_clears_cache_records_dismissed_and_prepends_latest(self) -> None:
+        import functional_medicine_service as fms
+
+        with tempfile.TemporaryDirectory() as tmp:
+            pdir = Path(tmp)
+            svc = fms.FunctionalMedicineService(pdir, allow_network=False)
+            svc.ensure_catalog_loaded()
+            target_id = "PMC12064790"
+            for suffix in (".xml", ".parsed.json", ".zh.json"):
+                (pdir / f"{target_id}{suffix}").write_text('{"aiInterpretation": "x"}', encoding="utf-8")
+
+            # Verify untranslated count reported when LLM is not configured
+            offline_cfg = LlmConfig(key="", model="", url="", auth_mode="bearer", configured=False, source="none")
+            bg = svc.start_background_translations(offline_cfg)
+            self.assertFalse(bg["started"])
+            self.assertGreaterEqual(bg["remaining"], 2)
+
+            # Simulate network replenish returning both dismissed paper and a brand-new latest paper
+            orig_fetch = fms.fetch_europepmc_papers
+            try:
+                svc.allow_network = True
+                fms.fetch_europepmc_papers = lambda gid, s, e, page_size=30, sort="P_PDATE_D desc": [
+                    {
+                        "pmcid": target_id,
+                        "pmid": "1",
+                        "doi": "",
+                        "title": "Dismissed Paper",
+                        "authors": "",
+                        "journal": "Nature",
+                        "pubDate": "2026-12-01",
+                        "pubYear": "2026",
+                        "citedByCount": 5,
+                        "language": "eng",
+                        "isOpenAccess": True,
+                        "abstract": "Dismissed",
+                        "subGroup": gid,
+                        "isNew": False,
+                    },
+                    {
+                        "pmcid": "PMC9999999",
+                        "pmid": "2",
+                        "doi": "",
+                        "title": "Latest Breakthrough Maternal Microbiome",
+                        "authors": "",
+                        "journal": "Cell",
+                        "pubDate": "2026-12-10",
+                        "pubYear": "2026",
+                        "citedByCount": 1,
+                        "language": "eng",
+                        "isOpenAccess": True,
+                        "abstract": "Latest",
+                        "subGroup": gid,
+                        "isNew": False,
+                    },
+                ]
+                res = svc.delete_and_replenish_paper(target_id)
+                self.assertEqual(res["deleted"], target_id)
+                self.assertEqual(res["added"], ["PMC9999999"])
+                for suffix in (".xml", ".parsed.json", ".zh.json"):
+                    self.assertFalse((pdir / f"{target_id}{suffix}").exists())
+                preg_list = svc._catalog["groups"]["pregnancy"]
+                self.assertEqual(preg_list[0]["pmcid"], "PMC9999999")
+                self.assertTrue(preg_list[0]["isNew"])
+                self.assertNotIn(target_id, [p["pmcid"] for p in preg_list])
+                self.assertIn(target_id, svc._catalog["dismissedIds"])
+            finally:
+                fms.fetch_europepmc_papers = orig_fetch
 
 
 if __name__ == "__main__":

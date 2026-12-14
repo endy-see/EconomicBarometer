@@ -173,6 +173,8 @@ def create_server(
                     )
                 if pathname == "/api/catalog":
                     return self._send_json(200, provider.get_catalog())
+                if pathname == "/api/papers/translate-status":
+                    return self._send_json(200, provider.func_med.get_background_translation_status())
                 if pathname == "/api/detail":
                     domain = (query.get("domain") or [""])[0]
                     category = (query.get("category") or [""])[0]
@@ -214,6 +216,19 @@ def create_server(
                         raise HttpError(400, "缺少论文 ID。")
                     try:
                         result = provider.func_med.translate_and_interpret(item_id, config, force=force)
+                    except KeyError as exc:
+                        raise HttpError(404, str(exc)) from exc
+                    return self._send_json(200, result)
+
+                if pathname == "/api/papers/translate-missing":
+                    return self._send_json(200, provider.func_med.start_background_translations(config))
+
+                if pathname == "/api/papers/delete":
+                    item_id = str(body.get("id") or "").strip()
+                    if not item_id:
+                        raise HttpError(400, "缺少论文 ID。")
+                    try:
+                        result = provider.func_med.delete_and_replenish_paper(item_id, llm_config=config)
                     except KeyError as exc:
                         raise HttpError(404, str(exc)) from exc
                     return self._send_json(200, result)

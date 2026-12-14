@@ -1,0 +1,792 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="all16420" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Allergy</journal-id><journal-id journal-id-type="iso-abbrev">Allergy</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">7804028</journal-id><journal-id journal-id-type="publisher-id">ALL</journal-id><journal-title-group><journal-title>Allergy</journal-title></journal-title-group><issn pub-type="ppub">0105-4538</issn><issn pub-type="epub">1398-9995</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11891407</article-id><article-id pub-id-type="pmcid-ver">PMC11891407.1</article-id><article-id pub-id-type="pmcaid">11891407</article-id><article-id pub-id-type="pmcaiid">11891407</article-id><article-id pub-id-type="pmid">39673367</article-id><article-id pub-id-type="doi">10.1111/all.16420</article-id><article-id pub-id-type="publisher-id">ALL16420</article-id><article-id pub-id-type="other">ALL-2023-01266.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>ORIGINAL ARTICLE</subject><subj-group subj-group-type="heading"><subject>Allergen‐Specific Immunotherapy and Biologics</subject></subj-group></subj-group></article-categories><title-group><article-title>Dupilumab as an Adjunct to Oral Immunotherapy in Pediatric Patients With Peanut Allergy</article-title></title-group><contrib-group><contrib id="all16420-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Chinthrajah</surname><given-names initials="RS">R. Sharon</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2467-4256</contrib-id><xref rid="all16420-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>schinths@stanford.edu</email></address></contrib><contrib id="all16420-cr-0002" contrib-type="author"><name name-style="western"><surname>Sindher</surname><given-names initials="SB">Sayantani B.</given-names></name><xref rid="all16420-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="all16420-cr-0003" contrib-type="author"><name name-style="western"><surname>Nadeau</surname><given-names initials="KC">Kari C.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2146-2955</contrib-id><xref rid="all16420-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="all16420-cr-0004" contrib-type="author"><name name-style="western"><surname>Leflein</surname><given-names initials="JG">Jeffrey G.</given-names></name><xref rid="all16420-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="all16420-cr-0005" contrib-type="author"><name name-style="western"><surname>Spergel</surname><given-names initials="JM">Jonathan M.</given-names></name><xref rid="all16420-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="all16420-cr-0006" contrib-type="author"><name name-style="western"><surname>Petroni</surname><given-names initials="DH">Daniel H.</given-names></name><xref rid="all16420-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="all16420-cr-0007" contrib-type="author"><name name-style="western"><surname>Jones</surname><given-names initials="SM">Stacie M.</given-names></name><xref rid="all16420-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="all16420-cr-0008" contrib-type="author"><name name-style="western"><surname>Casale</surname><given-names initials="TB">Thomas B.</given-names></name><xref rid="all16420-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="all16420-cr-0009" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="J">Julie</given-names></name><xref rid="all16420-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="all16420-cr-0010" contrib-type="author"><name name-style="western"><surname>Carr</surname><given-names initials="WW">Warner W.</given-names></name><xref rid="all16420-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="all16420-cr-0011" contrib-type="author"><name name-style="western"><surname>Shreffler</surname><given-names initials="WG">Wayne G.</given-names></name><xref rid="all16420-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref></contrib><contrib id="all16420-cr-0012" contrib-type="author"><name name-style="western"><surname>Wood</surname><given-names initials="RA">Robert A.</given-names></name><xref rid="all16420-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref></contrib><contrib id="all16420-cr-0013" contrib-type="author"><name name-style="western"><surname>Wambre</surname><given-names initials="E">Erik</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3628-0011</contrib-id><xref rid="all16420-aff-0012" ref-type="aff">
+<sup>12</sup>
+</xref></contrib><contrib id="all16420-cr-0014" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="J">Jinzhong</given-names></name><xref rid="all16420-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="all16420-cr-0015" contrib-type="author"><name name-style="western"><surname>Akinlade</surname><given-names initials="B">Bolanle</given-names></name><xref rid="all16420-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="all16420-cr-0016" contrib-type="author"><name name-style="western"><surname>Atanasio</surname><given-names initials="A">Amanda</given-names></name><xref rid="all16420-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="all16420-cr-0017" contrib-type="author"><name name-style="western"><surname>Orengo</surname><given-names initials="JM">Jamie M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2695-6508</contrib-id><xref rid="all16420-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="all16420-cr-0018" contrib-type="author"><name name-style="western"><surname>Hamilton</surname><given-names initials="JD">Jennifer D.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1236-5245</contrib-id><xref rid="all16420-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="all16420-cr-0019" contrib-type="author"><name name-style="western"><surname>Kamal</surname><given-names initials="MA">Mohamed A.</given-names></name><xref rid="all16420-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="all16420-cr-0020" contrib-type="author"><name name-style="western"><surname>Hooper</surname><given-names initials="AT">Andrea T.</given-names></name><xref rid="all16420-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="all16420-cr-0021" contrib-type="author"><name name-style="western"><surname>Patel</surname><given-names initials="K">Kiran</given-names></name><xref rid="all16420-aff-0014" ref-type="aff">
+<sup>14</sup>
+</xref></contrib><contrib id="all16420-cr-0022" contrib-type="author"><name name-style="western"><surname>Laws</surname><given-names initials="E">Elizabeth</given-names></name><xref rid="all16420-aff-0015" ref-type="aff">
+<sup>15</sup>
+</xref></contrib><contrib id="all16420-cr-0023" contrib-type="author"><name name-style="western"><surname>Mannent</surname><given-names initials="LP">Leda P.</given-names></name><xref rid="all16420-aff-0016" ref-type="aff">
+<sup>16</sup>
+</xref></contrib><contrib id="all16420-cr-0024" contrib-type="author"><name name-style="western"><surname>Adelman</surname><given-names initials="DC">Daniel C.</given-names></name><xref rid="all16420-aff-0017" ref-type="aff">
+<sup>17</sup>
+</xref><xref rid="all16420-aff-0018" ref-type="aff">
+<sup>18</sup>
+</xref></contrib><contrib id="all16420-cr-0025" contrib-type="author"><name name-style="western"><surname>Ratnayake</surname><given-names initials="A">Anoshie</given-names></name><xref rid="all16420-aff-0018" ref-type="aff">
+<sup>18</sup>
+</xref></contrib><contrib id="all16420-cr-0026" contrib-type="author"><name name-style="western"><surname>Radin</surname><given-names initials="AR">Allen R.</given-names></name><xref rid="all16420-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib></contrib-group><aff id="all16420-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Sean N. Parker Center for Allergy and Asthma Research at Stanford University</institution>
+<city>Stanford</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Harvard T.H. Chan School of Public Health</named-content>
+<institution>Harvard University</institution>
+<city>Boston</city>
+<named-content content-type="country-part">Massachusetts</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Allergy &amp; Immunology Association of Michigan</institution>
+<city>Ypsilanti</city>
+<named-content content-type="country-part">Michigan</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Children's Hospital of Philadelphia</named-content>
+<institution>Perelman School of Medicine at University of Pennsylvania</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Seattle Allergy &amp; Asthma Research Institute</institution>
+<city>Seattle</city>
+<named-content content-type="country-part">Washington</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics, Division of Allergy and Immunology</named-content>
+<institution>University of Arkansas for Medical Sciences and Arkansas Children's Hospital</institution>
+<city>Little Rock</city>
+<named-content content-type="country-part">Arkansas</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Division of Allergy &amp; Immunology</named-content>
+<institution>University of South Florida</institution>
+<city>Tampa</city>
+<named-content content-type="country-part">Florida</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pediatrics, Division of Allergy &amp; Immunology</named-content>
+<institution>Icahn School of Medicine at Mount Sinai</institution>
+<city>New York</city>
+<named-content content-type="country-part">New York</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Allergy &amp; Asthma Associates of Southern California, Food Allergy Center of Southern California</named-content>
+<institution>Southern California Research</institution>
+<city>Mission Viejo</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<named-content content-type="organisation-division">Food Allergy Center and Department of Pediatrics</named-content>
+<institution>Massachusetts General Hospital and Harvard Medical School</institution>
+<city>Boston</city>
+<named-content content-type="country-part">Massachusetts</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0011">
+<label>
+<sup>11</sup>
+</label>
+<named-content content-type="organisation-division">Division of Pediatric Allergy &amp; Immunology</named-content>
+<institution>Johns Hopkins University School of Medicine</institution>
+<city>Baltimore</city>
+<named-content content-type="country-part">Maryland</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0012">
+<label>
+<sup>12</sup>
+</label>
+<institution>Benaroya Research Institute</institution>
+<city>Seattle</city>
+<named-content content-type="country-part">Washington</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0013">
+<label>
+<sup>13</sup>
+</label>
+<institution>Regeneron Pharmaceuticals Inc.</institution>
+<city>Tarrytown</city>
+<named-content content-type="country-part">New York</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0014">
+<label>
+<sup>14</sup>
+</label>
+<named-content content-type="organisation-division">Former Employee</named-content>
+<institution>Sanofi</institution>
+<city>Cambridge</city>
+<named-content content-type="country-part">Massachusetts</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0015">
+<label>
+<sup>15</sup>
+</label>
+<institution>Sanofi</institution>
+<city>Bridgewater</city>
+<named-content content-type="country-part">New Jersey</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0016">
+<label>
+<sup>16</sup>
+</label>
+<institution>Sanofi</institution>
+<city>Chilly‐Mazarin</city>
+<country country="FR">France</country>
+</aff><aff id="all16420-aff-0017">
+<label>
+<sup>17</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine, Allergy/Immunology</named-content>
+<institution>University of California</institution>
+<city>San Francisco</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="all16420-aff-0018">
+<label>
+<sup>18</sup>
+</label>
+<institution>Aimmune Therapeutics</institution>
+<city>Brisbane</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+R. Sharon Chinthrajah (<email>schinths@stanford.edu</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>14</day><month>12</month><year>2024</year></pub-date><pub-date pub-type="ppub"><month>3</month><year>2025</year></pub-date><volume>80</volume><issue seq="190">3</issue><issue-id pub-id-type="pmc-issue-id">483790</issue-id><issue-id pub-id-type="doi">10.1111/all.v80.3</issue-id><fpage>827</fpage><lpage>842</lpage><history><date date-type="rev-recd"><day>03</day><month>7</month><year>2024</year></date><date date-type="received"><day>13</day><month>12</month><year>2023</year></date><date date-type="accepted"><day>03</day><month>9</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>10</day><month>03</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>11</day><month>03</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-09 04:38:43.257"><day>09</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Allergy</italic> published by European Academy of Allergy and Clinical Immunology and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ALL-80-827.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ALL-80-827.pdf"/><abstract><title>ABSTRACT</title><sec id="all16420-sec-0001"><title>Background</title><p>Peanut allergy is a common, life‐threatening food allergy in children. We evaluated whether dupilumab, which blocks the activity of interleukin (IL)‐4/IL‐13, enhances the efficacy of oral immunotherapy (OIT) AR101 in pediatric patients with peanut allergy.</p></sec><sec id="all16420-sec-0002"><title>Methods</title><p>A Phase II, multicenter, randomized, double‐blind study was conducted in the USA (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT03682770">NCT03682770</ext-link>) in pediatric patients (6–≤ 17 years old) with confirmed peanut allergy. Patients were randomized 2:1 to receive dupilumab + OIT or placebo + OIT during a 28–40‐week up‐dosing period. Patients in the dupilumab + OIT group were re‐randomized 1:1 and received dupilumab + OIT or placebo + OIT during 24‐week OIT maintenance, undergoing a 2044 mg (cumulative) of peanut protein double‐blind, placebo‐controlled food challenge (DBPCFC) following up‐dosing, maintenance, and at 12‐week post‐treatment follow‐up.</p></sec><sec id="all16420-sec-0003"><title>Results</title><p>The study enrolled 148 patients, 123 of whom were included in the modified full analysis set, with a mean age of 11.1 years. Dupilumab + OIT treatment (<italic toggle="no">n</italic> = 84) led to a 20.2% increase (<italic toggle="no">p</italic> &lt; 0.05) in the number of patients who passed a DBPCFC to 2044 mg (cumulative) of peanut protein following the up‐dosing period versus placebo (OIT alone, <italic toggle="no">n</italic> = 39). Following the OIT maintenance period, continuous dupilumab treatment improved the number of patients who passed a DBPCFC to 2044 mg (cumulative) of peanut protein versus patients continuously on OIT alone (16.6% difference [95% CI −9.7, 42.8], <italic toggle="no">p</italic> = 0.2123). Safety was consistent with known dupilumab safety profile.</p></sec><sec id="all16420-sec-0004"><title>Conclusions</title><p>Dupilumab provided a modest increase efficacy of OIT in children and adolescents with peanut allergy, though it did not provide protection against OIT‐related anaphylaxis.</p></sec><sec id="all16420-sec-0005"><title>Trial Registration</title><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://clinicaltrials.gov" ext-link-type="uri">ClinicalTrials.gov</ext-link> identifier: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT03793608">NCT03793608</ext-link></p></sec></abstract><abstract abstract-type="graphical"><p>Dupilumab in combination with OIT was well tolerated in children and adolescent patients with peanut allergy, and safety was consistent with the known dupilumab safety profile. A greater number of patients passed a DBPCFC during the OIT up‐dosing period with continuous dupilumab + OIT treatment versus continuous OIT. Dupilumab exposure response was consistent during the maintenance period regardless of patients' weight tier.<boxed-text position="anchor" content-type="graphic" id="all16420-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ALL-80-827-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="all16420-kwd-0001">children</kwd><kwd id="all16420-kwd-0002">dupilumab</kwd><kwd id="all16420-kwd-0003">OIT</kwd><kwd id="all16420-kwd-0004">peanut allergy</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Sanofi and Regeneron Pharmaceuticals Inc.</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="2"/><page-count count="16"/><word-count count="8900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.4 mode:remove_FC converted:10.03.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="all16420-ntgp-0001"><fn fn-type="funding" id="all16420-note-0001"><p>
+<bold>Funding:</bold> This work was supported by Sanofi and Regeneron Pharmaceuticals Inc.</p></fn></fn-group></notes></front><body id="all16420-body-0001"><sec id="all16420-sec-0006"><label>1</label><title>Introduction</title><p>Peanut allergy is a potentially life‐threatening condition that affects approximately 2.2% of children [<xref rid="all16420-bib-0001" ref-type="bibr">1</xref>] and up to 1.8% of adults [<xref rid="all16420-bib-0002" ref-type="bibr">2</xref>] in the USA. It is the most frequent food allergy in children, with severe allergy symptoms observed in 59.2% of cases [<xref rid="all16420-bib-0001" ref-type="bibr">1</xref>]. It is also often more persistent into adulthood compared with other food allergies [<xref rid="all16420-bib-0003" ref-type="bibr">3</xref>]. Peanut allergy has a significant impact on health‐related quality of life in both patients and caregivers [<xref rid="all16420-bib-0004" ref-type="bibr">4</xref>, <xref rid="all16420-bib-0005" ref-type="bibr">5</xref>, <xref rid="all16420-bib-0006" ref-type="bibr">6</xref>].</p><p>Current treatments include allergen avoidance and treatment of acute allergic reactions with epinephrine [<xref rid="all16420-bib-0007" ref-type="bibr">7</xref>, <xref rid="all16420-bib-0008" ref-type="bibr">8</xref>], though avoidance diets create significant burden and may lead to nutritional deficiencies [<xref rid="all16420-bib-0009" ref-type="bibr">9</xref>], necessitating alternate treatment options. Oral immunotherapy (OIT) aims to desensitize patients to a specific allergen by gradually exposing them to increasing doses of the allergen [<xref rid="all16420-bib-0008" ref-type="bibr">8</xref>]. Peanut allergen powder‐dnfp (AR101) is an OIT recently approved by the US Food and Drug Administration (FDA) and European Medicines Agency (EMA) for treatment of peanut allergy [<xref rid="all16420-bib-0010" ref-type="bibr">10</xref>, <xref rid="all16420-bib-0011" ref-type="bibr">11</xref>]. In the AR101 PALISADE study, 67% of children and adolescents tolerated ≥ 600 mg of peanut protein at week 24 after receiving 300 mg/day OIT maintenance therapy compared with 4% with placebo [<xref rid="all16420-bib-0012" ref-type="bibr">12</xref>], while in the ARTEMIS study, 58% of children tolerated 1000 mg of peanut protein (cumulative dose 2043 mg) after 9 months of AR101 treatment compared with 2% with placebo, with most adverse events (AEs) being mild to moderate [<xref rid="all16420-bib-0013" ref-type="bibr">13</xref>]. However, OIT is associated with an increased risk of allergic reactions related to dosing at any point during treatment (anaphylaxis rates of 9.4% for OIT vs. 3.8% for placebo during initial dose escalation and up‐dosing) and AEs leading to treatment discontinuation [<xref rid="all16420-bib-0010" ref-type="bibr">10</xref>, <xref rid="all16420-bib-0012" ref-type="bibr">12</xref>], so there remains an unmet need for therapies with a lower risk of allergic reactions.</p><p>Dupilumab is a fully human VelocImmune‐derived monoclonal antibody [<xref rid="all16420-bib-0014" ref-type="bibr">14</xref>, <xref rid="all16420-bib-0015" ref-type="bibr">15</xref>] that binds to interleukin (IL)‐4Rα, the shared receptor component for IL‐4 and IL‐13. This inhibits signaling of both IL‐4 and IL‐13, which are key and central drivers of type 2 inflammation [<xref rid="all16420-bib-0016" ref-type="bibr">16</xref>, <xref rid="all16420-bib-0017" ref-type="bibr">17</xref>]. Dupilumab is currently approved for patients with atopic dermatitis, asthma, chronic rhinosinusitis with nasal polyps, eosinophilic esophagitis, and prurigo nodularis [<xref rid="all16420-bib-0018" ref-type="bibr">18</xref>, <xref rid="all16420-bib-0019" ref-type="bibr">19</xref>, <xref rid="all16420-bib-0020" ref-type="bibr">20</xref>, <xref rid="all16420-bib-0021" ref-type="bibr">21</xref>, <xref rid="all16420-bib-0022" ref-type="bibr">22</xref>, <xref rid="all16420-bib-0023" ref-type="bibr">23</xref>, <xref rid="all16420-bib-0024" ref-type="bibr">24</xref>, <xref rid="all16420-bib-0025" ref-type="bibr">25</xref>].</p><p>Peanut allergy is an immunoglobulin (Ig)E‐mediated hypersensitivity reaction [<xref rid="all16420-bib-0007" ref-type="bibr">7</xref>], with IgE class switching and production driven, in part, by IL‐4 and IL‐13 [<xref rid="all16420-bib-0017" ref-type="bibr">17</xref>, <xref rid="all16420-bib-0019" ref-type="bibr">19</xref>, <xref rid="all16420-bib-0020" ref-type="bibr">20</xref>]. Allergens presented by antigen‐presenting cells induce differentiation of naïve T cells to T helper 2 (Th2) cells, which in turn produce proinflammatory cytokines including IL‐4, IL‐5, and IL‐13 through induction by group 2 innate lymphoid cells and thymic humoral factor [<xref rid="all16420-bib-0026" ref-type="bibr">26</xref>]. These cytokines stimulate B cell class switching and production of peanut‐specific (ps) IgE, which binds to the high‐affinity IgE receptor (FcεRI) on mast cells and basophils [<xref rid="all16420-bib-0027" ref-type="bibr">27</xref>, <xref rid="all16420-bib-0028" ref-type="bibr">28</xref>]. When receptor‐bound IgE molecules are cross‐linked by antigen, mast cells or basophils are activated, leading to degranulation with release of histamine and vasoactive mediators and further production of inflammatory cytokines [<xref rid="all16420-bib-0029" ref-type="bibr">29</xref>]. The induction of a type 2 inflammatory response during OIT contributes to dose‐limiting gastrointestinal and respiratory side effects [<xref rid="all16420-bib-0012" ref-type="bibr">12</xref>, <xref rid="all16420-bib-0030" ref-type="bibr">30</xref>, <xref rid="all16420-bib-0031" ref-type="bibr">31</xref>].</p><p>Since IL‐4 and IL‐13 can be upregulated during up‐dosing of OIT and are critical to the induction and perpetuation of the type 2 inflammatory response, inhibiting IL‐4 and IL‐13 signaling could potentially enhance the desensitization effects of OIT while improving safety and tolerability. In addition to IgE‐dependent activation, IL‐4 and IL‐13 can also activate mast cells through IgE‐independent mechanisms. IL‐4 has been demonstrated to promote mast cell activation and expansion through epigenetic regulation of regulatory T cell reprogramming [<xref rid="all16420-bib-0032" ref-type="bibr">32</xref>, <xref rid="all16420-bib-0033" ref-type="bibr">33</xref>], and IL‐4 and IL‐13 increase FcεRIα expression at the mast cell surface, driving mast cell gene changes independently and in combination with IgE cross‐linking [<xref rid="all16420-bib-0017" ref-type="bibr">17</xref>]. All of these effects can be completely blocked by the IL‐4Rα antibody, which prevents effector cell activation and the downstream allergic cascade [<xref rid="all16420-bib-0017" ref-type="bibr">17</xref>]. In mouse asthma models, treatment with dupilumab blocks pathogenic T and eosinophil immune cell infiltration into the tissue of the lung and gastrointestinal tract [<xref rid="all16420-bib-0017" ref-type="bibr">17</xref>, <xref rid="all16420-bib-0034" ref-type="bibr">34</xref>], while blockade of IL‐4 and IL‐13 has also been shown to prevent anaphylaxis in mouse models of food allergy [<xref rid="all16420-bib-0035" ref-type="bibr">35</xref>] and to improve OIT‐induced gastrointestinal symptoms in a human patient [<xref rid="all16420-bib-0036" ref-type="bibr">36</xref>].</p><p>The aim of this study was to evaluate whether dupilumab improved the efficacy of OIT in children and adolescents with peanut allergy, as determined by tolerance of a higher cumulative peanut protein dose level during a double‐blind, placebo‐controlled food challenge (DBPCFC) after 28 weeks of treatment, and whether dupilumab influences biomarkers important in allergic responses to peanut.</p></sec><sec sec-type="methods" id="all16420-sec-0007"><label>2</label><title>Methods</title><sec id="all16420-sec-0008"><label>2.1</label><title>Study Design</title><p>This was a Phase II, multicenter, randomized, double‐blind, parallel‐group, two‐arm study conducted in the USA (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT03682770">NCT03682770</ext-link>) in pediatric patients (6–≤ 17 years old) with a physician‐confirmed peanut allergy. The OIT used was AR101, provided by Aimmune Therapeutics. AR101 was an investigational product at the commencement of this study but has since received US FDA and EMA approval [<xref rid="all16420-bib-0010" ref-type="bibr">10</xref>, <xref rid="all16420-bib-0011" ref-type="bibr">11</xref>]. The study consisted of a screening period of up to 16 weeks, followed by a 28–40‐week double‐blind treatment period, a 24‐week maintenance period, and a 12‐week follow‐up period (Figure <xref rid="all16420-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="FIGURE" id="all16420-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Study design. DBPCFC, double‐blind, placebo‐controlled food challenge; exc, excluding; FAS, full analysis set; IDED, initial dose‐escalation day; inc, including; mFAS, modified full analysis set; OIT, oral immunotherapy; R, randomization. <sup>a</sup>Patients who switched from receiving dupilumab + OIT in the OIT up‐dosing period to receiving placebo + OIT in the OIT maintenance period are referred to as having “previous” treatment in the study objectives and endpoints. <sup>b</sup>Patients receiving the same study treatment in the OIT up‐dosing and OIT maintenance periods are referred to as having “continuous” treatment in the study objectives and endpoints.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ALL-80-827-g002.jpg"/></fig><p>In the treatment period, eligible patients were randomized 2:1 to receive subcutaneous dupilumab + OIT or matching placebo + OIT every 2 weeks (q2w), stratified by screening ps‐IgE level (≤ 100 or &gt; 100 kUA/L) and body weight (&lt; 30, ≥ 30–&lt; 60, and ≥ 60 kg). Patients weighing &lt; 30 kg received 100 mg of dupilumab q2w following a loading dose of 200 mg on Day 1 or matching placebo (including doubling the amount on Day 1); patients weighing ≥ 30–&lt; 60 kg received 200 mg of dupilumab q2w following a loading dose of 400 mg on Day 1 or matching placebo (including doubling the amount on Day 1); and patients weighing ≥ 60 kg received 300 mg of dupilumab q2w following a loading dose of 600 mg on Day 1 or matching placebo (including doubling the amount on Day 1). The treatment period comprised a pre‐OIT dosing period with dupilumab or placebo for 4 weeks (Day 1 to week 4) and an up‐dosing period with dupilumab or placebo in combination with gradual up‐dosing (doses escalated every 2 weeks) of OIT from 12 mg (cumulative on initial dose‐escalation day [IDED] Day 29) to 300 mg daily for 24–36 weeks (week 4 to weeks 28–40) (see Methods 1.1 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref> for full dosing schedule details).</p><p>Patients who achieved 300 mg/day OIT for at least 2 weeks during the up‐dosing period were eligible for the 24‐week OIT maintenance period (weeks 28–52 or weeks 40–64). Patients in the dupilumab + OIT group were re‐randomized 1:1 and received dupilumab + OIT 300 mg/day (continuous dupilumab) or matching placebo + OIT 300 mg/day (dupilumab/placebo). Patients in the placebo + OIT group received matching placebo + OIT 300 mg/day (continuous placebo).</p><p>After the completion of the OIT maintenance period, patients entered a 12‐week post‐treatment follow‐up (weeks 52–64 or weeks 64–76), after which any patient who passed a 444 mg (cumulative) of peanut protein DBPCFC (Methods 1.2 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref>) was eligible to undergo a final end‐of‐study DBPCFC of up to 2044 mg (cumulative) of peanut protein (weeks 64–76). All DBPCFC symptoms and signs were evaluated and rated based on a standardized oral food challenge scoring system (Methods 1.3 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref>; [<xref rid="all16420-bib-0037" ref-type="bibr">37</xref>]). Patients were considered to have tolerated the DBPCFC if they did not experience any objective allergic reaction of grade 1 or greater (Methods 1.4 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref>) [<xref rid="all16420-bib-0038" ref-type="bibr">38</xref>]. Up‐dosing during the DBPCFC was stopped when the principal investigator observed objective symptoms and/or signs of a definitive allergic reaction (Methods 1.4 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref>) [<xref rid="all16420-bib-0038" ref-type="bibr">38</xref>]. Patients who did not achieve 300 mg/day OIT during the up‐dosing period entered a 12‐week post‐treatment follow‐up period.</p><p>The study was conducted following consensus ethical principles derived from international guidelines, including the Declaration of Helsinki and Council for International Organizations of Medical Sciences International Ethical Guidelines, applicable ICH Good Clinical Practice Guidelines, and local laws and regulations. Patients, or their legally authorized representative, provided informed consent to participate in the study. A food allergy Independent Data Monitoring Committee provided the sponsors and investigators with recommendations on the conduct of the food allergy studies and conducted formal reviews of accumulated safety data, blinded by the treatment group, to ensure protection and safety of enrolled subjects. Specific serious AEs (SAEs) and AEs of special interest were reviewed by the Adjudication Committee (Duke Clinical Research Institute) to verify appropriate diagnosis (e.g., anaphylaxis) and determination of event severity and causality.</p></sec><sec id="all16420-sec-0009"><label>2.2</label><title>Patients</title><p>Eligible patients were 6–17 years old, with a history of peanut allergy confirmed by clinical history of allergy to peanuts or peanut‐containing foods, ps‐IgE ≥ 10 kUA/L, and/or peanut skin prick test ≥ 8 mm versus negative control (see Methods 1.2 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref> for comprehensive inclusion/exclusion criteria). At the screening, DBPCFC‐eligible patients experienced dose‐limiting symptoms at or before the 100 mg challenge dose of peanut protein (see Methods 1.3 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref> for full DBPCFC details) and had no dose‐limiting symptoms with placebo.</p></sec><sec id="all16420-sec-0010"><label>2.3</label><title>Endpoints</title><sec id="all16420-sec-0011"><label>2.3.1</label><title>Outcomes and Assessments</title><p>The primary endpoint was the proportion of patients treated with dupilumab + OIT versus placebo + OIT who passed a DBPCFC with 2044 mg (cumulative) of peanut protein at week 28 (see Methods 1.4 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref> for schedule).</p><p>Secondary endpoints included the change in the cumulative tolerated dose (log transformed) of peanut protein during a DBPCFC from baseline to week 28; the proportion of patients who reached the maximum 300 mg/day dose of OIT by week 28; time from randomization to the first time when patients reached the 300 mg/day dose of OIT during the 28‐week treatment period; the proportion of patients (continuously) treated with dupilumab or placebo who passed a DBPCFC with 2044 mg (cumulative) of peanut protein at week 52; and the proportion of patients (previously) treated with dupilumab (and re‐randomized to placebo) versus continuously on placebo who passed a post‐maintenance DBPCFC with 2044 mg (cumulative) of peanut protein at week 52. Other secondary and exploratory biomarker endpoints are listed in Methods 1.7 and 1.8 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref>.</p><p>Safety was assessed throughout the study through the reporting of AEs and SAEs.</p></sec><sec id="all16420-sec-0012"><label>2.3.2</label><title>Statistical Analysis</title><p>For the sample size calculation, it was assumed that the proportion of patients who achieve a cumulative dose of 2044 mg of peanut protein during a DBPCFC at week 28 in the placebo + OIT arm would be 40% (based on Aimmune Therapeutics Phase II data [<xref rid="all16420-bib-0039" ref-type="bibr">39</xref>]), with the proportion of patients in the dupilumab + OIT arm assumed to be 65%, considered to be a clinically meaningful benefit of add‐on dupilumab treatment. A sample size of approximately 156 patients (104 in dupilumab + OIT and 52 in placebo + OIT) was calculated to have 80% power to detect the treatment difference of 25% between dupilumab + OIT and placebo + OIT at the two‐sided 5% significance level. The sample size calculations were done by Fisher's exact test using nQuery (7.0).</p><p>Efficacy analyses were primarily conducted using the modified full analysis set (mFAS), which comprised all patients whose OIT up‐dosing period was conducted per protocol. Analyses were also performed in the full analysis set (FAS), which included all randomized patients, as some patients required a 12‐week extension to the up‐dosing period due to the impact of COVID‐19. Efficacy analyses were based on the treatment allocated at randomization (as randomized).</p><p>The safety analysis set (SAF) included all randomized patients who received any study drug, with outcomes presented based on the treatment received. Treatment compliance, administration, and all clinical safety variables were analyzed using the SAF.</p><p>The pharmacokinetic population included all treated patients who received any study drug and who had at least one non‐missing drug concentration result following the first dose of study drug.</p><p>Biomarker analyses were performed using the mFAS, with the exception of post hoc biomarker analyses of ps‐IgG subclasses and IgA, which were performed on patients in the FAS who had an available serum sample for analysis.</p><p>The primary endpoint was analyzed using the Cochran–Mantel–Haenszel test adjusted by randomization stratification factors to assess the treatment difference in the proportion of patients who passed a DBPCFC with 2044 mg (cumulative) of peanut protein at week 28 (responders). If patients missed the post‐up‐dosing DBPCFC at Visit 16 due to COVID‐19, the missing data were imputed by multiple imputation. Patients were considered non‐responders if no DBPCFC data were available at week 28 due to other reasons. The change in the cumulative tolerated dose (log transformed) of peanut protein during a DBPCFC from baseline was analyzed using an analysis of covariance (ANCOVA) model with treatment and randomization stratifications as factors and corresponding baseline value as a covariate.</p><p>Other continuous secondary endpoints at week 28 were assessed using ANCOVA in a similar way to the endpoint of change in the cumulative tolerated dose of peanut protein. For these endpoints, missing data were imputed by multiple imputation. Week 52 and 64 endpoints were presented descriptively (Methods 1.7 in Appendix <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref>).</p></sec></sec></sec><sec sec-type="results" id="all16420-sec-0013"><label>3</label><title>Results</title><sec id="all16420-sec-0014"><label>3.1</label><title>Patients</title><p>Of 232 patients screened, 148 were included in the FAS and 123 in the mFAS of the study. Enrollment was stopped at 148 patients due to the impact of COVID‐19 on the investigator sites. In the FAS, 98 patients were allocated to dupilumab and 50 to placebo (Table <xref rid="all16420-tbl-0001" ref-type="table">1</xref> and Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref>). Following OIT up‐dosing, patients were re‐randomized to continuously receive dupilumab + OIT (<italic toggle="yes">n</italic> = 36), dupilumab + OIT/placebo + OIT crossover (<italic toggle="yes">n</italic> = 39), and placebo + OIT (<italic toggle="yes">n</italic> = 29).</p><table-wrap position="float" id="all16420-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline demographics and disease characteristics.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Dupilumab + OIT, (<italic toggle="yes">n</italic> = 98)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Placebo + OIT, (<italic toggle="yes">n</italic> = 50)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age, years</td><td align="center" valign="top" rowspan="1" colspan="1">11.3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">10.9 (3.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">11.0 (9.0–14.0)</td><td align="center" valign="top" rowspan="1" colspan="1">11.0 (9.0–14.0)</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Age group, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≥ 6–&lt; 12 years</td><td align="center" valign="top" rowspan="1" colspan="1">52 (53.1)</td><td align="center" valign="top" rowspan="1" colspan="1">30 (60.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≥ 12–17 years</td><td align="center" valign="top" rowspan="1" colspan="1">46 (46.9)</td><td align="center" valign="top" rowspan="1" colspan="1">20 (40.0)</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Sex, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male</td><td align="center" valign="top" rowspan="1" colspan="1">60 (61.2)</td><td align="center" valign="top" rowspan="1" colspan="1">32 (64.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female</td><td align="center" valign="top" rowspan="1" colspan="1">38 (38.8)</td><td align="center" valign="top" rowspan="1" colspan="1">18 (36.0)</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Ethnicity, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Hispanic or Latino</td><td align="center" valign="top" rowspan="1" colspan="1">8 (8.2)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (8.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Not Hispanic or Latino</td><td align="center" valign="top" rowspan="1" colspan="1">87 (88.8)</td><td align="center" valign="top" rowspan="1" colspan="1">45 (90.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Not reported</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (2.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Unknown</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Race, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">White</td><td align="center" valign="top" rowspan="1" colspan="1">70 (71.4)</td><td align="center" valign="top" rowspan="1" colspan="1">40 (80.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Black or African American</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (2.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Asian</td><td align="center" valign="top" rowspan="1" colspan="1">18 (18.4)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (14.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Native Hawaiian or other Pacific Islanders</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.0)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Other</td><td align="center" valign="top" rowspan="1" colspan="1">6 (6.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Height, cm</td><td align="center" valign="top" rowspan="1" colspan="1">148.1 (18.4)</td><td align="center" valign="top" rowspan="1" colspan="1">146.8 (18.4)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">150.9 (133.0–162.6)</td><td align="center" valign="top" rowspan="1" colspan="1">145.5 (134.6–161.6)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Weight, kg</td><td align="center" valign="top" rowspan="1" colspan="1">43.4 (17.7)</td><td align="center" valign="top" rowspan="1" colspan="1">41.1 (17.4)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">40.8 (28.0–54.2)</td><td align="center" valign="top" rowspan="1" colspan="1">36.9 (27.0–51.8)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Weight group, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&lt; 30 kg</td><td align="center" valign="top" rowspan="1" colspan="1">28 (28.6)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (32.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≥ 30–&lt; 60 kg</td><td align="center" valign="top" rowspan="1" colspan="1">56 (57.1)</td><td align="center" valign="top" rowspan="1" colspan="1">26 (52.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≥ 60 kg</td><td align="center" valign="top" rowspan="1" colspan="1">14 (14.3)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (16.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BMI, kg/m<sup>2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">18.9 (4.13)</td><td align="center" valign="top" rowspan="1" colspan="1">18.1 (3.90)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">18.0 (15.9–20.5)</td><td align="center" valign="top" rowspan="1" colspan="1">17.3 (15.0–19.8)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Duration of peanut allergy, years</td><td align="center" valign="top" rowspan="1" colspan="1">10.7 (3.7)</td><td align="center" valign="top" rowspan="1" colspan="1">9.8 (3.5)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">10.5 (7.9–13.6)</td><td align="center" valign="top" rowspan="1" colspan="1">9.9 (6.9–12.4)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age at diagnosis of peanut allergy, years</td><td align="center" valign="top" rowspan="1" colspan="1">1.3 (1.6)</td><td align="center" valign="top" rowspan="1" colspan="1">2.0 (2.1)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">1.0 (0.0–2.0)</td><td align="center" valign="top" rowspan="1" colspan="1">1.5 (1.0–2.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age at diagnosis of peanut allergy by age group, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&lt; 5 years</td><td align="center" valign="top" rowspan="1" colspan="1">90 (91.8)</td><td align="center" valign="top" rowspan="1" colspan="1">43 (86.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≥ 5 and &lt; 10 years</td><td align="center" valign="top" rowspan="1" colspan="1">8 (8.2)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (12.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≥ 10 and ≤ 17 years</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">1 (2.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Baseline FAQLQ mean score</td><td align="center" valign="top" rowspan="1" colspan="1">4.2 (1.19)</td><td align="center" valign="top" rowspan="1" colspan="1">4.7 (1.02)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">4.2 (3.2–5.0)</td><td align="center" valign="top" rowspan="1" colspan="1">4.8 (4.0–5.4)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Screening total serum IgE, IU/mL</td><td align="center" valign="top" rowspan="1" colspan="1">999.1 (1484.1)</td><td align="center" valign="top" rowspan="1" colspan="1">692.4 (711.2)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">496.0 (288.0–1066.0)</td><td align="center" valign="top" rowspan="1" colspan="1">473.5 (290.0–885.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Screening ps‐IgE, kUA/L</td><td align="center" valign="top" rowspan="1" colspan="1">208.0 (395.8)</td><td align="center" valign="top" rowspan="1" colspan="1">196.5 (332.3)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">63.0 (18.1–221.0)</td><td align="center" valign="top" rowspan="1" colspan="1">85.1 (37.5–229.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Screening ps‐IgG4, μg/mL</td><td align="center" valign="top" rowspan="1" colspan="1">0.9 (0.9)</td><td align="center" valign="top" rowspan="1" colspan="1">1.0 (1.8)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">0.5 (0.3–1.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.5 (0.2–1.1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Screening log‐transformed ps‐IgG4/ps‐IgE ratio</td><td align="center" valign="top" rowspan="1" colspan="1">−2.0 (0.8)</td><td align="center" valign="top" rowspan="1" colspan="1">−2.2 (0.7)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Median (Q1 − Q3)</td><td align="center" valign="top" rowspan="1" colspan="1">−2.1 (−2.7 to −1.4)</td><td align="center" valign="top" rowspan="1" colspan="1">−2.3 (−2.7 to −1.8)</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Maximum tolerated dose of peanut protein at screening DBPCFC, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">1 mg</td><td align="center" valign="top" rowspan="1" colspan="1">15 (15.3)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (10.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">3 mg</td><td align="center" valign="top" rowspan="1" colspan="1">13 (13.3)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (26.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">10 mg</td><td align="center" valign="top" rowspan="1" colspan="1">27 (27.6)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (34.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">30 mg</td><td align="center" valign="top" rowspan="1" colspan="1">40 (40.8)</td><td align="center" valign="top" rowspan="1" colspan="1">12 (24.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Missing</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Number (%) of patients with current history of atopic/allergic conditions</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Egg allergy</td><td align="center" valign="top" rowspan="1" colspan="1">11 (11.2)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (12.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Fish allergy</td><td align="center" valign="top" rowspan="1" colspan="1">2 (2.0)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Milk allergy</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Peanut allergy</td><td align="center" valign="top" rowspan="1" colspan="1">97 (99.0)<xref rid="all16420-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">50 (100.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Sesame or mustard seed allergy</td><td align="center" valign="top" rowspan="1" colspan="1">9 (9.2)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (12.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Shellfish allergy</td><td align="center" valign="top" rowspan="1" colspan="1">4 (4.1)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (8.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Soy allergy</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Tree nut allergy</td><td align="center" valign="top" rowspan="1" colspan="1">45 (45.9)</td><td align="center" valign="top" rowspan="1" colspan="1">28 (56.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Wheat allergy</td><td align="center" valign="top" rowspan="1" colspan="1">2 (2.0)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Allergic conjunctivitis (keratoconjunctivitis)</td><td align="center" valign="top" rowspan="1" colspan="1">16 (16.3)</td><td align="center" valign="top" rowspan="1" colspan="1">12 (24.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Allergic rhinitis</td><td align="center" valign="top" rowspan="1" colspan="1">71 (72.4)</td><td align="center" valign="top" rowspan="1" colspan="1">39 (78.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Asthma</td><td align="center" valign="top" rowspan="1" colspan="1">55 (56.1)</td><td align="center" valign="top" rowspan="1" colspan="1">31 (62.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Atopic dermatitis</td><td align="center" valign="top" rowspan="1" colspan="1">50 (51.0)</td><td align="center" valign="top" rowspan="1" colspan="1">22 (44.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Chronic rhinosinusitis</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.0)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Contact dermatitis</td><td align="center" valign="top" rowspan="1" colspan="1">2 (2.0)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (2.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hives</td><td align="center" valign="top" rowspan="1" colspan="1">6 (6.1)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Other allergies (food, medications, animals, plants, mold, dust mite, etc.)</td><td align="center" valign="top" rowspan="1" colspan="1">35 (35.7)</td><td align="center" valign="top" rowspan="1" colspan="1">21 (42.0)</td></tr></tbody></table><table-wrap-foot id="all16420-ntgp-0002"><fn id="all16420-note-0002"><p>Abbreviations: BMI, body mass index; DBPCFC, double‐blind, placebo‐controlled food challenge; FAQLQ, Food Allergy Quality of Life Questionnaire; Ig, immunoglobulin; OIT, oral immunotherapy; ps, peanut‐specific. Data are mean (SD) unless otherwise stated.</p></fn><fn id="all16420-note-0003"><label>
+<sup>a</sup>
+</label><p>One patient had a current history of peanut allergy at baseline. However, the peanut allergy was incorrectly recorded as ending “Before the age of 5 years old” instead of “Ongoing”; this patient was not included as having a current history of peanut allergy.</p></fn></table-wrap-foot></table-wrap><p>The majority of patients were white (74.3%), 37.8% were female, and the mean (SD) age was 11.1 (3.1) years. The mean (SD) duration of peanut allergy was 10.4 (3.6) years, with the mean (SD) age at diagnosis of 1.6 (1.8) years. The largest peanut dose tolerated at screening was 30 mg, achieved by 35.1% of patients (Table <xref rid="all16420-tbl-0001" ref-type="table">1</xref>); the mean tolerated dose was 14.8 mg (range 1.0–30.0 mg).</p><p>Nearly all patients had at least one coexisting atopic disease (most commonly allergic rhinitis [74.3%] and asthma [58.1%]) (Table <xref rid="all16420-tbl-0001" ref-type="table">1</xref>). The most commonly reported prior medications were antihistamines for systemic use (92.6%), rescue adrenergic and dopaminergic agents for anaphylaxis (e.g., epinephrine) (54.1%), and selective beta‐2‐adrenoreceptor agonists for obstructive airway diseases (e.g., albuterol) (45.9%) (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S1</xref>). Most patients used at least one concomitant medication during the up‐dosing (96.0%) or maintenance periods (87.8%) (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S2</xref>).</p></sec><sec id="all16420-sec-0015"><label>3.2</label><title>Primary Endpoint</title><p>Dupilumab as an adjunct to OIT significantly improved peanut desensitization during the up‐dosing period, as compared with placebo + OIT (Figure <xref rid="all16420-fig-0002" ref-type="fig">2</xref>), with a 20.2% increase in the proportion of patients who could pass a DBPCFC to 2044 mg (cumulative) of peanut protein at week 28 in the mFAS (<italic toggle="yes">p</italic> &lt; 0.05) (Figure <xref rid="all16420-fig-0002" ref-type="fig">2A</xref>) and a 20.3% increase (<italic toggle="yes">p</italic> &lt; 0.05) in the FAS (Figure <xref rid="all16420-fig-0002" ref-type="fig">2B</xref>).</p><fig position="float" fig-type="FIGURE" id="all16420-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Proportion of patients who passed a DBPCFC with 2044 mg (cumulative) of peanut protein after OIT up‐dosing, OIT maintenance, and post‐treatment safety follow‐up period in (A) the mFAS and (B) the FAS. DBPCFC, double‐blind, placebo‐controlled food challenge; FAS, full analysis set; mFAS, modified full analysis set; OIT, oral immunotherapy.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ALL-80-827-g004.jpg"/></fig><p>When stratified responses to the 2044 mg DBPCFC at week 28 by age group (≥ 6–&lt; 12 years [dupilumab + OIT (<italic toggle="yes">n</italic> = 43), placebo + OIT (<italic toggle="yes">n</italic> = 23)] and ≥ 12–≤ 17 years [dupilumab + OIT (<italic toggle="yes">n</italic> = 41), placebo + OIT (<italic toggle="yes">n</italic> = 16)]), a numerically greater proportion of patients on dupilumab + OIT as compared with placebo + OIT passed in the &lt; 12 years group (60.5% vs. 34.8%) than ≥ 12 years (51.2% vs. 37.5%) was observed in the mFAS (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S3</xref>).</p></sec><sec id="all16420-sec-0016"><label>3.3</label><title>Secondary Endpoints</title><p>At the end of the OIT maintenance period, continuous dupilumab + OIT treatment increased the proportion of patients who passed a DBPCFC with 2044 mg (cumulative) of peanut protein compared with continuous placebo in both mFAS (Figure <xref rid="all16420-fig-0002" ref-type="fig">2A</xref>) and FAS (Figure <xref rid="all16420-fig-0002" ref-type="fig">2B</xref>). Notably, in patients re‐randomized from dupilumab + OIT to placebo + OIT at week 28, the proportion who passed the DBPCFC decreased to a level similar to that observed in patients who continuously received placebo + OIT (mFAS difference between treatment groups −1.2% (−27.3, 24.9), <italic toggle="yes">p</italic> = 0.8866; FAS −2.4% (−25.0, 20.3), <italic toggle="yes">p</italic> = 0.8140).</p><p>After the post‐treatment safety follow‐up, the proportion of patients who passed a DBPCFC with 2044 mg (cumulative) of peanut protein was higher in the continuous dupilumab + OIT and dupilumab + OIT/placebo + OIT groups (mFAS 21.9% [9.3, 40.0], <italic toggle="yes">p</italic> = 0.0801 and 27.6% [12.7, 47.2], <italic toggle="yes">p</italic> = 0.0416, respectively) compared with patients continuously on placebo + OIT (3.9% [0.1, 19.6] in the mFAS) (Figure <xref rid="all16420-fig-0002" ref-type="fig">2A</xref>).</p><p>In the mFAS, dupilumab + OIT improved the cumulative tolerated dose (log transformed) of peanut protein after the OIT up‐dosing period compared with placebo + OIT at week 28 (LS mean difference 0.53 [−0.05, 1.11], <italic toggle="yes">p</italic> = 0.0744) (Figure <xref rid="all16420-fig-0003" ref-type="fig">3A</xref>). There were no sustained effects from dupilumab at week 52 following patient re‐randomization to placebo (LS mean difference −0.14 [−0.89, 0.61], <italic toggle="yes">p</italic> = 0.7142) (Figure <xref rid="all16420-fig-0003" ref-type="fig">3A</xref>). The tolerated dose results were similar in the FAS (Figure <xref rid="all16420-fig-0003" ref-type="fig">3B</xref>).</p><fig position="float" fig-type="FIGURE" id="all16420-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Change in cumulative tolerated dose (log transformed) of peanut protein during a DBPCFC from baseline after (A) the OIT up‐dosing and OIT maintenance treatment periods in the mFAS and (B) the OIT up‐dosing and OIT maintenance treatment periods in the FAS. DBPCFC, double‐blind, placebo‐controlled food challenge; FAS, full analysis set; mFAS, modified full analysis set; OIT, oral immunotherapy.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ALL-80-827-g001.jpg"/></fig><p>Dupilumab treatment numerically increased the proportion of patients who reached the maximum daily OIT dose of 300 mg by week 28 compared with placebo + OIT (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S2</xref>) but did not significantly shorten the time from randomization to the first occurrence of a 300 mg OIT dose (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S4</xref>).</p></sec><sec id="all16420-sec-0017"><label>3.4</label><title>Biomarkers</title><p>Dupilumab decreased the concentrations of total IgE (Figure <xref rid="all16420-fig-0004" ref-type="fig">4A</xref>) and ps‐IgE (Figure <xref rid="all16420-fig-0004" ref-type="fig">4B</xref>) from baseline to the end of the OIT up‐dosing period as early as week 12. This decrease was sustained in these patients through the OIT maintenance period, whether they continued on dupilumab or were switched to placebo. Total IgE and ps‐IgE levels remained low in patients treated with dupilumab, even in the post‐treatment safety follow‐up period when therapeutic effects were lost (Figure <xref rid="all16420-fig-0002" ref-type="fig">2A</xref>).</p><fig position="float" fig-type="FIGURE" id="all16420-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Percentage change from baseline to end of study (weeks 64–76) in biomarkers (A) IgE, (B) ps‐IgE, (C) ps‐total IgG, (D) ps‐IgG4, (E) ps‐IgG4/ps‐IgE ratio, and (F) ps‐total IgG/ps‐IgE ratio (mFAS)<sup>a</sup>. Ig, immunoglobulin; mFAS, modified full analysis set; OIT, oral immunotherapy; ps, peanut‐specific. <sup>a</sup>Difference in week ranges for study visits is due to pooled mFAS and FAS data, where a 12‐week extension was granted due to COVID‐19 in the modified procedure.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ALL-80-827-g005.jpg"/></fig><p>Levels of total ps‐IgG were similar across the dupilumab and placebo arms throughout treatment (Figure <xref rid="all16420-fig-0004" ref-type="fig">4C</xref>). Patients treated with dupilumab had lower OIT‐induced ps‐IgG4 through the maintenance period (Figure <xref rid="all16420-fig-0004" ref-type="fig">4D</xref>). Patients treated with dupilumab also had lower OIT‐induced ps‐IgG1 through the OIT up‐dosing period (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S5A</xref>) and lower OIT‐induced ps‐IgG2 through the maintenance period (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S5B</xref>). OIT treatment did not induce ps‐IgG3 in this study (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S5C</xref>), and dupilumab had no impact on OIT‐induced ps‐IgA (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S5D</xref>).</p><p>The ratio of ps‐IgG4/ps‐IgE was similar across groups (Figure <xref rid="all16420-fig-0004" ref-type="fig">4E</xref>), while the ratio of ps‐IgG/ps‐IgE was greater with dupilumab + OIT compared with placebo + OIT (Figure <xref rid="all16420-fig-0004" ref-type="fig">4F</xref>). It was observed in patients with &lt; 52 kUA/L ps‐IgE at baseline that the ratio of ps‐IgG/ps‐IgE was higher in both dupilumab + OIT and placebo + OIT DBPCFC responders than non‐responders at week 28 (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S3</xref>).</p><p>In patients with lower ps‐IgE at screening (≤ 52.5 kU/L), a greater increase (40.9%) in the proportion of patients in the dupilumab + OIT group versus placebo + OIT passed the 2044 mg DBPCFC (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S5</xref>) compared to only a 20.2% increase in all mFAS patients (Figure <xref rid="all16420-fig-0002" ref-type="fig">2</xref>) at week 28. Lower ps‐IgE levels at screening did not significantly increase the likelihood of passing the 2044 mg DBPCFC at week 28 (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S5</xref>).</p><p>There was no change in the mean level of eosinophils (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S4A</xref>) or basophils (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S4B</xref>) with dupilumab compared with placebo. However, basophil activation was significantly reduced through the up‐dosing period in patients who were treated with dupilumab, compared with those who received placebo. While basophil activation remained much higher than that observed in the dupilumab and dupilumab/placebo groups, it decreased markedly in the placebo group during the maintenance period (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S4C</xref>). The level of ps‐Th2A cells decreased in both the placebo and dupilumab groups at the end of the up‐dosing period, with a numerically greater decrease in the placebo group. Results were similar through the maintenance period (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S4D,E</xref>).</p></sec><sec id="all16420-sec-0018"><label>3.5</label><title>Pharmacokinetics</title><p>Steady‐state trough concentrations of functional dupilumab in serum were achieved by week 12 and were comparable in the tiered weight‐based dosing regimens (100, 200, and 300 mg q2w) (Figure <xref rid="all16420-fig-0005" ref-type="fig">5A</xref>). Patients who continued to receive dupilumab in the OIT maintenance period sustained steady‐state concentrations across weight‐tiered dose regimens until the end of treatment at week 52, whereafter concentrations decreased to close to or below the limit of quantitation at the end of the follow‐up period (week 64) following end of dupilumab treatment. In patients who were re‐randomized from dupilumab to placebo at the start of the maintenance period, a decrease in the concentration of functional dupilumab in serum from the steady state through to close to the lower limit of quantitation was observed by week 40, sustained through the rest of the maintenance and follow‐up periods (Figure <xref rid="all16420-fig-0005" ref-type="fig">5B</xref>). Regardless of weight tier, the dupilumab exposure–response relationships were similar during the study (Figure <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S6</xref>). The mean (SD) concentrations of functional dupilumab at week 28 were 73.2 (29.5), 83.0 (33.2), and 69.9 (37.0) mg/L in the 100, 200, and 300 mg q2w dosage groups, respectively.</p><fig position="float" fig-type="FIGURE" id="all16420-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Mean (±SD) concentrations of functional dupilumab serum by nominal time and treatment tier during (A) the pre‐OIT and OIT up‐dosing period, and (B) the OIT maintenance and post‐treatment follow‐up period (PAS). OIT, oral immunotherapy; PAS, pharmacokinetic analysis set; q2w, every 2 weeks.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ALL-80-827-g006.jpg"/></fig></sec><sec id="all16420-sec-0019"><label>3.6</label><title>Safety</title><p>Dupilumab was well tolerated, and results were consistent with the known dupilumab safety profile. Compared with placebo, dupilumab treatment decreased the proportion of patients experiencing mild, moderate, or severe symptoms during the OIT up‐dosing phase (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S6</xref>), the mean (SD) number of non‐DBPCFC days where patients experienced one or more peanut allergy symptoms, including gastrointestinal symptoms (14.2 [23.3] vs. 24.9 [31.3] days, respectively) (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S7</xref>), and the number of symptoms occurring during the DBPCFC (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S8</xref>).</p><p>During the OIT up‐dosing period, the overall incidence of treatment‐emergent AEs (TEAEs) was lower in the dupilumab group compared with the placebo group (62.2% and 76.0%, respectively), while incidence of dupilumab and placebo injection‐related TEAEs was similar (14.3% and 12.0%, respectively), as was the incidence of TEAEs related to OIT (23.5% and 28.0%, respectively) (Table <xref rid="all16420-tbl-0002" ref-type="table">2</xref>). No severe TEAEs were considered treatment‐related. In both dupilumab and placebo groups, the most commonly reported TEAEs were vomiting (4.1% and 16.0%, respectively), upper respiratory tract infection (16.3% and 14.0%), and nausea (8.2% and 12.0%). In both treatment groups, the majority of TEAEs were mild or moderate in intensity. One dupilumab‐treated patient (1.0%) reported a TEAE of severe intensity (neutrophil count decreased [0.94 × 10<sup>3</sup>/μL]), which resolved within 9 days and did not lead to study discontinuation.</p><table-wrap position="float" id="all16420-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Safety and adverse events during the up‐dosing treatment period.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">TEAE category, <italic toggle="yes">n</italic> (%)<xref rid="all16420-note-0005" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Dupilumab + OIT (<italic toggle="yes">n</italic> = 98)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Placebo + OIT (<italic toggle="yes">n</italic> = 50)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Any TEAE</td><td align="center" valign="top" rowspan="1" colspan="1">61 (62.2)</td><td align="center" valign="top" rowspan="1" colspan="1">38 (76.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any dupilumab/placebo‐related TEAE</td><td align="center" valign="top" rowspan="1" colspan="1">14 (14.3)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (12.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any OIT‐related TEAE</td><td align="center" valign="top" rowspan="1" colspan="1">23 (23.5)</td><td align="center" valign="top" rowspan="1" colspan="1">14 (28.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any TEAE leading to permanent discontinuation of dupilumab/placebo</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any TEAE leading to permanent discontinuation of OIT</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Maximum intensity for any TEAE</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Mild</td><td align="center" valign="top" rowspan="1" colspan="1">37 (37.8)</td><td align="center" valign="top" rowspan="1" colspan="1">30 (60.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Moderate</td><td align="center" valign="top" rowspan="1" colspan="1">23 (23.5)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (16.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Severe</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.0)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any TEAE leading to death</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any TE SAE</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any dupilumab/placebo‐related TE SAE</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any OIT‐related TE SAE</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any TE SAE leading to permanent discontinuation of dupilumab/placebo</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any TE SAE leading to permanent discontinuation of OIT</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Any TEAE reported by ≥ 5% of patients in any treatment group by SOC and PT, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Number of patients with at least one such event</td><td align="center" valign="top" rowspan="1" colspan="1">61 (62.2)</td><td align="center" valign="top" rowspan="1" colspan="1">38 (76.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Infections and infestations</td><td align="center" valign="top" rowspan="1" colspan="1">36 (36.7)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (34.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Upper respiratory tract infection</td><td align="center" valign="top" rowspan="1" colspan="1">16 (16.3)</td><td align="center" valign="top" rowspan="1" colspan="1">7 (14.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Viral infection</td><td align="center" valign="top" rowspan="1" colspan="1">6 (6.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Viral upper respiratory tract infection</td><td align="center" valign="top" rowspan="1" colspan="1">6 (6.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Gastroenteritis viral</td><td align="center" valign="top" rowspan="1" colspan="1">2 (2.0)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Otitis media</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.0)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Respiratory, thoracic, and mediastinal disorders</td><td align="center" valign="top" rowspan="1" colspan="1">28 (28.6)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (26.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Oropharyngeal pain</td><td align="center" valign="top" rowspan="1" colspan="1">8 (8.2)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Cough</td><td align="center" valign="top" rowspan="1" colspan="1">6 (6.1)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (8.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Throat irritation</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Asthma</td><td align="center" valign="top" rowspan="1" colspan="1">2 (2.0)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (8.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Gastrointestinal disorders</td><td align="center" valign="top" rowspan="1" colspan="1">27 (27.6)</td><td align="center" valign="top" rowspan="1" colspan="1">18 (36.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Abdominal pain</td><td align="center" valign="top" rowspan="1" colspan="1">8 (8.2)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (10.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Abdominal pain upper</td><td align="center" valign="top" rowspan="1" colspan="1">8 (8.2)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Nausea</td><td align="center" valign="top" rowspan="1" colspan="1">8 (8.2)</td><td align="center" valign="top" rowspan="1" colspan="1">6 (12.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diarrhea</td><td align="center" valign="top" rowspan="1" colspan="1">4 (4.1)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (8.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Oral pruritus</td><td align="center" valign="top" rowspan="1" colspan="1">4 (4.1)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Vomiting</td><td align="center" valign="top" rowspan="1" colspan="1">4 (4.1)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (16.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Abdominal discomfort</td><td align="center" valign="top" rowspan="1" colspan="1">1 (1.0)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Skin and subcutaneous tissue disorders</td><td align="center" valign="top" rowspan="1" colspan="1">23 (23.5)</td><td align="center" valign="top" rowspan="1" colspan="1">10 (20.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Urticaria</td><td align="center" valign="top" rowspan="1" colspan="1">4 (4.1)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Rash</td><td align="center" valign="top" rowspan="1" colspan="1">3 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">General disorders and administration site conditions</td><td align="center" valign="top" rowspan="1" colspan="1">14 (14.3)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (18.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Injection site reaction</td><td align="center" valign="top" rowspan="1" colspan="1">5 (5.1)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (6.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Injection site urticaria</td><td align="center" valign="top" rowspan="1" colspan="1">5 (5.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Immune system disorders</td><td align="center" valign="top" rowspan="1" colspan="1">10 (10.2)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (10.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Anaphylactic reaction</td><td align="center" valign="top" rowspan="1" colspan="1">5 (5.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Nervous system disorders</td><td align="center" valign="top" rowspan="1" colspan="1">5 (5.1)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (8.0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Headache</td><td align="center" valign="top" rowspan="1" colspan="1">5 (5.1)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (4.0)</td></tr></tbody></table><table-wrap-foot id="all16420-ntgp-0003"><fn id="all16420-note-0004"><p>Abbreviations: OIT, oral immunotherapy; PT, preferred term; SAE, serious adverse event; SOC, system organ class; TE, treatment‐emergent; TEAE, treatment‐emergent adverse event.</p></fn><fn id="all16420-note-0005"><label>
+<sup>a</sup>
+</label><p>Categories from Medical Dictionary for Regulatory Activities (Version 23.1).</p></fn></table-wrap-foot></table-wrap><p>Safety results were similar in the pre‐dosing and maintenance periods (Tables <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S9</xref> and <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S10</xref>, respectively).</p><p>During the study, 23 anaphylactic events (excluding DBPCFCs) were reported by 19 patients. Of these, 16 events were triggered by OIT (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S11</xref>).</p></sec></sec><sec sec-type="discussion" id="all16420-sec-0020"><label>4</label><title>Discussion</title><p>Dupilumab as an adjunct to OIT improved desensitization to peanut protein, with a statistically significant increase in the proportion of pediatric patients with peanut allergy passing a 2044 mg (cumulative) DBPCFC following the up‐dosing period using dupilumab as adjunct to OIT versus placebo.</p><p>A greater number of patients also passed a DBPCFC following the OIT maintenance period with continuous dupilumab treatment versus continuous placebo and dupilumab‐to‐placebo switch, while discontinuing dupilumab and continuing OIT alone resulted in the loss of benefit derived from adjunct dupilumab. The post‐12‐week safety period DBPCFC results at week 72 demonstrate that a greater proportion of patients in the dupilumab‐treated groups achieved a level of persistent peanut desensitization as compared with placebo. However, the dupilumab exposure response was flat during the maintenance period regardless of patients' weight tier, indicating that the therapeutic effect of dupilumab did not increase with increased exposure, and therefore, a higher dosage in this pediatric population would not lead to more durable therapeutic effects. The persistence of peanut desensitization might therefore be due to long‐term changes in biomarker levels in patients treated with dupilumab that have not yet been fully delineated.</p><p>In patients with lower ps‐IgE at screening (≤ 52.5 kU/L), there was a greater increase (40.9%) in the proportion of patients who passed the 2044 mg DBPCFC in the dupilumab + OIT group versus placebo + OIT (Table <xref rid="all16420-supitem-0001" ref-type="supplementary-material">S5</xref>), compared with all mFAS patients at week 28 (20.2% increase) (Figure <xref rid="all16420-fig-0002" ref-type="fig">2</xref>). This post hoc analysis suggests that dupilumab as an adjunct to peanut OIT may lead to more effective desensitization when the OIT up‐dosing is performed in subjects with a lower level of screening ps‐IgE than the mean of all enrolled subjects. These results indicate that allergen‐specific IgE is a key driver of allergen challenge‐induced allergic reactions.</p><p>Both total IgE and ps‐IgE levels were decreased with dupilumab, consistent with its previously described mechanism of action of preventing class switch to IgE [<xref rid="all16420-bib-0017" ref-type="bibr">17</xref>, <xref rid="all16420-bib-0040" ref-type="bibr">40</xref>, <xref rid="all16420-bib-0041" ref-type="bibr">41</xref>, <xref rid="all16420-bib-0042" ref-type="bibr">42</xref>, <xref rid="all16420-bib-0043" ref-type="bibr">43</xref>], and with similar timing and magnitude of effect as reported in previous work on food allergen‐specific IgE [<xref rid="all16420-bib-0043" ref-type="bibr">43</xref>]. However, these biomarker changes may not be enough to signify a reduction in allergic response, since similar IgE reductions have been observed with therapies such as the anti‐CD23 antibody lumiliximab that have failed to demonstrate efficacy in allergic diseases [<xref rid="all16420-bib-0044" ref-type="bibr">44</xref>]. Given the partial decrease in ps‐IgE observed with dupilumab treatment, this might be due to insufficient depletion of IgE on mast cells and basophils, facilitating continued cytokine production and degranulation [<xref rid="all16420-bib-0045" ref-type="bibr">45</xref>]. An alternative source of IgE following the blockade of class switching could be long‐lived IgE<sup>+</sup> plasma cells, which can preserve IgE levels in the absence of an allergen [<xref rid="all16420-bib-0046" ref-type="bibr">46</xref>]. Interestingly, there were persistently low IgE levels after dupilumab was withdrawn and clinical efficacy had reduced, suggesting there are persistent benefits derived from dupilumab treatment that go beyond reduction of IgE as part of its broader mode of action, in contrast to anti‐IgE therapies such as omalizumab [<xref rid="all16420-bib-0047" ref-type="bibr">47</xref>].</p><p>The ratios of ps‐IgG/ps‐IgE was greater with dupilumab + OIT than placebo + OIT due to the effect of dupilumab on ps‐IgE, as total OIT‐induced ps‐IgG was not greatly impacted by dupilumab. Ratios of ps‐IgG4/ps‐IgE were similar in all treatment groups. Ps‐IgG4/IgE ratios are higher in peanut‐sensitized but tolerant patients [<xref rid="all16420-bib-0045" ref-type="bibr">45</xref>], and increased ps‐IgG4 can suppress activation of mast cells sensitized to peanut [<xref rid="all16420-bib-0045" ref-type="bibr">45</xref>]. However, depletion of plasma ps‐IgG4 only partially restores peanut‐induced mast cell activation [<xref rid="all16420-bib-0048" ref-type="bibr">48</xref>], suggesting that other factors may be involved in responses to food allergens. Studies have found that ps‐IgG1, ps‐IgG2, ps‐IgG3, and ps‐IgG4 levels are elevated in peanut‐allergic children [<xref rid="all16420-bib-0049" ref-type="bibr">49</xref>]. We observed that dupilumab + OIT treatment partially suppressed ps‐IgG1 and ps‐IgG2, suggesting that these subclasses may be functionally protective in peanut allergy.</p><p>Dupilumab was well tolerated and safety was consistent with its known safety profile, although dupilumab did not provide protection against OIT‐related anaphylaxis (5.1% dupilumab vs. 4.0% placebo during up‐dosing). However, dupilumab treatment did reduce the proportion of days where patients experienced peanut allergy‐related symptoms associated with OIT compared with placebo during the up‐dosing period, particularly the frequency of gastrointestinal symptoms (5.1 days with dupilumab vs. 17.8 days with placebo). This is important given that both OIT monotherapy and omalizumab as an adjunct to OIT are known to cause adverse gastrointestinal effects that require dose modification or OIT discontinuation [<xref rid="all16420-bib-0010" ref-type="bibr">10</xref>, <xref rid="all16420-bib-0012" ref-type="bibr">12</xref>, <xref rid="all16420-bib-0048" ref-type="bibr">48</xref>].</p><p>Limitations of this study include the small homogenous patient population and the impact of COVID‐19 precautions, which necessitated the use of the mFAS. Unlike the PALISADE Phase 3 trial, this study was designed with a shorter duration of possible up‐dosing, limiting the ability to compare time to achieve up‐dosing between treatment groups.</p><p>In conclusion, dupilumab as an adjunct led to a modest increase in the efficacy of OIT in children and adolescents with peanut allergy during the up‐dosing period and was well tolerated. Discontinuing dupilumab and continuing OIT resulted in the reduction of this supplemental benefit, though a portion of the study population demonstrated persistence of desensitization after suspension of dupilumab treatment.</p></sec><sec id="all16420-sec-0022"><title>Author Contributions</title><p>S.B.S., J.G.L., J.M.S., D.H.P., S.M.J., T.B.C., J.W., W.W.C., W.G.S., and R.A.W. conceived and designed the study and collected data. K.C.N., R.S.C., J.M.O., J.D.H., K.P., and A.R.R. conceived and designed the study. E.W. and A.A. collected data. All authors interpreted the data, drafted or critically reviewed the manuscript, approved the final version submitted for publication, and agreed to be accountable for all aspects of the work.</p></sec><sec sec-type="COI-statement" id="all16420-sec-0025"><title>Conflicts of Interest</title><p>R.S.C. has received research grants from Aimmune, Astellas, AstraZeneca, Consortium for Food Allergy Research, DBV Technologies, Food Allergy Research &amp; Education, National Institute of Allergy and Infectious Disease, Novartis, Regeneron, and has been an advisory board member for Alladapt, Allergenis, Intrommune Therapeutics, Genentech, Novartis, Sanofi. S.B.S. reports research grants from Aimmune, the Consortium for Food Allergy Research (CoFAR), FARE, DBV Technologies, the National Institute of Allergy and Infectious Diseases (NIAID), Novartis, Regeneron Pharmaceuticals Inc., and Sanofi, and is an advisory board member for DBV Technologies and a consultant for Genentech. K.C.N. has received research grants from Food Allergy Research &amp; Education, National Heart, Lung, and Blood Institute, National Institute of Allergy and Infectious Diseases, National Institute of Environmental Health Sciences, holds stock options in ClostraBio, IgGenix, ImmuneID, Seed Health, is involved in directorship for World Allergy Organization Center of Excellence for Stanford, is an advisor for Cour Pharma, receives consultancy fees from Eli Lilly, Excellergy, Phylaxis, Red Tree Ventures, is a co‐founder of Alladapt, Before Brands, ClostraBio, IgGenix, ImmuneID, Latitude, Seed Health, is a National Scientific Committee member for Immune Tolerance Network, National Institutes of Health clinical research centers, has issued patents (US12/686,121 and US12/610,94), and is a licensee (US15/048,609). J.G.L. has no conflicts to disclose. J.M.S. has received research grants from National Institutes of Health, Regeneron/Sanofi, has received consultancy fees from Allakos, Celgene, Regeneron/Sanofi, and has received royalties from UpToDate. D.H.P. has received speakers' bureau fees from AstraZeneca and is a consultant for HollisterStier. S.M.J. has received grants and/or contracts for the conduct of research and clinical trials from Aimmune Therapeutics, ALK‐Abello Inc., Aravax, PTY, Astellas Pharma Inc., DBV Technologies, Genentech, Novartis, Regeneron, and Food Allergy Research and Education (FARE), NIH‐NIAID, Immune Tolerance Network, and she serves on the board of directors for LAmAb Bio Inc. T.B.C. has received research grants from American Lung Association, Genentech, National Institutes of Health, Novartis, Patient‐Centered Outcomes Research Institute, Sanofi; consultancy fees from AstraZeneca, Boehringer Ingelheim, Genentech, Novartis, Regeneron; and speakers' bureau fees from Genentech, Sanofi. J.W. has received research grants from Aimmune, DBV Technologies, National Institute of Allergy and Infectious Diseases, Regeneron and is a consultant for ALK Abello, Jubilant HollisterStier. WWC has received speaker's fees from AstraZeneca, Boehringer Ingelheim, Regeneron, Sanofi, Teva, and consultancy fees from Aerocrine, Alcon Laboratories, AstraZeneca, Baxalta, Boehringer Ingelheim, Circassia, CSL Behring, Genentech, GlaxoSmithKline, Greer Laboratories, Grifols, Horizon Pharma, Kaleo, Meda, Mylan, Novartis, Pfizer, Regeneron, Sanofi, Shire, Teva, Valeant Pharmaceuticals. WGS has received research grants from National Institutes of Health, Aimmune/NestleAngany, Allergy Therapeutics, Celgene, Food Allergy Science Initiative, Genentech, Novartis, Regeneron; consultancy fees from Aimmune, Food Allergy Research &amp; Education, Novartis; and royalties from UpToDate. R.A.W. has received research grants from Aimmune, DBV Technologies, Food Allergy Research &amp; Education, Genentech, National Institutes of Health, Novartis, Regeneron, Siolta, and royalties from UpToDate. E.W. has received grant support from Aimmune, AnaptysBio, Astellas, Cour Pharma, Food Allergy Research &amp; Education, Immune Tolerance Network, National Institute of Allergy and Infectious Disease, and research sponsorship from Regeneron. J.L., B.A., M.A.K., A.A., and A.R.R. are employees of, and may hold stock and/or stock options in, Regeneron Pharmaceuticals Inc. J.D.H. is an employee of, and may hold stock and/or stock options in, Regeneron Pharmaceuticals Inc. and has a patent pending (PCT/US2020/044958) with Regeneron Pharmaceuticals Inc. J.M.O. is an officer and employee at Regeneron Pharmaceuticals Inc., may hold stock and/or stock options, has a patent pending (PCT/US2020/0345843, PCT/US2022/0220211), and has issued patents (US patent numbers 10,392,439, 10,676,530, and 11,485,788). K.P., E.L., and L.P.M. are employees of, and may hold stock and/or stock options in, Sanofi. A.T.H. is an employee of, and may hold stock and/or stock options in, Regeneron Pharmaceuticals Inc. D.C.A. has received consultancy fees from Aimmune and has a patent pending (US 16/542,198; PCT/US2019/046706; US 16/721,805; PCT/US2019/067634). A.R. is an employee of, and may hold stock and/or stock options in, Aimmune.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="all16420-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Appendix S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ALL-80-827-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="all16420-sec-0021"><title>Acknowledgments</title><p>The authors wish to thank Anne Chaize, Sugandhika Khosa, and Hannah DeBerg from the Translational Research Program at the Benaroya Research Institute for their active participation in the generation of the T cell and basophil data, Claire Wang, formerly of Regeneron Pharmaceuticals Inc., for assisting in the design, implementation, and analysis of the biomarker studies, Peter Ehmann, Julie E Horowitz, and Abigail von Recklinghausen from Regeneron Pharmaceuticals Inc. for their work in the generation and visualization of data related to post hoc biomarker analysis of peanut‐specific immunoglobulin classes and subclasses, and Jennifer Maloney from Regeneron Pharmaceuticals Inc. for insights and guidance. Medical writing support was provided by Claire L. Jarvis, PhD, of Adelphi Group, Macclesfield, UK, funded by Sanofi and Regeneron Pharmaceuticals Inc., in accordance with Good Publications Practice.</p></ack><sec sec-type="data-availability" id="all16420-sec-0024"><title>Data Availability Statement</title><p>Qualified researchers may request access to patient‐level data and related study documents including clinical study report, study protocol with any amendments, blank case report form, statistical analysis plan, and dataset specifications. Patient‐level data will be anonymized and study documents will be redacted to protect the privacy of trial participants. Further details on Sanofi's data sharing criteria, eligible studies, and process for requesting access can be found at: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.vivli.org/" ext-link-type="uri" specific-use="software is-supplemented-by">https://www.vivli.org/</ext-link>.</p></sec><ref-list content-type="cited-references" id="all16420-bibl-0001"><title>References</title><ref id="all16420-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="all16420-cit-0001">
+<string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Gupta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Warren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Smith</surname>
+</string-name>, et al., “<article-title>The Public Health Impact of Parent‐Reported Childhood Food Allergies in the United States</article-title>,” <source>Pediatrics</source>
+<volume>142</volume>, no. <issue>6</issue> (<year>2018</year>): <elocation-id>e20181235</elocation-id>.<pub-id pub-id-type="pmid">30455345</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2018-1235</pub-id><pub-id pub-id-type="pmcid">PMC6317772</pub-id></mixed-citation></ref><ref id="all16420-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="all16420-cit-0002">
+<string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Gupta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Warren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Smith</surname>
+</string-name>, et al., “<article-title>Prevalence and Severity of Food Allergies Among US Adults</article-title>,” <source>JAMA Network Open</source>
+<volume>2</volume>, no. <issue>1</issue> (<year>2019</year>): <elocation-id>e185630</elocation-id>.<pub-id pub-id-type="pmid">30646188</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamanetworkopen.2018.5630</pub-id><pub-id pub-id-type="pmcid">PMC6324316</pub-id></mixed-citation></ref><ref id="all16420-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="all16420-cit-0003">
+<string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Dyer</surname>
+</string-name> and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gupta</surname>
+</string-name>, “<article-title>Epidemiology of Childhood Food Allergy</article-title>,” <source>Pediatric Annals</source>
+<volume>42</volume>, no. <issue>6</issue> (<year>2013</year>): <fpage>91</fpage>–<lpage>95</lpage>.<pub-id pub-id-type="pmid">23718236</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3928/00904481-20130522-08</pub-id></mixed-citation></ref><ref id="all16420-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="all16420-cit-0004">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Antolín‐Amérigo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Manso</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Caminati</surname>
+</string-name>, et al., “<article-title>Quality of Life in Patients With Food Allergy</article-title>,” <source>Clinical and Molecular Allergy</source>
+<volume>14</volume> (<year>2016</year>): <fpage>4</fpage>.<pub-id pub-id-type="pmid">26893591</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12948-016-0041-4</pub-id><pub-id pub-id-type="pmcid">PMC4757995</pub-id></mixed-citation></ref><ref id="all16420-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="all16420-cit-0005">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nowak‐Wegrzyn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Hass</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Donelson</surname>
+</string-name>, et al., “<article-title>The Peanut Allergy Burden Study: Impact on the Quality of Life of Patients and Caregivers</article-title>,” <source>World Allergy Organization Journal</source>
+<volume>14</volume>, no. <issue>2</issue> (<year>2021</year>): <elocation-id>100512</elocation-id>.<pub-id pub-id-type="pmid">33664934</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.waojou.2021.100512</pub-id><pub-id pub-id-type="pmcid">PMC7898168</pub-id></mixed-citation></ref><ref id="all16420-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="all16420-cit-0006">
+<string-name name-style="western">
+<given-names>W. A.</given-names>
+<surname>McCann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nowak‐Wegrzyn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Hass</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Huang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Donelson</surname>
+</string-name>, “<article-title>Peanut Allergy Burden Survey: Factors Associated With Health‐Related Quality of Life in Adolescents</article-title>,” <source>Clinical and Translational Allergy</source>
+<volume>13</volume>, no. <issue>3</issue> (<year>2023</year>): <elocation-id>e12234</elocation-id>.<pub-id pub-id-type="pmid">36973958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/clt2.12234</pub-id><pub-id pub-id-type="pmcid">PMC10041074</pub-id></mixed-citation></ref><ref id="all16420-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="all16420-cit-0007">
+<string-name name-style="western">
+<given-names>K. W.</given-names>
+<surname>Chong</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Turner</surname>
+</string-name>, “<article-title>Peanut Allergy—No Longer a Life Sentence</article-title>,” <source>Acta Medica Academica</source>
+<volume>49</volume>, no. <issue>2</issue> (<year>2020</year>): <fpage>198</fpage>–<lpage>206</lpage>.<pub-id pub-id-type="pmid">33189125</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5644/ama2006-124.298</pub-id></mixed-citation></ref><ref id="all16420-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="all16420-cit-0008">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Muraro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>de Silva</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Halken</surname>
+</string-name>, et al., “<article-title>Managing Food Allergy: GA(2)LEN Guideline 2022</article-title>,” <source>World Allergy Organization Journal</source>
+<volume>15</volume>, no. <issue>9</issue> (<year>2022</year>): <elocation-id>100687</elocation-id>.<pub-id pub-id-type="pmid">36119657</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.waojou.2022.100687</pub-id><pub-id pub-id-type="pmcid">PMC9467869</pub-id></mixed-citation></ref><ref id="all16420-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="all16420-cit-0009">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Costa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Coimbra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Vítor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Aguiar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Ferreira</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Todo‐Bom</surname>
+</string-name>, “<article-title>Food Allergy‐From Food Avoidance to Active Treatment</article-title>,” <source>Scandinavian Journal of Immunology</source>
+<volume>91</volume>, no. <issue>1</issue> (<year>2020</year>): <elocation-id>e12824</elocation-id>.<pub-id pub-id-type="pmid">31486118</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/sji.12824</pub-id></mixed-citation></ref><ref id="all16420-bib-0010"><label>10</label><mixed-citation publication-type="miscellaneous" id="all16420-cit-0010">
+<collab collab-type="authors">Aimmune Therapeutics</collab>
+, <article-title>“Palforzia (Peanut [<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Arachis hypogaea</italic>
+</styled-content>] Allergen Powder‐dnfp) Prescribing Information,”</article-title> accessed August 10, <year>2023</year>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.palforzia.com/sites/default/files/2023-03/stn125696-pi-clean.pdf" ext-link-type="uri">https://www.palforzia.com/sites/default/files/2023‐03/stn125696‐pi‐clean.pdf</ext-link>.</mixed-citation></ref><ref id="all16420-bib-0011"><label>11</label><mixed-citation publication-type="miscellaneous" id="all16420-cit-0011">
+<collab collab-type="authors">EMA</collab>
+, <article-title>“Palforzia EPAR Product Information,”</article-title> accessed August 10, <year>2023</year>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ema.europa.eu/en/documents/product-information/palforzia-epar-product-information_en.pdf" ext-link-type="uri">https://www.ema.europa.eu/en/documents/product‐information/palforzia‐epar‐product‐information_en.pdf</ext-link>.</mixed-citation></ref><ref id="all16420-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="all16420-cit-0012">
+<string-name name-style="western">
+<given-names>B. P.</given-names>
+<surname>Vickery</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Vereda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. B.</given-names>
+<surname>Casale</surname>
+</string-name>, et al., “<article-title>AR101 Oral Immunotherapy for Peanut Allergy</article-title>,” <source>New England Journal of Medicine</source>
+<volume>379</volume>, no. <issue>21</issue> (<year>2018</year>): <fpage>1991</fpage>–<lpage>2001</lpage>.<pub-id pub-id-type="pmid">30449234</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1812856</pub-id></mixed-citation></ref><ref id="all16420-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="all16420-cit-0013">
+<string-name name-style="western">
+<given-names>J. O'B.</given-names>
+<surname>Hourihane</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Beyer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Abbas</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Oral Immunotherapy With AR101 in European Children With a Peanut Allergy (ARTEMIS): A Multicentre, Double‐Blind, Randomised, Placebo‐Controlled Phase 3 Trial</article-title>,” <source>Lancet Child &amp; Adolescent Health</source>
+<volume>4</volume>, no. <issue>10</issue> (<year>2020</year>): <fpage>728</fpage>–<lpage>739</lpage>.<pub-id pub-id-type="pmid">32702315</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2352-4642(20)30234-0</pub-id></mixed-citation></ref><ref id="all16420-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="all16420-cit-0014">
+<string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Macdonald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Karow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stevens</surname>
+</string-name>, et al., “<article-title>Precise and In Situ Genetic Humanization of 6 Mb of Mouse Immunoglobulin Genes</article-title>,” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>111</volume>, no. <issue>14</issue> (<year>2014</year>): <fpage>5147</fpage>–<lpage>5152</lpage>.<pub-id pub-id-type="pmid">24706858</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1323896111</pub-id><pub-id pub-id-type="pmcid">PMC3986150</pub-id></mixed-citation></ref><ref id="all16420-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="all16420-cit-0015">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Murphy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Macdonald</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stevens</surname>
+</string-name>, et al., “<article-title>Mice With Megabase Humanization of Their Immunoglobulin Genes Generate Antibodies as Efficiently as Normal Mice</article-title>,” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>111</volume>, no. <issue>14</issue> (<year>2014</year>): <fpage>5153</fpage>–<lpage>5158</lpage>.<pub-id pub-id-type="pmid">24706856</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1324022111</pub-id><pub-id pub-id-type="pmcid">PMC3986188</pub-id></mixed-citation></ref><ref id="all16420-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="all16420-cit-0016">
+<string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Gandhi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Pirozzi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. M. H.</given-names>
+<surname>Graham</surname>
+</string-name>, “<article-title>Commonality of the IL‐4/IL‐13 Pathway in Atopic Diseases</article-title>,” <source>Expert Review of Clinical Immunology</source>
+<volume>13</volume>, no. <issue>5</issue> (<year>2017</year>): <fpage>425</fpage>–<lpage>437</lpage>.<pub-id pub-id-type="pmid">28277826</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/1744666X.2017.1298443</pub-id></mixed-citation></ref><ref id="all16420-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="all16420-cit-0017">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Le Floch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Allinne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Nagashima</surname>
+</string-name>, et al., “<article-title>Dual Blockade of IL‐4 and IL‐13 With Dupilumab, an IL‐4Rα Antibody, Is Required to Broadly Inhibit Type 2 Inflammation</article-title>,” <source>Allergy</source>
+<volume>75</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>1188</fpage>–<lpage>1204</lpage>.<pub-id pub-id-type="pmid">31838750</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/all.14151</pub-id><pub-id pub-id-type="pmcid">PMC7317958</pub-id></mixed-citation></ref><ref id="all16420-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="all16420-cit-0018">
+<string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>Simpson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Bieber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Guttman‐Yassky</surname>
+</string-name>, et al., “<article-title>Two Phase 3 Trials of Dupilumab Versus Placebo in Atopic Dermatitis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>375</volume>, no. <issue>24</issue> (<year>2016</year>): <fpage>2335</fpage>–<lpage>2348</lpage>.<pub-id pub-id-type="pmid">27690741</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1610020</pub-id></mixed-citation></ref><ref id="all16420-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="all16420-cit-0019">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Thaçi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>Simpson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Deleuran</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Dupilumab Monotherapy in Adults With Moderate‐to‐Severe Atopic Dermatitis: A Pooled Analysis of Two Phase 3 Randomized Trials (LIBERTY AD SOLO 1 and LIBERTY AD SOLO 2)</article-title>,” <source>Journal of Dermatological Science</source>
+<volume>94</volume>, no. <issue>2</issue> (<year>2019</year>): <fpage>266</fpage>–<lpage>275</lpage>.<pub-id pub-id-type="pmid">31109652</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jdermsci.2019.02.002</pub-id></mixed-citation></ref><ref id="all16420-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="all16420-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Castro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Corren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. D.</given-names>
+<surname>Pavord</surname>
+</string-name>, et al., “<article-title>Dupilumab Efficacy and Safety in Moderate‐to‐Severe Uncontrolled Asthma</article-title>,” <source>New England Journal of Medicine</source>
+<volume>378</volume>, no. <issue>26</issue> (<year>2018</year>): <fpage>2486</fpage>–<lpage>2496</lpage>.<pub-id pub-id-type="pmid">29782217</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1804092</pub-id></mixed-citation></ref><ref id="all16420-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="all16420-cit-0021">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Bachert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Desrosiers</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Dupilumab in Patients With Severe Chronic Rhinosinusitis With Nasal Polyps (LIBERTY NP SINUS‐24 and LIBERTY NP SINUS‐52): Results From Two Multicentre, Randomised, Double‐Blind, Placebo‐Controlled, Parallel‐Group Phase 3 Trials</article-title>,” <source>Lancet</source>
+<volume>394</volume>, no. <issue>10209</issue> (<year>2019</year>): <fpage>1638</fpage>–<lpage>1650</lpage>.<pub-id pub-id-type="pmid">31543428</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(19)31881-1</pub-id></mixed-citation></ref><ref id="all16420-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="all16420-cit-0022">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Hirano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Dellon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Hamilton</surname>
+</string-name>, et al., “<article-title>Efficacy of Dupilumab in a Phase 2 Randomized Trial of Adults With Active Eosinophilic Esophagitis</article-title>,” <source>Gastroenterology</source>
+<volume>158</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>111</fpage>–<lpage>122.e110</lpage>.<pub-id pub-id-type="pmid">31593702</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1053/j.gastro.2019.09.042</pub-id></mixed-citation></ref><ref id="all16420-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="all16420-cit-0023">
+<string-name name-style="western">
+<given-names>W. W.</given-names>
+<surname>Busse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Maspero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lu</surname>
+</string-name>, et al., “<article-title>Efficacy of Dupilumab on Clinical Outcomes in Patients With Asthma and Perennial Allergic Rhinitis</article-title>,” <source>Annals of Allergy, Asthma &amp; Immunology</source>
+<volume>125</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>565</fpage>–<lpage>576.e561</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.anai.2020.05.026</pub-id><pub-id pub-id-type="pmid">32474156</pub-id></mixed-citation></ref><ref id="all16420-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="all16420-cit-0024">
+<string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Dellon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Rothenberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>Dupilumab in Adults and Adolescents With Eosinophilic Esophagitis</article-title>,” <source>New England Journal of Medicine</source>
+<volume>387</volume>, no. <issue>25</issue> (<year>2022</year>): <fpage>2317</fpage>–<lpage>2330</lpage>.<pub-id pub-id-type="pmid">36546624</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa2205982</pub-id></mixed-citation></ref><ref id="all16420-bib-0025"><label>25</label><mixed-citation publication-type="miscellaneous" id="all16420-cit-0025">
+<collab collab-type="authors">US Food and Drug Administration</collab>
+, <article-title>“DUPIXENT®(Dupilumab), Highlights of Prescribing Information,”</article-title> Sanofi, Regeneron Pharmaceuticals Inc., accessed March 29, <year>2023</year>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761055s044lbl.pdf" ext-link-type="uri">https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761055s044lbl.pdf</ext-link>.</mixed-citation></ref><ref id="all16420-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="all16420-cit-0026">
+<string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Bernink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Germar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Spits</surname>
+</string-name>, “<article-title>The Role of ILC2 in Pathology of Type 2 Inflammatory Diseases</article-title>,” <source>Current Opinion in Immunology</source>
+<volume>31</volume> (<year>2014</year>): <fpage>115</fpage>–<lpage>120</lpage>.<pub-id pub-id-type="pmid">25459003</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.coi.2014.10.007</pub-id></mixed-citation></ref><ref id="all16420-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="all16420-cit-0027">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Punnonen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Aversa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. G.</given-names>
+<surname>Cocks</surname>
+</string-name>, et al., “<article-title>Interleukin 13 Induces Interleukin 4‐Independent IgG4 and IgE Synthesis and CD23 Expression by Human B Cells</article-title>,” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>90</volume>, no. <issue>8</issue> (<year>1993</year>): <fpage>3730</fpage>–<lpage>3734</lpage>.<pub-id pub-id-type="pmid">8097323</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.90.8.3730</pub-id><pub-id pub-id-type="pmcid">PMC46375</pub-id></mixed-citation></ref><ref id="all16420-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="all16420-cit-0028">
+<string-name name-style="western">
+<given-names>I. S.</given-names>
+<surname>Junttila</surname>
+</string-name>, “<article-title>Tuning the Cytokine Responses: An Update on Interleukin (IL)‐4 and IL‐13 Receptor Complexes</article-title>,” <source>Frontiers in Immunology</source>
+<volume>9</volume> (<year>2018</year>): <fpage>888</fpage>.<pub-id pub-id-type="pmid">29930549</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fimmu.2018.00888</pub-id><pub-id pub-id-type="pmcid">PMC6001902</pub-id></mixed-citation></ref><ref id="all16420-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="all16420-cit-0029">
+<string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Burks</surname>
+</string-name>, “<article-title>Peanut Allergy</article-title>,” <source>Lancet</source>
+<volume>371</volume>, no. <issue>9623</issue> (<year>2008</year>): <fpage>1538</fpage>–<lpage>1546</lpage>.<pub-id pub-id-type="pmid">18456104</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(08)60659-5</pub-id></mixed-citation></ref><ref id="all16420-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="all16420-cit-0030">
+<string-name name-style="western">
+<given-names>Y. V.</given-names>
+<surname>Virkud</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Burks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>Steele</surname>
+</string-name>, et al., “<article-title>Novel Baseline Predictors of Adverse Events During Oral Immunotherapy in Children With Peanut Allergy</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>139</volume>, no. <issue>3</issue> (<year>2017</year>): <fpage>882</fpage>–<lpage>888.e5</lpage>.<pub-id pub-id-type="pmid">27609653</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2016.07.030</pub-id><pub-id pub-id-type="pmcid">PMC5337444</pub-id></mixed-citation></ref><ref id="all16420-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="all16420-cit-0031">
+<string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Bird</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Nilsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Brown</surname>
+</string-name>, et al., “<article-title>Long‐Term Safety and Immunologic Outcomes of Daily Oral Immunotherapy for Peanut Allergy</article-title>,” <source>Journal of Allergy and Clinical Immunology: Global</source>
+<volume>2</volume>, no. <issue>3</issue> (<year>2023</year>): <elocation-id>100120</elocation-id>.<pub-id pub-id-type="pmid">37779517</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jacig.2023.100120</pub-id><pub-id pub-id-type="pmcid">PMC10509957</pub-id></mixed-citation></ref><ref id="all16420-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="all16420-cit-0032">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Noval Rivas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. T.</given-names>
+<surname>Burton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Wise</surname>
+</string-name>, et al., “<article-title>Regulatory T Cell Reprogramming Toward a Th2‐Cell‐Like Lineage Impairs Oral Tolerance and Promotes Food Allergy</article-title>,” <source>Immunity</source>
+<volume>42</volume>, no. <issue>3</issue> (<year>2015</year>): <fpage>512</fpage>–<lpage>523</lpage>.<pub-id pub-id-type="pmid">25769611</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.immuni.2015.02.004</pub-id><pub-id pub-id-type="pmcid">PMC4366316</pub-id></mixed-citation></ref><ref id="all16420-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="all16420-cit-0033">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yu</surname>
+</string-name>, et al., “<article-title>IL‐4 Inhibits Regulatory T Cells Differentiation by HDAC9‐Mediated Epigenetic Regulation</article-title>,” <source>Cell Death &amp; Disease</source>
+<volume>12</volume>, no. <issue>6</issue> (<year>2021</year>): <fpage>501</fpage>.<pub-id pub-id-type="pmid">34006836</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41419-021-03769-7</pub-id><pub-id pub-id-type="pmcid">PMC8131756</pub-id></mixed-citation></ref><ref id="all16420-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="all16420-cit-0034">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Scott</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Asrat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Allinne</surname>
+</string-name>, et al., “<article-title>IL‐4 and IL‐13, Not Eosinophils, Drive Type 2 Airway Inflammation, Remodeling and Lung Function Decline</article-title>,” <source>Cytokine</source>
+<volume>162</volume> (<year>2023</year>): <elocation-id>156091</elocation-id>.<pub-id pub-id-type="pmid">36481478</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cyto.2022.156091</pub-id></mixed-citation></ref><ref id="all16420-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="all16420-cit-0035">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Bruton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Spill</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Vohra</surname>
+</string-name>, et al., “<article-title>Blockade of IL‐4/IL‐13 Signaling Reprograms IgE‐Mediated Immune Memory Responses and Inhibits Anaphylaxis</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>145</volume> (<year>2020</year>): <elocation-id>AB338</elocation-id>.</mixed-citation></ref><ref id="all16420-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="all16420-cit-0036">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Braun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Samaan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Graham</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Paradis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Roches</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Bégin</surname>
+</string-name>, “<article-title>Delayed‐Type Hypersensitivity Gastrointestinal Symptoms Induced by Food Oral Immunotherapy and Efficiently Treated by Dupilumab: A Case Report</article-title>,” <source>Pediatric Allergy and Immunology</source>
+<volume>34</volume>, no. <issue>3</issue> (<year>2023</year>): <elocation-id>e13935</elocation-id>.<pub-id pub-id-type="pmid">36974648</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pai.13935</pub-id></mixed-citation></ref><ref id="all16420-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="all16420-cit-0037">
+<string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Sampson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gerth van Wijk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Bindslev‐Jensen</surname>
+</string-name>, et al., “<article-title>Standardizing Double‐Blind, Placebo‐Controlled Oral Food Challenges: American Academy of Allergy, Asthma &amp; Immunology‐European Academy of Allergy and Clinical Immunology PRACTALL Consensus Report</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>130</volume>, no. <issue>6</issue> (<year>2012</year>): <fpage>1260</fpage>–<lpage>1274</lpage>.<pub-id pub-id-type="pmid">23195525</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2012.10.017</pub-id></mixed-citation></ref><ref id="all16420-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="all16420-cit-0038">
+<string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Burks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Jones</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Wood</surname>
+</string-name>, et al., “<article-title>Oral Immunotherapy for Treatment of Egg Allergy in Children</article-title>,” <source>New England Journal of Medicine</source>
+<volume>367</volume>, no. <issue>3</issue> (<year>2012</year>): <fpage>233</fpage>–<lpage>243</lpage>.<pub-id pub-id-type="pmid">22808958</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa1200435</pub-id><pub-id pub-id-type="pmcid">PMC3424505</pub-id></mixed-citation></ref><ref id="all16420-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="all16420-cit-0039">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Jones</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Beyer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Burks</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of AR101 in Peanut Allergy: Results From a Phase 3, Randomized, Double‐Blind, Placebo‐Controlled Trial (PALISADE)</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>141</volume> (<year>2018</year>): <elocation-id>AB400</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaip.2017.09.016</pub-id><pub-id pub-id-type="pmid">29092786</pub-id></mixed-citation></ref><ref id="all16420-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="all16420-cit-0040">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>González‐Pérez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Poza‐Guedes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Mederos‐Luis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Sánchez‐Machín</surname>
+</string-name>, “<article-title>Dupilumab Modulates Specific IgE Mite Responses at the Molecular Level in Severe T2‐High Atopic Dermatitis: A Real‐World Experience</article-title>,” <source>Frontiers in Medicine</source>
+<volume>9</volume> (<year>2022</year>): <elocation-id>939598</elocation-id>.<pub-id pub-id-type="pmid">36035412</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmed.2022.939598</pub-id><pub-id pub-id-type="pmcid">PMC9411935</pub-id></mixed-citation></ref><ref id="all16420-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="all16420-cit-0041">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Harb</surname>
+</string-name> and <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Chatila</surname>
+</string-name>, “<article-title>Mechanisms of Dupilumab</article-title>,” <source>Clinical and Experimental Allergy</source>
+<volume>50</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>5</fpage>–<lpage>14</lpage>.<pub-id pub-id-type="pmid">31505066</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/cea.13491</pub-id><pub-id pub-id-type="pmcid">PMC6930967</pub-id></mixed-citation></ref><ref id="all16420-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="all16420-cit-0042">
+<string-name name-style="western">
+<given-names>E. L.</given-names>
+<surname>Simpson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Paller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. C.</given-names>
+<surname>Siegfried</surname>
+</string-name>, et al., “<article-title>Efficacy and Safety of Dupilumab in Adolescents With Uncontrolled Moderate to Severe Atopic Dermatitis: A Phase 3 Randomized Clinical Trial</article-title>,” <source>JAMA Dermatology</source>
+<volume>156</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>44</fpage>–<lpage>56</lpage>.<pub-id pub-id-type="pmid">31693077</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamadermatol.2019.3336</pub-id><pub-id pub-id-type="pmcid">PMC6865265</pub-id></mixed-citation></ref><ref id="all16420-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="all16420-cit-0043">
+<string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Spekhorst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. P.</given-names>
+<surname>van der Rijst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>de Graaf</surname>
+</string-name>, et al., “<article-title>Dupilumab Has a Profound Effect on Specific‐IgE Levels of Several Food Allergens in Atopic Dermatitis Patients</article-title>,” <source>Allergy</source>
+<volume>78</volume>, no. <issue>3</issue> (<year>2023</year>): <fpage>875</fpage>–<lpage>878</lpage>.<pub-id pub-id-type="pmid">36420598</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/all.15591</pub-id></mixed-citation></ref><ref id="all16420-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="all16420-cit-0044">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Engeroff</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Vogel</surname>
+</string-name>, “<article-title>The Role of CD23 in the Regulation of Allergic Responses</article-title>,” <source>Allergy</source>
+<volume>76</volume>, no. <issue>7</issue> (<year>2021</year>): <fpage>1981</fpage>–<lpage>1989</lpage>.<pub-id pub-id-type="pmid">33378583</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/all.14724</pub-id><pub-id pub-id-type="pmcid">PMC8359454</pub-id></mixed-citation></ref><ref id="all16420-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="all16420-cit-0045">
+<string-name name-style="western">
+<given-names>A. F.</given-names>
+<surname>Santos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. K.</given-names>
+<surname>James</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. T.</given-names>
+<surname>Bahnson</surname>
+</string-name>, et al., “<article-title>IgG4 Inhibits Peanut‐Induced Basophil and Mast Cell Activation in Peanut‐Tolerant Children Sensitized to Peanut Major Allergens</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>135</volume>, no. <issue>5</issue> (<year>2015</year>): <fpage>1249</fpage>–<lpage>1256</lpage>.<pub-id pub-id-type="pmid">25670011</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2015.01.012</pub-id><pub-id pub-id-type="pmcid">PMC4418748</pub-id></mixed-citation></ref><ref id="all16420-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="all16420-cit-0046">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Limnander</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Kaur</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Asrat</surname>
+</string-name>, et al., “<article-title>A Therapeutic Strategy to Target Distinct Sources of IgE and Durably Reverse Allergy</article-title>,” <source>Science Translational Medicine</source>
+<volume>15</volume>, no. <issue>726</issue> (<year>2023</year>): <elocation-id>eadf9561</elocation-id>.<pub-id pub-id-type="pmid">38091405</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/scitranslmed.adf9561</pub-id></mixed-citation></ref><ref id="all16420-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="all16420-cit-0047">
+<string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Lowe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Tannenbaum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Gautier</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Jimenez</surname>
+</string-name>, “<article-title>Relationship Between Omalizumab Pharmacokinetics, IgE Pharmacodynamics and Symptoms in Patients With Severe Persistent Allergic (IgE‐Mediated) Asthma</article-title>,” <source>British Journal of Clinical Pharmacology</source>
+<volume>68</volume>, no. <issue>1</issue> (<year>2009</year>): <fpage>61</fpage>–<lpage>76</lpage>.<pub-id pub-id-type="pmid">19660004</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2125.2009.03401.x</pub-id><pub-id pub-id-type="pmcid">PMC2732941</pub-id></mixed-citation></ref><ref id="all16420-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="all16420-cit-0048">
+<string-name name-style="western">
+<given-names>R. T.</given-names>
+<surname>McKendry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kwok</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Hemmings</surname>
+</string-name>, et al., “<article-title>Allergen‐Specific IgG Show Distinct Patterns in Persistent and Transient Food Allergy</article-title>,” <source>Pediatric Allergy and Immunology</source>
+<volume>32</volume>, no. <issue>7</issue> (<year>2021</year>): <fpage>1508</fpage>–<lpage>1518</lpage>.<pub-id pub-id-type="pmid">34057765</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pai.13567</pub-id></mixed-citation></ref><ref id="all16420-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="all16420-cit-0049">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>MacGinnitie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rachid</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Gragg</surname>
+</string-name>, et al., “<article-title>Omalizumab Facilitates Rapid Oral Desensitization for Peanut Allergy</article-title>,” <source>Journal of Allergy and Clinical Immunology</source>
+<volume>139</volume>, no. <issue>3</issue> (<year>2017</year>): <fpage>873</fpage>–<lpage>881.e8</lpage>.<pub-id pub-id-type="pmid">27609658</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jaci.2016.08.010</pub-id><pub-id pub-id-type="pmcid">PMC5369605</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

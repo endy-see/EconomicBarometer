@@ -119,6 +119,40 @@
 
             <section id="macro-strategy-view" class="macro-strategy-view" hidden aria-label="宏观策略月度复盘"></section>
             <section id="index-valuation-view" class="iv-view" hidden aria-label="各大指数估值分位点"></section>
+            <section id="market-bottom-view" class="mb-view" hidden aria-label="判断市场是否跌到位"></section>
+
+            <section id="daily-monitor" class="card-block" hidden aria-labelledby="daily-monitor-title">
+              <div class="card-header">
+                <h2 id="daily-monitor-title">中证全指 · 每日量价观察</h2>
+                <a class="card-meta" href="https://www.csindex.com.cn/#/indices/family/detail?indexCode=000985" target="_blank" rel="noopener noreferrer">来源：中证指数有限公司 · 000985</a>
+              </div>
+              <div id="wind-daily-terminal" class="wind-daily-terminal" hidden>
+                <div class="wind-term-topbar">
+                  <div class="wind-term-ohlc-row">
+                    <div id="daily-term-ohlc" class="wind-term-ohlc"></div>
+                    <div class="wind-term-zoom-btns" role="group" aria-label="显示交易日区间">
+                      <button type="button" class="wind-zoom-btn" data-daily-days="60">60日</button>
+                      <button type="button" class="wind-zoom-btn active" data-daily-days="157">157日</button>
+                      <button type="button" class="wind-zoom-btn" data-daily-days="250">250日</button>
+                    </div>
+                  </div>
+                  <div class="wind-term-expma-row">
+                    <div id="daily-term-expma" class="wind-term-expma"></div>
+                    <span id="daily-term-range" class="wind-term-range"></span>
+                  </div>
+                </div>
+                <div class="wind-term-body">
+                  <div class="wind-term-chart-col">
+                    <div id="daily-monitor-chart" class="wind-term-chart" role="img" aria-label="中证全指日K线、EXPMA均线与成交额（AMO）量价图"></div>
+                    <div id="daily-term-amo" class="wind-term-amo"></div>
+                  </div>
+                  <aside id="daily-term-quote" class="wind-term-quote-panel" aria-label="中证全指官方盘口与区间统计"></aside>
+                </div>
+              </div>
+              <p id="daily-monitor-reading" class="stats-caption-line"></p>
+              <p id="daily-monitor-context" class="stats-caption-line"></p>
+              <p id="daily-monitor-advice" class="stats-caption-line"></p>
+            </section>
 
             <section id="chart-section" class="card-block chart-card" aria-label="走势图表">
               <div class="card-header">

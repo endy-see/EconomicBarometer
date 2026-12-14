@@ -1,0 +1,1304 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="imt270044" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Imeta</journal-id><journal-id journal-id-type="iso-abbrev">Imeta</journal-id><journal-id journal-id-type="pmc-domain-id">4576</journal-id><journal-id journal-id-type="pmc-domain">imeta</journal-id><journal-id journal-id-type="nlm-id">9918350383706676</journal-id><journal-id journal-id-type="publisher-id">IMT2</journal-id><journal-title-group><journal-title>iMeta</journal-title></journal-title-group><issn pub-type="ppub">2770-5986</issn><issn pub-type="epub">2770-596X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12371269</article-id><article-id pub-id-type="pmcid-ver">PMC12371269.1</article-id><article-id pub-id-type="pmcaid">12371269</article-id><article-id pub-id-type="pmcaiid">12371269</article-id><article-id pub-id-type="pmid">40860430</article-id><article-id pub-id-type="doi">10.1002/imt2.70044</article-id><article-id pub-id-type="publisher-id">IMT270044</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Soyasaponin and vertical microbial transmission: Maternal effect on the intestinal development and health of early chicks</article-title><alt-title alt-title-type="right-running-head">SOYASAPONIN ALTERS CHICK MICROBIOTA TRANSFER</alt-title><alt-title alt-title-type="left-running-head">GAO <sc>et al.</sc>
+</alt-title></title-group><contrib-group><contrib id="imt270044-cr-0001" contrib-type="author"><name name-style="western"><surname>Gao</surname><given-names initials="M">Mingkun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-6837-3071</contrib-id><xref rid="imt270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="imt270044-cr-0002" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="S">Shu</given-names></name><xref rid="imt270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="imt270044-cr-0003" contrib-type="author"><name name-style="western"><surname>Fan</surname><given-names initials="H">Hao</given-names></name><xref rid="imt270044-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="imt270044-cr-0004" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="P">Peng</given-names></name><xref rid="imt270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="imt270044-cr-0005" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="A">Aiqiao</given-names></name><xref rid="imt270044-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="imt270044-cr-0006" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="D">Dongli</given-names></name><xref rid="imt270044-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="imt270044-cr-0007" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="X">Xiaomin</given-names></name><xref rid="imt270044-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="imt270044-cr-0008" contrib-type="author"><name name-style="western"><surname>Hu</surname><given-names initials="Y">Yongfei</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-2158-6018</contrib-id><xref rid="imt270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="imt270044-cr-0009" contrib-type="author"><name name-style="western"><surname>Han</surname><given-names initials="G">Guofeng</given-names></name><xref rid="imt270044-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="imt270044-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Guo</surname><given-names initials="Y">Yuming</given-names></name><xref rid="imt270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>guoyum@cau.edu.cn</email></address></contrib><contrib id="imt270044-cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Lv</surname><given-names initials="Z">Zengpeng</given-names></name><xref rid="imt270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="imt270044-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><address><email>lvzengpeng310@cau.edu.cn</email></address></contrib></contrib-group><aff id="imt270044-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">State Key Laboratory of Animal Nutrition and Feeding, College of Animal Science and Technology</named-content>
+<institution>China Agricultural University</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="imt270044-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>China Agricultural University‐Sichuan Advanced Agricultural &amp; Industrial Institute</institution>
+<city>Chengdu</city>
+<country country="CN">China</country>
+</aff><aff id="imt270044-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Beijing Huadu Yukou Poultry Industry Co., Ltd.</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="imt270044-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine</named-content>
+<institution>The University of Chicago</institution>
+<city>Chicago</city>
+<named-content content-type="country-part">Illinois</named-content>
+<country country="US">USA</country>
+</aff><aff id="imt270044-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Agricultural Facilities and Equipment</named-content>
+<institution>Jiangsu Academy of Agricultural Sciences</institution>
+<city>Nanjing</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold> Zengpeng Lv and Yuming Guo, State Key Laboratory of Animal Nutrition and Feeding, College of Animal Science and Technology, China Agricultural University, Beijing 100193, China.<break/>
+Email: <email>lvzengpeng310@cau.edu.cn</email> and <email>guoyum@cau.edu.cn</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>20</day><month>5</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>8</month><year>2025</year></pub-date><volume>4</volume><issue seq="70">4</issue><issue-id pub-id-type="pmc-issue-id">495400</issue-id><issue-id pub-id-type="doi">10.1002/imt2.v4.4</issue-id><elocation-id>e70044</elocation-id><history><date date-type="rev-recd"><day>15</day><month>4</month><year>2025</year></date><date date-type="received"><day>03</day><month>3</month><year>2025</year></date><date date-type="accepted"><day>18</day><month>4</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>20</day><month>05</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>26</day><month>08</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-24 21:42:33.233"><day>24</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">iMeta</italic> published by John Wiley &amp; Sons Australia, Ltd on behalf of <italic toggle="yes">iMeta</italic> Science.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="IMT2-4-e70044.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:IMT2-4-e70044.pdf"/><abstract><title>Abstract</title><p>Multiple factors, including genetics, nutrition, and health, influence the vertical transmission of microbiota from mothers to their offspring. Recent studies have shown that avian microbiota can be passed to the next generation via the eggshell and egg albumen. However, it remains unclear whether these microbial communities are regulated by nutrition and how they are associated with the host genotype. Chickens, with their controlled rearing conditions and stable genotypes, provide a promising model for investigating microbiome transmission in birds. This study aims to determine whether host genotype‐associated bacteria are vertically transmitted between generations, and how maternal nutritional intervention with soyasaponin modulates this microbial transfer, thereby shaping chick intestinal development and informing effective nutritional strategies. We established a microbial vertical transmission model across various anatomical sites in breeder hens, chicken embryos, and chicks. Avian gut microbiota and reproductive tract microbiota can both be found in chicks at various developmental stages. Supplementing breeder hen diets with soyasaponin interacts with vertically transmitted <italic toggle="yes">Bifidobacterium adolescentis</italic> to produce γ‐aminobutyric acid. This compound modulates offspring intestinal development through distinct mechanisms in chick epithelial cells, including the inhibition of LC3 and caspase3‐associated autophagy and apoptosis pathways, as well as the promotion of proliferation and differentiation pathways mediated by LGR5 and Olfm4. Our study highlights that avian gut and reproductive tract microbiota are transmitted to chicks through the cloaca, with the yolk sac also being instrumental in this vertical transfer. The incorporation of soyasaponin in avian diets affects microbial transfer, providing a theoretical basis for studying maternal effects in poultry and formulating corresponding dietary strategies.</p></abstract><abstract abstract-type="graphical"><p>This study investigates the vertical transmission of maternal microbiota in chickens and how it is modulated by maternal soyasaponin supplementation. Using a model spanning the reproductive tract, egg components, and developing chicks, we show that maternal gut and reproductive microbiota, including <italic toggle="yes">Bifidobacterium adolescentis</italic> (<italic toggle="yes">B. adolescentis</italic>), are transmitted via the yolk sac. Soyasaponin enhances this transmission and promotes <italic toggle="yes">B. adolescentis</italic>‐derived Gamma‐aminobutyric acid (GABA) production. GABA modulates chick intestinal development by suppressing autophagy and apoptosis pathways and activating proliferation and differentiation. These effects are mediated through GABA receptors. The study highlights the interplay between host genetics, maternal diet, and microbiota inheritance, offering insights into nutritional strategies to optimize offspring intestinal health.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="IMT2-4-e70044-g006.jpg"/></boxed-text>
+</p></abstract><abstract abstract-type="highlights"><title>Highlights</title><p>
+<list list-type="bullet"><list-item><p>The yolk sac plays a crucial role in the vertical transmission of maternal microbiota in birds.</p></list-item><list-item><p>Soyasaponin (SS) facilitates the colonization of <italic toggle="yes">Bifidobacterium</italic> in both maternal and offspring microbiota, contributing to microbial inheritance.</p></list-item><list-item><p>SS interacts with <italic toggle="yes">Bifidobacterium adolescentis</italic> (<italic toggle="yes">B. adolescentis</italic>), regulating embryonic development through microbial and metabolic pathways.</p></list-item><list-item><p>SS enhances the production of Gamma‐aminobutyric acid (GABA) by <italic toggle="yes">B. adolescentis</italic>, thereby shaping chick gut development through mechanisms influencing proliferation, differentiation, and apoptosis.</p></list-item></list>
+</p></abstract><kwd-group><kwd id="imt270044-kwd-0001">chick development</kwd><kwd id="imt270044-kwd-0002">maternal nutrition</kwd><kwd id="imt270044-kwd-0003">microbiota transmission</kwd><kwd id="imt270044-kwd-0004">yolk sac</kwd><kwd id="imt270044-kwd-0005">γ‐aminobutyric acid</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Natural Science Foundation of Sichuan, China</institution></institution-wrap>
+</funding-source><award-id>2025ZNSFSC0978</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>China Agriculture Research System Program</institution></institution-wrap>
+</funding-source><award-id>CARS‐41</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>National Key Research and Development Program of China</institution></institution-wrap>
+</funding-source><award-id>2022YFD1300403</award-id></award-group><award-group id="funding-0004"><funding-source>
+<institution-wrap><institution>2115 Talent Development Program of China Agricultural University</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="8"/><table-count count="0"/><page-count count="23"/><word-count count="12087"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>August 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.0 mode:remove_FC converted:22.08.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="imt270044-cit-0056">
+<string-name name-style="western">
+<surname>Gao</surname>, <given-names>Mingkun</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Shu</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Hao</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Peng</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Aiqiao</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Dongli</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xiaomin</given-names>
+<surname>Li</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Soyasaponin and Vertical Microbial Transmission: Maternal Effect on the Intestinal Development and Health of Early Chicks</article-title>.” <source>iMeta</source>
+<volume>4</volume>, <elocation-id>e70044</elocation-id>. <pub-id pub-id-type="doi">10.1002/imt2.70044</pub-id>
+<pub-id pub-id-type="pmcid">PMC12371269</pub-id><pub-id pub-id-type="pmid">40860430</pub-id></mixed-citation>
+</p></notes></front><body><sec id="imt270044-sec-0010"><title>INTRODUCTION</title><p>Maternal effect is a critical biological phenomenon observed across the animal kingdom. It involves the direct influence of the maternal on the external characteristics, physiological traits, and reproductive performance of their offspring [<xref rid="imt270044-bib-0001" ref-type="bibr">1</xref>]. Initially, there was a hypothesis that maternal effects in mammals could be mediated through various mechanisms, including epigenetic modifications, nutritional factors, immune factors, hormonal signaling, and transmission of the microbiome [<xref rid="imt270044-bib-0002" ref-type="bibr">2</xref>]. The early establishment of microbial communities during infancy is a critical process that profoundly influences the physiological, and long‐term health outcomes of mammals [<xref rid="imt270044-bib-0003" ref-type="bibr">3</xref>]. When investigating the dynamics of maternal‐infant microbiota, various factors, including the mode of childbirth, breastfeeding, and environmental conditions, play pivotal roles in shaping the composition and structure of the neonatal gut microbiome [<xref rid="imt270044-bib-0004" ref-type="bibr">4</xref>], which in turn substantially impact the physiological well‐being of newborns, such as the development, and overall health [<xref rid="imt270044-bib-0005" ref-type="bibr">5</xref>]. This implies that maternal‐source microbial communities may have significant implications for maternal effects.</p><p>Efficient vertical transfer is also crucial for gut microbes, especially when considering the benefits of early niche colonization [<xref rid="imt270044-bib-0006" ref-type="bibr">6</xref>]. Microbial communities with transmissibility have a more significant contribution to the host genotype [<xref rid="imt270044-bib-0007" ref-type="bibr">7</xref>]. In contrast to mammals, avian embryos without direct anatomical connection with the maternal body, lacking direct connections to the maternal body, such as an umbilical cord, placenta, or amniotic fluid [<xref rid="imt270044-bib-0008" ref-type="bibr">8</xref>]. The primary route of microorganism transmission in chickens is through the oviduct, wherein microorganisms are encapsulated in the egg whites and conveyed to the embryos, ultimately leading to colonization [<xref rid="imt270044-bib-0009" ref-type="bibr">9</xref>]. After detachment from the maternal source, microbial communities in the egg white, yolk sacs, and embryonic intestines within fertilized eggs undergo temporal and spatial change [<xref rid="imt270044-bib-0010" ref-type="bibr">10</xref>]. In particular, after hatching, the residual yolk within the body serves as a nutritional source for newborn chicks. This process plays a critical role in the early development of the intestinal microbiota in chicken embryos. Research indicates that there are already microorganisms in the early yolk sac, and their abundance is significantly higher than in the egg white [<xref rid="imt270044-bib-0011" ref-type="bibr">11</xref>]. This finding implies that the microorganisms provided by the yolk sac may be one of the critical factors promoting the early development of chick microbiota.</p><p>Mothers with varying dietary formulations and physical characteristics may exert distinct influences on offspring gut microbiota and intestinal development through the vertical transmission of microbes and microbe‐promoting factors [<xref rid="imt270044-bib-0012" ref-type="bibr">12</xref>]. Wild birds and poultry primarily consume a diet of leguminous plants and grains, which are rich in flavonoid compounds. Recent research indicates that genistein, present in the egg whites and yolks of the maternal diet, significantly influences the colonization of microbial communities in the offspring [<xref rid="imt270044-bib-0013" ref-type="bibr">13</xref>]. Soyasaponin (SS) is a naturally occurring pentacyclic triterpenoid found abundantly in soybeans. Our previous studies have demonstrated that in the presence of intestinal microbiota, Soyasaponin facilitates B lymphocyte maturation and bolstering humoral immune function in birds [<xref rid="imt270044-bib-0014" ref-type="bibr">14</xref>]. The interaction between soyasaponin and the gut microbiota produces metabolites that promote gastrointestinal health. This observation holds significance as it may lead to a better establishment of intestinal immunity in the early chick stage, ultimately improving intestinal development and body growth. While the existence of adaptive maternal effects is evident, the mechanisms of transfer and their specific benefits to offspring remain unclear. In chicken embryos, initial nutrient allocation prioritizes muscle and skeletal development over intestinal growth [<xref rid="imt270044-bib-0015" ref-type="bibr">15</xref>], emphasizing the importance of nutritional supplementation during the embryonic window. Current research corroborates that stimulating intestinal development before hatching is feasible, mainly through in ovo injection. Nevertheless, implementing this method in practical production settings poses considerable challenges. Maternal nutritional strategies can promote early embryonic intestinal development [<xref rid="imt270044-bib-0016" ref-type="bibr">16</xref>]. Increasing evidence suggests that heritable bacteria are integral components of the gut microbiota interaction network [<xref rid="imt270044-bib-0017" ref-type="bibr">17</xref>]. Manipulating these transmissible bacteria in chickens may therefore represent an effective strategy for optimizing maternal nutrition. However, the mechanisms underlying these effects remain unclear due to various transmission methods, including nutrient deposition, vertical microorganism transmission, and metabolic products from nutrient–microbe interactions.</p><p>This study aims to elucidate the role of maternal microbial transfer in maternal effects and to identify the sources responsible for driving the early maturation of chick microbiota. We carried out an in‐depth analysis of the entire egg formation process within the maternal intestinal and reproductive systems, particularly emphasizing the unique physiological structures in birds and their relationship with microbial transmission. In addition, our primary focus was investigating the mechanisms by which dietary soyasaponin interacts with microorganisms in the maternal effect strategy.</p></sec><sec sec-type="results" id="imt270044-sec-0020"><title>RESULTS</title><sec id="imt270044-sec-0030"><title>Yolk sac as a potential conduit for maternal microbiota vertical transmission</title><p>To assess the potential influence of maternal nutrition on the microbiota of newly hatched offspring, we analyzed the community composition and structural characteristics of both maternal and neonatal microbiota. Notably, there were discernible clusters for maternal intestinal, oviduct, and cloaca microbiota, as well as clusters for egg white, yolk sac, and meconium microbiota (Figure <xref rid="imt270044-fig-0001" ref-type="fig">1A–C</xref>). Network analysis highlighted a strong link between the eggshell microbiota and the magnum and cloaca, implying a microbial circulation within the reproductive tract (Figure <xref rid="imt270044-fig-0001" ref-type="fig">1D</xref>). The microbial structure in these embryonic sites differed from the maternal's microbiota, suggesting site‐specific microbial compositions (Figure <xref rid="imt270044-fig-0001" ref-type="fig">1E</xref>). These findings suggest that fetal compartments with maternal microbial similarities are likely primary channels for vertical microbial transmission. Source tracker analysis unveiled that a significant portion of the eggshell microbiota originates from the oviduct and cloaca, and a considerable part from the maternal intestinal microbiota (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S1A</xref>). In the yolk sac, we identified core bacterial genera <italic toggle="yes">Lactobacillus</italic>, <italic toggle="yes">Clostridium</italic>, and <italic toggle="yes">Enterococcus</italic>, which can be transmitted through the cloaca and eggshell (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S1B</xref>). In genus‐level Venn analysis of the yolk sac and 7 d intestinal microbiota, we identified 31 shared genera, prominently featuring <italic toggle="yes">Clostridia UCG‐014</italic>, <italic toggle="yes">Blautia</italic>, and <italic toggle="yes">Lachnospira</italic> (Figure <xref rid="imt270044-fig-0002" ref-type="fig">2A,B</xref>). This highlights the significant role of the yolk sac microbiota in early chick gut development. Correlation analysis demonstrated that the microbiota structure of the yolk sac shares greater similarity with that of the maternal intestine, magnum, and cloaca (Figures <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S1C</xref>, <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S2</xref>). Further analysis among the meconium, yolk sac contents, and gut microbiota of 7‐day‐old chicks revealed 17 shared genera, with <italic toggle="yes">Lactobacillus</italic>, <italic toggle="yes">Enterococcus</italic>, <italic toggle="yes">Escherichia</italic>‐<italic toggle="yes">Shigella</italic>, and <italic toggle="yes">Bifidobacterium</italic> being the most common (Figure <xref rid="imt270044-fig-0002" ref-type="fig">2B</xref>). These findings suggest that these genera are capable of vertical transmission, colonizing both the yolk sac and the gut during the embryonic stage.</p><fig position="float" fig-type="FIGURE" id="imt270044-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Colonization and body site specificity of the maternal and offspring. (A) Principal coordinate analysis (PCoA) of the unweighted UniFrac distances for maternal cecum (<italic toggle="yes">n</italic> = 16), magnum (<italic toggle="yes">n</italic> = 15) and cloaca (<italic toggle="yes">n</italic> = 16) samples, and offspring egg shell (<italic toggle="yes">n</italic> = 16), egg white (<italic toggle="yes">n</italic> = 15), E19 yolk sac (<italic toggle="yes">n</italic> = 15), meconium (<italic toggle="yes">n</italic> = 16) and 7 d cecum (<italic toggle="yes">n</italic> = 16) samples. Ellipses represent a 95% CI. (B) The Shannon index of each site. (C) Values of PCoA axis one for each site. (D) Bipartite networks demonstrate the shared microbiota across different locations. (E) The relative abundance of bacterial genera at different body sites.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="IMT2-4-e70044-g007.jpg"/></fig><fig position="float" fig-type="FIGURE" id="imt270044-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Host genotype regulates the vertical transmission of maternal microbiota. (A) During the embryonic stage in chickens, the yolk sac facilitates both nutrient absorption and the transmission of microbiota to the gut, a process observable up to 7 d post‐hatch. (B) Conduct Venn diagram analysis on meconium, E19 yolk sac, and 7 d chick's intestinal. The labeled intersections represent bacterial genera that can be transmitted individually. Corresponding pie charts illustrate the types and proportions of these bacterial genera. (C) The heritability and significant variants of the phenotype in maternal and offspring. Manhattan plot of <italic toggle="yes">Bifidobacterium</italic>. The significance threshold was 1/n single nucleotide polymorphism (SNP) = 1e‐06. (D) Kyoto Encyclopedia of Genes and Genomes (KEGG) functional pathways of heritable variants associated with <italic toggle="yes">Bifidobacterium</italic> and <italic toggle="yes">Lactobacillus</italic> in offspring.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="IMT2-4-e70044-g008.jpg"/></fig></sec><sec id="imt270044-sec-0040"><title>Maternal vertical transmission of microbes is genotype‐dependent</title><p>To further demonstrate the potential transmission of microbiota between the maternal and offspring generations, we performed a genome‐wide association study (GWAS) analysis on host genetic variations in both parents and offspring of the transmitted microbiota. In the transmission of microbiota between the mother and offspring, a total of 277 and 59 significant associations were identified in the maternal and offspring microbiota, respectively (Figure <xref rid="imt270044-fig-0002" ref-type="fig">2C</xref>, Table <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S1</xref>). Additionally, eight SNP variants were identified in the maternal microbiota and nine in the offspring microbiota that were influenced by <italic toggle="yes">Bifidobacterium</italic> (−log<sub>10</sub> (<italic toggle="yes">p</italic>) &gt; 6). The results revealed that the transmitted microbiota showed the same heritable variations in both the maternal and offspring (Figure <xref rid="imt270044-fig-0002" ref-type="fig">2C</xref>). Notably, significant variations at chr3:109596245, chr3:109625955, chr3:109393549, chr3:109654405, chr3:109466958, chr3:109437289, chr3:109660517, chr3:109402591, and chr3:109725716 were found in <italic toggle="yes">Bifidobacterium</italic> (Tables <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S1</xref>, <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S2</xref>). These variations were annotated to the genes <italic toggle="yes">CD2AP</italic>, <italic toggle="yes">ENSGALT00015045722</italic>, Phospholipase A2 Group VII (<italic toggle="yes">PLA2G7</italic>), <italic toggle="yes">ENSGALT00015045729</italic>, Insulin‐like Growth Factor 2 mRNA‐Binding Protein 3 (<italic toggle="yes">IMP3</italic>), Meprin A Subunit Alpha (<italic toggle="yes">MEP1A</italic>), Opsin 5 (<italic toggle="yes">OPN5</italic>), and Patched Domain Containing 4 (<italic toggle="yes">PTCHD4</italic>) (Tables <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S2</xref>, <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S3</xref>). Similarly, <italic toggle="yes">Lactobacillus</italic>, <italic toggle="yes">Bacteroides</italic>, <italic toggle="yes">Enterococcus</italic>, and <italic toggle="yes">Escherichia</italic>‐<italic toggle="yes">Shigella</italic> were found to share common chromosomal regions between the mother and offspring, with significant colocalized variations identified (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S3</xref>).</p><p>In the results, the core genera <italic toggle="yes">Bifidobacterium</italic> and <italic toggle="yes">Lactobacillus</italic> in offspring are regulated by multiple heritable variants, which are closely associated with immune function and development (Tables <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S4</xref>, <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S5</xref>). The genes regulating <italic toggle="yes">Bifidobacterium</italic> are enriched in KEGG pathways such as Natural Killer Cell‐Mediated Cytotoxicity, B Cell Receptor Signaling Pathway, and p53 Signaling Pathway. Meanwhile, the genes regulating <italic toggle="yes">Lactobacillus</italic> are enriched in pathways including the PPAR Signaling Pathway, Insulin Signaling Pathway, and PI3K‐Akt Signaling Pathway (Figure <xref rid="imt270044-fig-0002" ref-type="fig">2D</xref>).</p></sec><sec id="imt270044-sec-0050"><title>Altered maternal microbiota composition across distinct maternal microenvironments in soyasaponin</title><p>After clarifying the patterns of vertical microbial transmission between maternal and offspring, the next step is to further investigate the regulatory role of soyasaponin (SS) nutritional interventions in this process. Analysis of microbial changes in breeder hens receiving SS supplementation revealed a higher number of shared operational taxonomic unit in all three body sites compared to the control group (Figure <xref rid="imt270044-fig-0003" ref-type="fig">3A,B</xref>). Specifically, shared genera between the cloaca and magnum in the SS group were three times higher than those in the control group (Figure <xref rid="imt270044-fig-0003" ref-type="fig">3C</xref>). Wilcoxon rank‐sum tests on intestinal, magnum, and cloaca samples identified significant differences in 5, 8, and 10 genera, respectively (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S4A</xref>). Among these, <italic toggle="yes">Rhodococcus</italic> exhibited consistent changes in both magnum and intestinal samples (Figure <xref rid="imt270044-fig-0003" ref-type="fig">3D</xref>). Following SS treatment, beneficial genera for fetal development, including <italic toggle="yes">Pseudomonas</italic>, <italic toggle="yes">Bifidobacterium</italic>, and <italic toggle="yes">Bacteroides</italic>, showed a significant increase in abundance (Figure <xref rid="imt270044-fig-0003" ref-type="fig">3D</xref>). Principal coordinates analysis (PCoA) demonstrated distinct microbial structures in the intestine, magnum, and cloaca samples between the control and SS treatment groups (Figures <xref rid="imt270044-fig-0003" ref-type="fig">3E,F</xref>, <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S4B</xref>).</p><fig position="float" fig-type="FIGURE" id="imt270044-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Microbial variations of the breeder broilers supplemented with soyasaponin. (A) Microbiota are transmitted within the breeder chicken through the intestine, magnum, and cloaca. (B) Proportions of shared operational taxonomic units (OTUs) among maternal intestinal, magnum, and cloaca microbiota. Shared OTU denotes that a certain OTU was detectable in two or three body sites. (C) Venn diagram of soyasaponin (SS) and CON groups at the genus level. (D) Significant differences in the shared bacterial genera among the three maternal sites. (E, F) Beta diversity and relative abundance at the genus level in the intestine and magnum of breeder chickens.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="IMT2-4-e70044-g001.jpg"/></fig><p>Dietary SS significantly improved the reproductive tract microbial structure and enhanced the reproductive performance of broiler breeders. Within 7 weeks of SS treatment, the average egg production rate significantly increased (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S5A</xref>). Furthermore, levels of estrogen (E2), follicle‐stimulating hormone (FSH), and luteinizing hormone (LH) also exhibited significant increases (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S5B</xref>). Dietary SS promoted intestinal development in broiler breeders, resulting in a significant increase in villus height (VH) and villus crypt ratio (VCR), coupled with a significant reduction in crypt depth (CD) (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S5C</xref>). Dietary SS significantly decreased the serum levels of the cytokine Interleukin‐2 (IL‐2) (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S5D</xref>). Additionally, dietary SS had a positive impact on the health of the oviduct, as it significantly reduced the mRNA expression of the cytokine IL‐2, and notably improved the percentage of healthy chicks (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S5E,F</xref>). The egg production rate is positively correlated with <italic toggle="yes">Bacteroides</italic>, <italic toggle="yes">Bifidobacterium</italic> while E2, FSH, and LH are positively correlated with <italic toggle="yes">Clostridium sensu stricto, Bifidobacterium,</italic> and <italic toggle="yes">Rhodococcus</italic> (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S5G</xref>).</p></sec><sec id="imt270044-sec-0060"><title>Reshaped microbiota in offspring following maternal soyasaponin supplementation</title><p>Investigating the influence of SS on chicken offspring, we analyzed Bray–Curtis distances in the microbiomes of egg white, yolk, and meconium samples, revealing SS significant impact on the vertical transmission of maternal microbiota (Figure <xref rid="imt270044-fig-0004" ref-type="fig">4A</xref>). PCoA analysis combined with genus‐level abundance comparison revealed distinct differences in microbial composition between the SS and CON groups across multiple embryonic compartments (Figure <xref rid="imt270044-fig-0004" ref-type="fig">4B</xref>). Dietary SS notably altered the shared bacterial genera between mothers and offspring and within different embryonic parts (Figure <xref rid="imt270044-fig-0004" ref-type="fig">4C</xref>). While embryonic stage microbial communities showed an influence on the intestinal microbiota structure at 7 days, Partial least squares discriminant analysis (PLS‐DA) analysis highlighted a distinct separation between the treatment groups (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S6</xref>). Particularly, the yolk sac and maternal magnum microbiota displayed significant concordance in microbial variation (Figure <xref rid="imt270044-fig-0004" ref-type="fig">4D</xref>).</p><fig position="float" fig-type="FIGURE" id="imt270044-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Offspring microbiota associated with maternal supplemented with soyasaponin (SS). (A) Bacterial community dissimilarities between offspring microbiota. Bray–Curtis distance was calculated for SS and CON samples independently. (B) PCoA of the unweighted UniFrac distances for egg shell, egg white, E19 yolk sac, and meconium microbiota, and relative abundance of different sites in genus level. (C) The most abundant genera with a significant difference between SS and CON groups. (D) Concordance of OTU variations between yolk sac and maternal magnum microbiota. The average relative abundance of the top 100 most abundant OTUs was compared between CON and SS groups. OTU, operational taxonomic unit; PCoA, principal coordinates analysis.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="IMT2-4-e70044-g002.jpg"/></fig></sec><sec id="imt270044-sec-0070"><title>Dietary soyasaponin supplementation in maternal promotes chick development by reshaping microbiota</title><p>Dietary SS impact on maternal and offspring microbiomes across multiple body sites led to an investigation of its effects on chick development and maternal nutrient transfer. In broiler chickens, where the embryonic stage is crucial for later growth efficiency, SS notably increased the relative embryo weight at E13 and E19 stages, as well as the average body weights at 1 day and 7 days post‐hatch, compared to the control group (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5A</xref>). Given the rapid intestinal development during early growth, the enhancement of VH and VCR, along with reduced CD in SS‐supplemented groups (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5B</xref>), underscores the importance of early intestinal development. Specifically, Dietary SS supplementation significantly upregulated Avian beta‐defensin 1 (<italic toggle="yes">AvBD1</italic>) expression in the yolk sac membrane at E19 (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5C</xref>), a key factor in early development and immune system maturation. In 1‐day‐old chicks, SS led to decreased serum IL‐2 levels and Interferon‐gamma (IFN‐γ), mirroring changes in mRNA expression levels in the ileum (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5C</xref>). Additionally, SS enhanced intestinal immune function by significantly increasing the number of jejunal goblet cells and upregulating Mucin 2 (<italic toggle="yes">MUC2</italic>) mRNA expression levels (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5D</xref>).</p><fig position="float" fig-type="FIGURE" id="imt270044-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>The embryonic stage is a key node for maternal nutritional intervention. (A) Relative embryo weight at E13, E19 (<italic toggle="yes">n</italic> = 10), average body weight of 1‐day‐old chicks (<italic toggle="yes">n</italic> = 16) after hatching, and 7‐day‐old chicks (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (B) Morphological images of H&amp;E‐stained ileum. Measurement of villus height (VH), crypt depth (CD), and villus to crypt ratio (VCR) at D1 and 7 (<italic toggle="yes">n</italic> = 64), bar = 200 μm. VH and CD measurements were obtained from 8 chicks in each group. Data are shown as mean ± SEMs. (C) Markers of embryonic immune development, including E19 yolk sac membrane Avian β‐Defensin (<italic toggle="yes">AvBD)</italic> mRNA expression (<italic toggle="yes">n</italic> = 8), serum cytokine levels (<italic toggle="yes">n</italic> = 8), and mRNA expression levels of cytokines in the ileum at 1 day (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (D) Morphological images of AB‐PAS‐stained ileum. Count of goblet cells (<italic toggle="yes">n</italic> = 32) in the villus, bar = 100 μm. Data are shown as mean ± SEMs. Villus measurements were obtained from 8 chicks in each group. (E) E19 yolk sac membrane and 1‐day ileal mRNA expression levels related to proliferation and differentiation (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (F) Representative immunofluorescence images of proliferating cell nuclear antigen (PCNA) in the ileum of 1‐day‐old chicken offspring. Ratio of PCNA‐positive cells in the ileum crypt and villus on day 1 (<italic toggle="yes">n</italic> = 8), bar = 100 μm. Data are shown as mean ± SEMs. (G) Western blot analysis of Leucine‐rich Repeat‐containing G‐protein Coupled Receptor 5 (LGR5), Cellular Myelocytomatosis Oncogene (c‐Myc) in the ileum on day 1 (<italic toggle="yes">n</italic> = 6). Data are shown as mean ± SEMs. (H–J) Representative images of the TUNEL assay in the ileum of 1‐day‐old chicken offspring. Statistical analysis of the apoptotic index in the ileum (<italic toggle="yes">n</italic> = 8), bar = 100 μm. Relative mRNA expression of caspase3, 6, and 9 in the 1‐day‐old chick's ileum. Western blot analysis of B‐cell lymphoma 2 (Bcl‐2), caspase 9, and caspase3 in the ileum on Day 1 (<italic toggle="yes">n</italic> = 6). Data are shown as mean ± SEMs. (K, L) Western blot analysis of Beclin‐1 Autophagy Related (Beclin1), Sequestosome 1 (p62), Microtubule‐associated Protein 1 A/1B‐light Chain 3 (LC3) in the ileum on day 1 (<italic toggle="yes">n</italic> = 6). Data are shown as mean ± SEMs. H&amp;E, hematoxylin and eosin.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="IMT2-4-e70044-g003.jpg"/></fig><p>Dietary SS notably elevated the mRNA expression levels of key regulatory genes Leucine‐rich repeat‐containing G‐protein coupled receptor 5 (<italic toggle="yes">Lgr5</italic>), Olfactomedin 4 (<italic toggle="yes">Olfm4</italic>), and <italic toggle="yes">Wnt3</italic> (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5E</xref>) involved in promoting cellular proliferation and differentiation of the yolk sac, thereby contributing to the expansion and functional specialization of this critical embryonic structure. Intestinal development is accompanied by proliferation, differentiation, apoptosis, and autophagy of bacteria. Therefore, marker proteins Microtubule‐associated protein 1 A/1B‐light chain 3 (LC3), B‐cell lymphoma 2 (Bcl2), and LGR5 were selected for immunofluorescence identification. The results showed that in the intestines of 1‐day‐old chicks, LC3‐positive cells significantly decreased in the SS group, while Bcl2‐positive and LGR5‐positive cells significantly increased in the SS group (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S7</xref>). Dietary SS promoted the expression of proliferation‐related genes including <italic toggle="yes">PCNA</italic>, Caudal‐type homeobox transcription factor 2 (<italic toggle="yes">CDX2</italic>), Marker of proliferation Ki‐67 (<italic toggle="yes">Mki67</italic>), and E‐cadherin (<italic toggle="yes">CDH</italic>‐1) (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5E</xref>), alongside a significant increase in PCNA‐positive cells in the ileum (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5F</xref>), indicating enhanced intestinal epithelial cell proliferation and differentiation. This was further supported by increased expression of marker proteins LGR5 and Cellular Myelocytomatosis Oncogene (c‐Myc) (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5G</xref>). Dietary SS also played a role in regulating apoptosis and autophagy in intestinal development. It significantly suppressed mRNA levels of apoptosis‐related genes <italic toggle="yes">caspase3</italic>, <italic toggle="yes">caspase6</italic>, and <italic toggle="yes">caspase9</italic>, and enhanced Bcl‐2 protein expression, inhibiting caspase3 and Cleaved‐caspase3 (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5H–J</xref>). Moreover, dietary SS reduced expression levels of key autophagy‐related proteins Beclin‐1 autophagy‐related (Beclin1), p62, LC3I, and LC3II (Figure <xref rid="imt270044-fig-0005" ref-type="fig">5K,L</xref>). These findings suggest that maternal SS supplementation promotes intestinal development in chicks by encouraging cell proliferation and differentiation while concurrently inhibiting apoptosis and autophagy pathways.</p></sec><sec id="imt270044-sec-0080"><title>Alterations in maternal microbial transmission via soyasaponin supplementation result in increased gamma‐aminobutyric acid in offspring intestinal microbiota</title><p>Our research indicates that SS content in yolks of the SS‐treated group reached 26.25 ng/mL. Metabolomic analysis showed clear variations in soyasaponin metabolites in meconium between SS‐supplemented and control groups (Figure <xref rid="imt270044-fig-0006" ref-type="fig">6A,B</xref>). Specifically, the SS group exhibited lower Soyasaponin III and higher Soyasapogenol E levels, along with a rising trend of Soyasapogenol F (Figure <xref rid="imt270044-fig-0006" ref-type="fig">6C</xref>). These findings suggest the transmission of bacteria capable of metabolizing SS to the intestines of chicks. Differential metabolite enrichment analysis identified 655 unique metabolites, demonstrating clear separation in PLS‐DA groups (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S8A,B</xref>). Identified in the meconium, as annotated using the Human Metabolome Database (HMDB) database, were predominantly concentrated in the categories of lipids and lipid‐like molecules, as well as organic acids and derivatives (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S8C</xref>). Key findings include the enrichment of metabolites in the GABAergic Synapse and Alanine, Aspartate, and Glutamate metabolism pathway (Figure <xref rid="imt270044-fig-0006" ref-type="fig">6D</xref>), notably gamma‐aminobutyric acid (GABA), which is significantly increased in the SS group and crucial for fetal development (Figures <xref rid="imt270044-fig-0006" ref-type="fig">6E</xref>, <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S8D</xref>). To investigate whether the differential metabolite GABA exerts functional effects, we further measured the expression levels of Gamma‐aminobutyric acid type A receptor subunit alpha1 (<italic toggle="yes">GABAR1</italic>) and Gamma‐aminobutyric acid type B receptor subunit 2 (<italic toggle="yes">GABBR2</italic>) in the ileum of 1‐day‐old chick offspring (Figure <xref rid="imt270044-fig-0006" ref-type="fig">6F</xref>). To clarify the specific source of GABA, we measured the GABA content in the serum of breeder chickens and the contents of the yolk sac at E19. The results indicated that GABA showed no significant differences in the maternal group, but the yolk sac content was significantly increased in the SS group (Figure <xref rid="imt270044-fig-0006" ref-type="fig">6G</xref>).</p><fig position="float" fig-type="FIGURE" id="imt270044-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Dynamic changes in the content of SS in the yolk‐meconium axis and identification of characteristic metabolites in the meconium. (A) Flowchart of the identification process for the dynamic changes of soy saponins. (B) The concentration of SS deposited in the egg yolk (before incubation) following SS supplementation was determined using liquid chromatography‐mass spectrometry (LC‐MS). (C) Nontargeted LC‐MS detection of various SS configurations and their metabolite abundance in meconium (just after hatching). (D) Results of the KEGG topology analysis on differential metabolites in meconium. The size of the dots indicates the number of differential metabolites. (E) Screening of differential metabolites based on KEGG enrichment results combined with variable importance in projection (VIP) determination. (F) Relative mRNA expression of Gamma‐aminobutyric acid (GABA) receptors in the ileum at Day 1 (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (G) Detection of GABA content in the serum of breeder chickens and the contents of the yolk sac at embryonic Day 19 (E19) (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (H) Flowchart of the chicken embryo injection experiment. (I) Relative embryo weight at E13 and E19 (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (J) Relative mRNA expression of genes related to GABA receptors in the D1 intestine (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (K) Morphological images of H&amp;E‐stained ileum, bar = 200 μm. H&amp;E, hematoxylin and eosin.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="IMT2-4-e70044-g005.jpg"/></fig></sec><sec id="imt270044-sec-0090"><title>Soyasaponin efficacy dependent on vertically transmitted maternal microbial communities</title><p>To elucidate the maternal effects of SS, controlled injections of SS and GABA were administered to eggs in the control group. This approach aimed to ascertain the functionality of SS without the influence of SS‐modified microbial populations and to discern the end products responsible for its biological activity (Figure <xref rid="imt270044-fig-0006" ref-type="fig">6H</xref>). GABA injection significantly enhanced E19 embryos' relative body weight, though no notable impact was seen on 1‐day‐old chicks' average body weight (Figures <xref rid="imt270044-fig-0006" ref-type="fig">6I</xref>, <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S9A</xref>). The GABA treatment group showed activation of <italic toggle="yes">GABRA1</italic> and <italic toggle="yes">GABBR2</italic> expression, whereas the SS injection group did not (Figure <xref rid="imt270044-fig-0006" ref-type="fig">6J</xref>). GABA injection improved the intestinal VCR (Figures <xref rid="imt270044-fig-0006" ref-type="fig">6K</xref>, <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S9B</xref>). mRNA analysis in E19 yolk sac membranes showed GABA elevated expression of developmental markers like <italic toggle="yes">Lgr5</italic>, <italic toggle="yes">Olfm4</italic>, <italic toggle="yes">Wnt3</italic>, and various <italic toggle="yes">AvBDs</italic> (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S9C</xref>). GABA also upregulated mRNA of proliferative markers in 1‐day‐old chick intestines (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S9D</xref>). These findings suggest SS developmental benefits are mediated through metabolites formed after reshaping maternal microbiota. Further research is required to identify the specific bacteria involved in this interaction.</p></sec><sec id="imt270044-sec-0100"><title>Soyasaponin functions under the influence of vertically transmitted <italic toggle="yes">Bifidobacterium adolescentis</italic> in the maternal microbiota</title><p>Previous research has discovered that GABA production occurs during the embryonic stage. <italic toggle="yes">Bifidobacterium</italic>, identified as a key GABA‐producing bacterium through correlation analysis and literature review, showed consistent abundance in E19 yolk sac contents via PCR and gel electrophoresis, aligning with 16s rRNA results (Figures <xref rid="imt270044-fig-0007" ref-type="fig">7A–C</xref>, <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S10A</xref>). To ascertain the transmission and colonization of <italic toggle="yes">Bifidobacterium</italic>, we selected the intestinal microbiota of 7‐day‐old chick offspring for metagenomic analysis. At the species level, the SS group exhibited 1160 unique bacterial species, primarily associated with functions related to carbon metabolism, the AMPK signaling pathway, and the autophagy pathway was markedly downregulated in the SS group (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S10B–E</xref>). Additionally, the concentration of <italic toggle="yes">Bifidobacterium adolescentis</italic> (<italic toggle="yes">B. adolescentis</italic>) significantly increased in the SS group (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7D</xref>). A trend towards increased GABAergic synapse pathways was also observed (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S10F</xref>). Further KEGG annotation revealed that the enzyme glutamate decarboxylase (GAD), which catalyzes the conversion of <sc>l</sc>‐glutamate to GABA, was significantly upregulated in the SS group (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7E</xref>). To investigate whether this bacterium interacts with SS to metabolize and produce GABA, an in vitro coculture experiment with feed‐grade SS (primarily soyasaponin Ba) was performed (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7F</xref>). After 24 h of coculture, enhanced growth of <italic toggle="yes">B. adolescentis</italic> and increased GABA content in the supernatant were observed in the presence of SS (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7G</xref>). Both the enzyme activity and expression levels of GAD were significantly upregulated in the SS coculture group (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7H,I</xref>). Further coculture experiments using pure Soyasapogenol E and F with <italic toggle="yes">B. adolescentis</italic> showed no promotion of bacterial growth. In contrast, Soyasaponin Ba demonstrated growth‐promoting effects similar to those observed with feed‐grade SS (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S11A</xref>).</p><fig position="float" fig-type="FIGURE" id="imt270044-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Increase of <italic toggle="yes">Bifidobacterium</italic> in offspring following maternal supplementation with SS, and the promotion of <italic toggle="yes">Bifidobacterium adolescentis</italic> proliferation by SS, resulting in the production of GABA. (A) Identification of <italic toggle="yes">Bifidobacterium</italic> in egg yolk contents and its transmission to the intestinal tract of 7 d chicks. (B) Identification of <italic toggle="yes">Bifidobacterium</italic> within the yolk sac. (C) Correlation analysis of differential bacteria in the yolk sac and meconium with secondary metabolites of SS and GABA in the meconium. (D) Identification of <italic toggle="yes">Bifidobacterium adolescentis</italic> (<italic toggle="yes">B. adolescentis</italic>) as a differential bacterium in the gut microbiome of 7‐day‐old chicks using metagenomics. (E) Glutamine metabolism generating GABA via Glutamate decarboxylase (GAD) enzyme based on 7‐day‐old intestinal microbiome metagenomic annotation (<italic toggle="yes">n</italic> = 4). Data are shown as mean ± SEMs. (F) Isolation of <italic toggle="yes">B. adolescentis</italic> and cocultivation with SS. (G) Coculture results of SS and GABA content (<italic toggle="yes">n</italic> = 6). Data are shown as mean ± SEMs. (H, I) Activity of Glutamate decarboxylase (GAD) enzyme and GAD mRNA expression levels in <italic toggle="yes">B. adolescentis</italic> after coculturing with SS for 24 h (<italic toggle="yes">n</italic> = 6). Data are shown as mean ± SEMs. (J) Injection of <italic toggle="yes">B. adolescentis</italic> (Ba), <italic toggle="yes">B. adolescentis</italic> + SS (BS), <italic toggle="yes">B. adolescentis</italic> + SS co‐culture (BSC) into chicken embryos. (K) Relative body weight on D1 (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (L) D1 intestinal GABA receptor mRNA expression levels (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs. (M) Intestinal villus morphology, bar = 200 μm. (N, O) Expression levels of mRNAs related to yolk membrane, intestinal proliferation, differentiation, and immune function (<italic toggle="yes">n</italic> = 8). Data are shown as mean ± SEMs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="IMT2-4-e70044-g004.jpg"/></fig><p>To further validate the interaction between maternal vertical transmission of <italic toggle="yes">B. adolescentis</italic> and the deposited SS in the yolk sac, we performed an injection experiment in chicken embryos (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7J</xref>). The gel electrophoresis of <italic toggle="yes">Bifidobacterium</italic>‐specific primers was first performed by extracting fetal fecal DNA, which showed more distinct bands in the Ba group compared to the BS group (Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S11B</xref>). Both Ba and BS groups significantly increased the relative average body weight of D1 chicks (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7K</xref>). Among them, mRNA expression of <italic toggle="yes">GABAR1</italic> in the intestine was significantly upregulated in the BS and BSC groups, while <italic toggle="yes">GABBR2</italic> was significantly upregulated in the BSC group (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7L</xref>), indicating activation of GABA receptors. The VH of the Ba group, BS group, and BSC group were all significantly elevated, with the BS group outperforming the Ba group (Figures <xref rid="imt270044-fig-0007" ref-type="fig">7M</xref>, <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S11C</xref>). In the yolk membrane, the mRNA expression of <italic toggle="yes">Lgr5</italic>, <italic toggle="yes">olfm4</italic>, <italic toggle="yes">AvBD1</italic>, <italic toggle="yes">AvBD2</italic>, and <italic toggle="yes">AvBD10</italic> was significantly upregulated in the Ba, BS, and BSC groups, with the BS and BSC groups showing more pronounced effects (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7N</xref>). In the intestines of D1 chicks, <italic toggle="yes">Wnt3</italic>, <italic toggle="yes">Occludin</italic>, and <italic toggle="yes">CDH‐1</italic> were significantly upregulated in the BSC group (Figure <xref rid="imt270044-fig-0007" ref-type="fig">7O</xref>).</p></sec></sec><sec sec-type="discussion" id="imt270044-sec-0110"><title>DISCUSSION</title><p>The critical role of effective vertical transmission of maternal microbiota in fetal development is underscored in our study. While the transfer of microbiota from the chicken reproductive tract to offspring via egg white is acknowledged, the dynamics of intestinal transmission and the duration of its influence remained less explicit. We conducted a spatiotemporal analysis of avian multi‐site flora and intervened with soybean saponins to comprehend how maternal flora transfer affects offspring development.</p><p>The cloaca, a unique anatomical junction of intestinal and reproductive tracts in birds, serves as a central hub for microbial transmission [<xref rid="imt270044-bib-0018" ref-type="bibr">18</xref>]. Previous research suggests limited microbial community transmission in birds, primarily influenced by the nest and maternal feather microbiota [<xref rid="imt270044-bib-0019" ref-type="bibr">19</xref>]. The eggshell most closely reflects the maternal intestinal microbiota, highlighting the gut microbiota as a primary target of dietary interventions. However, only a minor portion of eggshell flora transitions into the meconium, aligning with avian research findings [<xref rid="imt270044-bib-0020" ref-type="bibr">20</xref>]. Contrary to previous reports, a greater similarity was noted between the egg white and eggshell microbiota compared to the meconium composition [<xref rid="imt270044-bib-0021" ref-type="bibr">21</xref>], potentially due to the resemblance of reproductive tract microbiota and the core fungal genera in meconium. Dominant taxa such as <italic toggle="yes">Enterobacteriaceae</italic> and <italic toggle="yes">Escherichia</italic> in meconium samples align with mammalian findings, supporting vertical transmission from the reproductive tract [<xref rid="imt270044-bib-0022" ref-type="bibr">22</xref>]. Throughout the embryonic stage up to 7 days post‐hatch, the chick's primary nutritional source is the yolk sac [<xref rid="imt270044-bib-0023" ref-type="bibr">23</xref>]. Previous studies have demonstrated a progressive increase in microbial diversity within the yolk sac from embryonic Day 7 to Day 15, with relative abundance exceeding that of egg whites [<xref rid="imt270044-bib-0024" ref-type="bibr">24</xref>]. Studies have shown that injecting probiotics into the yolk sac is an effective method for regulating chicken embryo development. This suggests that the yolk sac has a stable microbial community structure and a certain level of adaptability to exogenous bacteria [<xref rid="imt270044-bib-0025" ref-type="bibr">25</xref>]. However, whether the rapid surge in gut microbial abundance observed in chicks during the first 1 to 7 days post‐hatching is associated with the yolk sac microbiota remains unclear [<xref rid="imt270044-bib-0026" ref-type="bibr">26</xref>]. The yolk sac is identified as a pivotal contributor to early microbiota development in chicks, evidenced by the marked similarity between the yolk sac and the gut microbiome of 7‐day‐old chicks. Key transmitted genera, including <italic toggle="yes">Lactobacillus</italic>, <italic toggle="yes">Bifidobacterium</italic>, and <italic toggle="yes">Escherichia‐Shigella</italic>, underscore the yolk sac's role in shaping the early gut microbiome [<xref rid="imt270044-bib-0027" ref-type="bibr">27</xref>]. The initial dominance of facultative anaerobes in the chick intestine post‐hatching aligns with the presence of these core genera, further affirming the yolk sac's significance in early microbial colonization.</p><p>Bacteria regulated by the host genotype are considered to have significant heritability [<xref rid="imt270044-bib-0017" ref-type="bibr">17</xref>]. This study, for the first time, performed a GWAS‐based association of transmitted bacteria in both maternal and offspring chickens, confirming that the core transmitted bacterium <italic toggle="yes">Bifidobacterium</italic> is regulated by colocalizing genetic variants in both the maternal and offspring. The <italic toggle="yes">IMP3</italic> gene, which regulates the signaling of growth factor <italic toggle="yes">IGF2</italic>, directly controls embryonic development [<xref rid="imt270044-bib-0028" ref-type="bibr">28</xref>]. Although many known transmitted bacteria, such as <italic toggle="yes">Lactobacillus</italic>, did not show significant colocalizing variants, near‐significant results were observed, which may be attributed to the relatively small sample size [<xref rid="imt270044-bib-0029" ref-type="bibr">29</xref>]. The significant variants colocalized with <italic toggle="yes">Bifidobacterium</italic> and <italic toggle="yes">Lactobacillus</italic> in the parents are primarily involved in regulating organismal development and immune function, which aligns with the known functions of these bacteria [<xref rid="imt270044-bib-0030" ref-type="bibr">30</xref>]. In conclusion, this study further demonstrates the transmissibility of microbiota through colocalizing variants in maternal and paternal genomes. However, the impact of nutritional interventions on the transmission of maternal microbiota remains largely unknown.</p><p>The known soybean bioactive factors presently exert maternal effects in breeder hens primarily through epigenetic mechanisms, reshaping of gut microbiota, antibody transmission, and nutrient deposition in the offspring [<xref rid="imt270044-bib-0031" ref-type="bibr">31</xref>]. SS assumes a prebiotic role when incorporated into low‐soybean meal diets and when in synergy with the gut microbiota [<xref rid="imt270044-bib-0032" ref-type="bibr">32</xref>]. Our results suggest that SS supplementation in chicken increased the relative abundance of both maternal gut microbiota and reproductive tract microbiota, increasing the number of genera shared by different sites. The specific physiology of the cloaca connects the intestinal tract to the reproductive tract, and bacteria can be transferred in this pattern, which is one of the most important reasons affecting the reproductive performance of laying hens. Notably, two distinctive shared genera, <italic toggle="yes">Rhodococcus</italic> and <italic toggle="yes">Pseudomonas</italic>, consistently display changes in relative abundance across various sites. <italic toggle="yes">Pseudomonas</italic>, a potential pathogen, can exert an impact on the health of the intestinal and reproductive tracts [<xref rid="imt270044-bib-0033" ref-type="bibr">33</xref>]. It is indicated that SS, under the influence of the gut microbiota, enhances laying performance and immune function in laying hens [<xref rid="imt270044-bib-0014" ref-type="bibr">14</xref>]. This activation promotes B cell maturation and differentiation, ultimately improving immune function in broilers [<xref rid="imt270044-bib-0034" ref-type="bibr">34</xref>]. This horizontal mode of transmission of SS‐promoting bacteria in the intestinal‐reproductive tract improves immune function in breeder hens. The regulatory mechanisms involving in the vertical transmission for offspring growth and development need to be further investigated.</p><p>Our study demonstrates the significant impact of SS on the vertical transmission of maternal microbiota, highlighting a convergence in microbial community structures across various body sites in SS‐supplemented breeder hens and their offspring. Notably, genera such as <italic toggle="yes">Rhodococcus</italic>, <italic toggle="yes">Delftia</italic>, <italic toggle="yes">Clostridium</italic>, and <italic toggle="yes">Ruminococcus</italic>, known for fostering early intestinal microbial maturation [<xref rid="imt270044-bib-0035" ref-type="bibr">35</xref>], showed substantial increases in relative abundance. The hatching period is crucial for establishing host‐microbe interactions and is essential for balanced immune development [<xref rid="imt270044-bib-0023" ref-type="bibr">23</xref>]. Unlike direct antibody transfer, the maternal microbiome indirectly nurtures fetal immune development. Maternal SS supplementation significantly amplifies the mRNA expression of <italic toggle="yes">AvBD1</italic> in the yolk sac membrane at the E19 embryo stage, facilitating the maturation of intestinal goblet cells and promoting intestinal development. Due to the oviparous nature of poultry, maternal antibodies become fixed upon transmission to the eggs [<xref rid="imt270044-bib-0036" ref-type="bibr">36</xref>]. Therefore, <italic toggle="yes">AvBD</italic> secreted by the yolk sac membrane serves as the primary antimicrobial substances during the early development of chicken embryos [<xref rid="imt270044-bib-0037" ref-type="bibr">37</xref>], and their strength reflects the early embryonic immune development level. Previous studies have shown that maternal IgG antibodies, bound to microbial molecules and transmitted to the offspring, play a crucial role in postnatal innate immune development [<xref rid="imt270044-bib-0038" ref-type="bibr">38</xref>].</p><p>Delayed intestinal development in chicks is caused by <italic toggle="yes">in ovo</italic> nutritional deficiencies during embryonic development [<xref rid="imt270044-bib-0039" ref-type="bibr">39</xref>]. A previous study found that inactivation of mTOR and activation of the autophagy protein LC3 by undernutrition of the intestinal epithelium during the late stages of embryonic development is the main mechanism [<xref rid="imt270044-bib-0040" ref-type="bibr">40</xref>]. We discovered that maternal SS supplementation significantly boosts the mTOR precursor arginine synthesis metabolic signaling pathway. This process is marked by elevated expression of Bcl‐2, inhibiting the activation of p62 with LC3, and suggesting the potential role of SS in regulating autophagy within intestinal epithelial cells. Overall, our results show that maternal SS supplementation affects the vertical transmission of bacteria and metabolic processes, as well as interactions with the development of the offspring's intestinal tract.</p><p>Another discovery in this study is that the yolk sac can also serve as a carrier for the transmission of SS and bacterial metabolites. In the meconium, we observed a significant decrease in the amount of soy saponin III, which is a major component of SS. In contrast, its metabolites, Soyasapogenol E and F, displayed a significant increase or a rising trend. These findings align with earlier investigations, indicating that SS requires the presence of specific bacterial genera in the gut for metabolism into simpler substances, thereby enabling its functionality [<xref rid="imt270044-bib-0032" ref-type="bibr">32</xref>]. Given that bacterial metabolites can also be transferred to meconium, we identified a marked elevation in the GABA content, a vital substance for early fetal neurodevelopment and intestinal maturation [<xref rid="imt270044-bib-0041" ref-type="bibr">41</xref>]. Research suggests that GABA primarily originates from the metabolic activities of the gut microbiota [<xref rid="imt270044-bib-0042" ref-type="bibr">42</xref>]. During the fetal stage, the primary bacteria responsible for GABA production are <italic toggle="yes">Escherichia coli</italic>, <italic toggle="yes">Bacteroides</italic>, and <italic toggle="yes">Bifidobacterium</italic> [<xref rid="imt270044-bib-0042" ref-type="bibr">42</xref>]. GABA plays a pivotal role in promoting intestinal neurodevelopment in the fetal gut by activating GABA receptors, <italic toggle="yes">GABRA1</italic> and <italic toggle="yes">GABBR2</italic>, which in turn stimulate potassium‐calcium ion channels [<xref rid="imt270044-bib-0043" ref-type="bibr">43</xref>]. We next sought to determine the key role of GABA receptor activation. This examination uncovered a notable expression of GABA receptor genes in the ileum of 1‐day‐old chicks. To ascertain the specific substance influencing early embryonic development, an <italic toggle="yes">in ovo</italic> injection experiment was conducted, utilizing SS and GABA on fertilized eggs.</p><p>It was found that GABA significantly increased the average weight of E19 embryos and 1‐day‐old chicks. In addition, the injection of GABA into the embryos promoted the proliferation and differentiation of the yolk sac and intestine and enhanced immune function. In contrast, SS injections into chicken embryos had an inhibitory effect on intestinal villi development, which contradicts prior research findings and reports. SS may need to work in conjunction with intestinal microbiota to function [<xref rid="imt270044-bib-0032" ref-type="bibr">32</xref>]. The results also suggest that SS alone cannot exert its function and may require the involvement of specific bacterial genera. Subsequent observations revealed that SS embryo injections did not activate GABA receptors in the chick's intestines. These findings indicate that without the specific transmission of maternal microbial genera, SS cannot exert its prebiotic effect. Therefore, identifying bacteria that can interact with SS is essential for understanding how SS exerts maternal effects.</p><p>Previous research has indicated that <italic toggle="yes">Bifidobacterium</italic> influences development and immune function in the early stages of infant life through its metabolic products [<xref rid="imt270044-bib-0044" ref-type="bibr">44</xref>]. <italic toggle="yes">Bifidobacterium</italic> abundance significantly increased in breeders' magnum and E19 yolk sac contents. To further investigate whether <italic toggle="yes">B. adolescentis</italic> interacts with SS during early embryonic development, we analyzed <italic toggle="yes">B. adolescentis</italic> in association with GABA and SS secondary metabolites. It was found that <italic toggle="yes">Bifidobacterium</italic> is involved in the metabolism of these substances. To further verify that the yolk sac microbiota is a critical factor in the post‐hatch chick gut microbiota development, a metagenomic analysis of the gut microbiota in 7‐day‐old chicks was conducted. This analysis revealed a significant increase in the quantity of <italic toggle="yes">B. adolescentis</italic>. A recent study indicated that <italic toggle="yes">B. adolescentis</italic> is a key member of the human gut microbiota responsible for GABA production, and it can be shared between mothers and infants [<xref rid="imt270044-bib-0045" ref-type="bibr">45</xref>]. Next, we conducted an in vitro coculture study with <italic toggle="yes">B. adolescentis</italic> and SS, suggesting that SS increased the abundance of <italic toggle="yes">B. adolescentis</italic> at the end of the culture period. Additionally, a significant increase in the concentration of GABA in the culture supernatant was noted. This suggests that the maternal effect in poultry might involve interactions between nutrients and vertically transmitted microbial communities during the chicken embryo development window, which is pivotal for promoting intestinal development. Consequently, this indicates that the optimal timing for maternal microbial transmission to exert its effect is likely during this developmental window.</p></sec><sec sec-type="conclusions" id="imt270044-sec-0120"><title>CONCLUSION</title><p>In summary, our research elucidates that in birds, gut microbiota, in addition to reproductive tract microbiota, can be transferred to offspring chicks via the unique physiological structure of the cloaca. We have pinpointed the yolk sac's pivotal role in the vertical transmission of maternal microbiota and highlighted that these microbes are regulated by heritable host genotypes. This study utilized soyasaponin supplementation to probe the precise mechanisms of gut microbiota interactions with nutrients, affecting host gut maturation. Specifically, soyasaponin requires synergy with vertically transmitted microbiota to metabolize GABA, thereby inhibiting autophagy and apoptosis in intestinal epithelial cells and fostering cellular proliferation and differentiation, ultimately enhancing offspring chick development. Nonetheless, the intricate interplay between maternal nutritional deposition and vertical microbial transmission remains a complex field, with many aspects yet to be fully comprehended. Future research should aim to unravel the nuances of vertical transmission and its profound implications for vertebrate biology.</p></sec><sec sec-type="methods" id="imt270044-sec-0130"><title>METHODS</title><p>Broiler breeder hen feeding experiment and sampling A flow diagram of the experimental design is shown in Figure <xref rid="imt270044-suppl-0001" ref-type="supplementary-material">S12</xref>.</p><sec id="imt270044-sec-0140"><title>Animals and experiment design</title><p>A total of 480 broiler breeders were randomly divided into two groups. A control group and a soya saponin (SS) supplementation group, each comprising eight replicates with 30 hens. The hens were housed in dual‐nippled drinker and feeder‐equipped cages, two per cage. Post 1‐week acclimatization, CON received a basal diet, while SS was administered the same diet augmented with 200 mg/kg soya saponin (45% purity, Xi'An TongZe Biotech Co., Ltd.) over 7 weeks. The diet adhered to AA Parent Substitute Breeder Chicken Nutrition standards (Table <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S6</xref>), with a daily feed restriction of 160 g.</p><p>In the final week, 240 eggs per group were incubated in 8 replicates of 30, in a single incubator without disinfection, to study microbial transmission. Eggs were distributed across 8 trays, with each tray holding one replicate per treatment. The incubator was pre‐disinfected and filled with sterile water, but eggs were intentionally not disinfected to focus on microbial transmission effects. Post‐hatch, one technician performed sex identification, and 160 1‐day‐old males (80 per group) were placed in controlled brood cages, reflecting maternal diets, in eight replicates of 10. Temperatures were maintained at 33–35°C with free access to a basal diet, adhering to AA Commercial Broiler Nutrition standards (Table <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S6</xref>).</p><p>An in <italic toggle="yes">ovo</italic> injection experiment was conducted at the Meat Chicken Science and Technology Backyard Program, Zhuozhou, Hebei. Ninety white‐feathered eggs from Huadu Yukou Breeding Farm (47 weeks old) were incubated and split into three treatment groups: 1% tween 80 (sterile), 1 µg soyasaponin per egg (SS), and 10 µg γ‐Aminobutyric Acid per egg (GABA), with six replicates of five eggs each. On Day 10 of incubation, a small hole was drilled at the blunt end of each egg, and solutions of SS (40% purity, Xi'An TongZe Biotech) and GABA (98% purity, Shanghai Yuanye Bio‐Technology) in 1% tween80 were injected into the yolk (100 μL per egg). In a separate experiment, four treatment groups were established. The control group was injected with physiological saline (CON). One group received 1 × 10<sup>2</sup>
+<italic toggle="yes">B. adolescentis</italic> (Ba). Another group was administered a mixture of 1 × 10<sup>2</sup>
+<italic toggle="yes">B. adolescentis</italic> and 1 µg soyasaponin. The final group was injected with a diluted product (BSC) obtained by coculturing <italic toggle="yes">B. adolescentis</italic> and soyasaponin for 24 h. The entire <italic toggle="yes">in ovo</italic> injection procedure was conducted under a laminar flow hood to minimize interference from environmental microorganisms. The eggs were then sealed with tape and returned to the incubator. Fertilization rates were assessed by candling on Day 16, and the number of dead embryos was recorded on the hatching day.</p></sec><sec id="imt270044-sec-0150"><title>Sample collection</title><p>At the conclusion of the hen feeding trial, eight hens from each group were randomly selected and euthanized for sampling. Serum was collected by centrifuging blood from the wing vein at 3000 rpm for 15 min, then stored at −80°C for immune factor analysis. The central ileum section was preserved in 4% paraformaldehyde, while the remaining ileum was stored at −80°C for future investigations. Cecal digesta, magnum, and cloaca swabs were collected in sterile tubes and frozen in liquid nitrogen for bacterial 16S rRNA gene sequencing. Magnum tissue was collected in RNase‐free tubes and stored at −80°C for subsequent qPCR assays.</p><p>To minimize contamination from feathers, cage conditions, and eggshell‐associated microorganisms, microbial samples were collected immediately after egg laying. Eggshells were swabbed upon collection, and eight eggs from each group were selected for 16S rRNA gene sequencing to assess microbial communities. Before incubation, egg whites and yolks from these eggs were separated in a vertical flow clean bench and stored at −80°C, intended for analyzing SS deposition in yolks and sequencing the egg whites. On embryonic Days 13, 19, and hatching day, one normal embryo per replicate (8 per group) was chosen, with all sampling performed under sterile conditions. Embryonic development was assessed by weighing the embryos. Samples from the yolk sac membrane and yolk sac were collected aseptically and stored at −80°C for qPCR and sequencing. At hatching and at 7 days old, 8 chicks per group were randomly selected and euthanized after weighing. Blood was drawn, with serum stored at −80°C. Ileum, cecum, and yolk sac membrane samples were collected; a 1 cm section of the middle ileum was fixed in 4% paraformaldehyde, with the rest stored at −80°C. Meconium from newborns and cecal digesta from 7‐day‐old chicks were preserved in liquid nitrogen for sequencing, liquid chromatography‐mass spectrometry (LC‐MS), and metagenomic analysis.</p><p>The sample collection of the <italic toggle="yes">inovo</italic> injection experiment was performed on the hatching day. We randomly selected 8 chickens from the CON, SS, and GABA groups for the sample collection. The hatching weight was measured. After euthanasia, the yolk sac and ileum were carefully collected and stored at −80°C. The ileum was fixed in 4% paraformaldehyde.</p></sec><sec id="imt270044-sec-0160"><title>Determination of serum hormone levels, immune indexes</title><p>The concentrations of Follicle Stimulating Hormone (FSH), Luteinizing Hormone (LH), and Estradiol (E2) in serum were measured using a radioimmunoassay kit from Beijing Northern Biotechnology Institute, China. Additionally, interleukin‐2 (IL‐2), IL‐6, IL‐4, and interferon‐γ (IFN‐γ) levels were quantified in the serum of both breeders and newly hatched chicks using a protocol from Beijing Solarbio Science &amp; Technology Co., Ltd., China, adhering to the manufacturer's instructions.</p></sec><sec id="imt270044-sec-0170"><title>Morphology analysis</title><p>Adhering to the methodology delineated by Gao [<xref rid="imt270044-bib-0013" ref-type="bibr">13</xref>], the ileal sections from breeders, 1‐day‐old, and 7‐day‐old chicks were fixed in 4% paraformaldehyde for a duration of 24 h. Following fixation, the sections were treated sequentially with a graded series of ethanol and xylene, culminating in paraffin embedding. The sections were then deparaffinized in xylene and rehydrated through graded ethanol dilutions. Hematoxylin and Eosin and Alcian Blue‐periodic acid Schiff staining were subsequently performed. Goblet cells, intestinal villi, and crypts in the intestinal sections were quantified using the method described by Jiang [<xref rid="imt270044-bib-0046" ref-type="bibr">46</xref>].</p></sec><sec id="imt270044-sec-0180"><title>Immunohistochemistry</title><p>Immunohistochemistry on ileum sections included deparaffinization, hydration, heat‐induced antigen retrieval, and blocking of endogenous peroxidase activity, following the method detailed by Jiang [<xref rid="imt270044-bib-0047" ref-type="bibr">47</xref>]. The PCNA antibody (Abcam) and LC3 (Abclone; A19700) were used for the immunofluorescence assay. The TUNEL assay, using a TUNEL BrightGreen apoptosis detection kit (Vazyme Biotech), assessed ileal apoptosis. Quantitative analysis was conducted using Image‐J software. The ratio of proliferating cells (red) to total cells (blue) indicated positive cells, and the ratio of apoptotic cells (green) to total cells (blue) quantified the apoptotic index.</p></sec><sec id="imt270044-sec-0190"><title>Gene expression measurement and analysis</title><p>A 100 mg tissue sample was placed into 1 mL of Trizol (Vazyme Biotech) for total RNA isolation, quantification, cDNA synthesis, and real‐time PCR, following the protocol described by Lv [<xref rid="imt270044-bib-0048" ref-type="bibr">48</xref>]. Gene expression analysis was performed via RT‐PCR using primers listed in Appendix Table <xref rid="imt270044-suppl-0002" ref-type="supplementary-material">S7</xref> and ChamQ SYBR qPCR Master Mix (Vazyme Biotech) on an Applied Biosystems 7500 Fast Real‐Time PCR System. The reaction volume was 20 μL. Relative gene expression levels were determined using the 2<sup>−ΔΔCt</sup> method, with normalization against β‐actin.</p></sec><sec id="imt270044-sec-0200"><title>Western blot analysis</title><p>Western blot analysis was used to detect PCNA (Abcam; ab29), c‐Myc (Jingjie; PTM‐5143), LGR5, caspase3, 9, Bcl‐2, p62, LC3, and Beclin1 (Abclone; A12327, A25309, A11451, A18415, A19700, and A12319) levels in the newly hatched chick's ileum. Total protein was extracted from each sample using RIPA buffer(high) (Solarbio Science; R0010) supplemented with PSMF (Solarbio Science; P0100). According to the manufacturer's protocol, the total protein content was determined using the BCA Protein Quantification Kit (Vazyme Biotech). Equal amounts of protein (10 mg) were subjected to electrophoresis and then transferred onto a polyvinylidene difluoride membrane (Millipore). Finally, the blot was washed, and protein bands were detected using the ECL Western blot analysis substrate (Solarbio Science; PE0010). Signal visualization was performed using the ChemiDoc Touch Imaging System (Bio‐Rad Laboratories).</p></sec><sec id="imt270044-sec-0210"><title>16s rRNA gene sequencing and analysis</title><p>Sequencing and analysis according to the method described by Gao [<xref rid="imt270044-bib-0049" ref-type="bibr">49</xref>]. Microbial genomic DNA was isolated utilizing the DNA extraction kit (QIAamp Fast DNA Stool Mini Kit, Qiagen Company), following the guidelines provided by the manufacturer. Universal primers 338F (5′‐ACTCCTACGGGAGGCAGCA‐3′) and 806R (5′‐ GGACTACHVGGGTWTCTAAT‐3′) targeting the V3‐V4 region of the 16SrDNA gene were employed for the amplification of bacterial DNA. All samples were processed in the same batch, including negative controls (sterile water) to detect potential contamination from reagents and the reaction system. The cleanliness of reagents and the environment was assessed by monitoring whether amplification products were present in the negative controls. High‐purity reagents free of DNase, such as TransStart Fastpfu DNA Polymerase (TransGen AP221‐02), were used. All reagents were newly opened to avoid contamination due to prolonged usage. On‐machine sequencing was performed using HiSeq. 2500 PE250. Sequencing analysis was carried out by Shanghai Major Bio‐Information Technology Co., Ltd. The generation of species abundance tables at various taxonomic levels was accomplished using Qiime software (Qiime2–2019.7; Nature Biotechnology). Additionally, LEfSe analysis was performed to identify biomarkers with statistically significant differences between groups based on the LDA value [<xref rid="imt270044-bib-0050" ref-type="bibr">50</xref>]. Venn diagrams and PCoA plots were performed using the online platform of Majorbio Cloud Platform. These networks were meticulously constructed utilizing the Fruchterman‐Reingold layout algorithm, incorporating 104 permutations, as facilitated by the igraph package in R (version 3.6.3).</p><p>We explored the early acquisition and development of microbiomes in the offspring's egg shell, egg white, yolk sac, meconium, and 7‐day‐old intestinal sites, focusing on the impact of different maternal sources using a longitudinal, multi‐site 16S rRNA approach. Samples from most eggshells and neonates were collected immediately after laying to prevent in vitro microbial exposure and colonization, aiding in the establishment of the meconium microbiota. 16S rRNA gene sequencing detected bacterial presence across all embryonic body sites, with areas like the eggshell and yolk sac contents exhibiting high species richness. Analyses such as PCoA and Bray–Curtis dissimilarity demonstrated clear clustering by sample type, indicating microbial origins likely independent of maternal or reagent contamination.</p></sec><sec id="imt270044-sec-0220"><title>The association between maternal vertical transmission of microbiota and host genotype</title><p>To clarify the association between host genetic kinship and microbial composition similarity based on pairs of individuals, we first calculated the genetic relationship matrix based on all SNP genotypes using GCTA (v.1.94.1). DNA was extracted from 88 blood samples using the CTAB method. Sequencing libraries were constructed using the Truseq Nano DNA HT Sample Prep Kit (Illumina) according to the manufacturer's instructions, with index codes assigned to each sample. Trimmed reads were aligned to the chicken reference genome (bGalGal1.pat.whiteleghornlayer.GRCg7w) using the BWA‐MEME software under default mapping parameters. Before further analysis, several filtering steps were performed to minimize false positives in SNP/InDel detection and genotype calling. First, the degree of relatedness (kinship) among all individuals was estimated using the Plink software [<xref rid="imt270044-bib-0051" ref-type="bibr">51</xref>], based on pairwise comparisons of SNP data [<xref rid="imt270044-bib-0052" ref-type="bibr">52</xref>]. Genome‐wide association studies (GWAS) were conducted for the target traits using the “rMVP” R software package with the FarmCPU model [<xref rid="imt270044-bib-0053" ref-type="bibr">53</xref>]. The first principal components (PCs) and the kinship matrix were calculated and incorporated as covariates in the GWAS model to account for population structure and relatedness.</p></sec><sec id="imt270044-sec-0230"><title>Metagenomic sequencing of cecal microbiota</title><p>Metagenomic sequencing of 7 d chicken's cecal microbiota DNA involved the extraction of DNA from cecal content using the QIAamp Fast DNA Stool Mini Kit (51604; Qiagen). The library underwent quality inspection, and those passing the inspection were sequenced on an Illumina HiSeq platform at the Shanghai Major Bio‐Information Technology Co., Ltd. The library was constructed using the NEXTFLEX Rapid DNA‐Seq kit (Bioo Scientific) through adapter ligation, magnetic bead selection to remove self‐ligated fragments, PCR amplification, and magnetic bead recovery of the final library. Sequencing was performed on the Illumina NovaSeq platform (Illumina) using bridge PCR. Raw reads were filtered to obtain high‐quality clean reads, ensuring the accuracy of subsequent analyses. SOAPdenovo2.53 was employed for assembly to generate scaftigs. MetaGeneMark [<xref rid="imt270044-bib-0054" ref-type="bibr">54</xref>] was used for gene prediction based on effective scaftigs, constructing a gene catalog. Subsequent analyses involved studying the composition or differences in species between samples based on clean reads using MetaPhlAn2 (v. 2.6.0) software [<xref rid="imt270044-bib-0055" ref-type="bibr">55</xref>].</p></sec><sec id="imt270044-sec-0240"><title>LC‐MS detection of the content of soybean saponins in egg yolks</title><p>The chromatography and mass spectrometry analyses were performed using UPLC (SHIMADZU, Nexera, X2) and MS/MS (Applied Biosystems, 4500, QTRAP), respectively. Substance identification relied on secondary mass spectrometry data from the MetWare Database (MWDB) for qualitative analysis. The triple quadrupole mass spectrometer's multiple reaction monitoring (MRM) mode was used for quantification. Analyst 1.6.3 software processed the mass spectrometry data, generated MRM metabolite detection chromatograms, and analyzed the total ion chromatograms to identify the SS product.</p></sec><sec id="imt270044-sec-0250"><title>Metabolic profiling of the newly hatched chick's meconium</title><p>Due to the elevated lipid content found in the yolk sac, we extended our investigation to perform a nontargeted metabolomic analysis on meconium for the identification of distinct bacterial metabolites. Meconium metabolites were subjected to untargeted metabolomics analysis using an Agilent 1200 series high‐performance liquid chromatography system (Agilent Technologies). The metabolites of serum at different time points were assessed using OPLS‐DA using the Majorbio Cloud platform (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cloud.majorbio.com" ext-link-type="uri">https://cloud.majorbio.com</ext-link>). (v1.24.0). The VIP was calculated, reflecting the loading weight and the response variability explained by this component. KEGG Pathway analysis of metabolites in each cluster was performed using the Majorbio Cloud platform.</p></sec><sec id="imt270044-sec-0260"><title>Assessment the impact of soya saponin on the growth of <italic toggle="yes">B. adolescentis</italic>
+</title><p>
+<italic toggle="yes">Bifidobacterium adolescentis</italic> was introduced into Reinforced Clostridium Medium, supplemented with 200 mg/L of soyasaponin (as determined in previous concentration gradient experiments), as well as 80 mg/L of soyasapogenol E, soyasapogenol F, or soyasaponin Ba (98% purity, Shanghai Yuanye Bio‐Technology) and incubated anaerobically for 24 h. Samples were obtained at the 24‐h mark, and the optical density at 600 nm was assessed using a microplate reader (BioTek Epoch2). Following centrifugation at 2000 rpm for 8 min, the resultant supernatant was utilized for GABA content analysis using the γ‐Aminobutyric Acid (GABA) Colorimetric Assay Kit E‐BC‐K852‐M (Elabscience Biotechnology Co., Ltd.), and GAD (EC 4.1.1.15) assay kit (JL‐T0864; Jonlnbio).</p></sec><sec id="imt270044-sec-0270"><title>Statistical analysis</title><p>Statistical analysis was conducted using SPSS 24.0. Unpaired two‐tailed Student's <italic toggle="yes">t</italic>‐test was employed to assess significant differences between the two groups. For datasets encompassing more than two groups, a one‐way analysis of variance was performed, followed by Duncan's multiple comparisons test. The presentation of data is in the form of means ± SEM. Significance levels were denoted as ** for <italic toggle="yes">p</italic> &lt; 0.05, and *** for <italic toggle="yes">p</italic> &lt; 0.01, indicating statistical significance.</p></sec></sec><sec id="imt270044-sec-0280"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Mingkun Gao</bold>: Software; data curation; investigation; validation; formal analysis; writing—original draft; methodology; visualization. <bold>Shu Chen</bold>: Data curation; investigation. <bold>Hao Fan</bold>: Methodology. <bold>Peng Li</bold>: Methodology; investigation. <bold>Aiqiao Liu</bold>: Funding acquisition; methodology; resources. <bold>Dongli Li</bold>: Funding acquisition; methodology; resources. <bold>Xiaomin Li</bold>: Investigation; methodology. <bold>Yongfei Hu</bold>: Writing—review and editing; Conceptualization; methodology; supervision. <bold>Guofeng Han</bold>: Resources. <bold>Yuming Guo</bold>: Conceptualization; supervision; writing—review and editing; funding acquisition; project administration. <bold>Zengpeng Lv</bold>: Conceptualization; funding acquisition; writing—review and editing; project administration; supervision.</p></sec><sec sec-type="COI-statement" id="imt270044-sec-0300"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no conflicts of interest.</p></sec><sec id="imt270044-sec-0330"><title>ETHICS STATEMENT</title><p>The experimental protocols involving animals were authorized by the Animal Care and Use Committee of China Agricultural University (Approval No. AW01703202‐1‐6).</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="imt270044-suppl-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1.</bold> Maternal microbes transfer to the eggshell and yolk sac.</p><p>
+<bold>Figure S2.</bold> The shared bacterial genera between maternal and offspring, as well as among different embryonic compartments.</p><p>
+<bold>Figure S3.</bold> The heritability and significant variants of the phenotype in maternal and offspring.</p><p>
+<bold>Figure S4.</bold> Differential bacteria in breeder chicken's intestine, magnum, and cloaca.</p><p>
+<bold>Figure S5.</bold> Impact of dietary soyasaponin supplementation on the health of the intestinal and reproductive tracts in broiler breeders.</p><p>
+<bold>Figure S6.</bold> Intestinal microbiota at 7 days in broiler chicken offspring.</p><p>
+<bold>Figure S7.</bold> D1 offspring intestinal immune fluorescence results.</p><p>
+<bold>Figure S8.</bold> Metabolomic structure of meconium.</p><p>
+<bold>Figure S9.</bold> In‐ovo injection results.</p><p>
+<bold>Figure S10.</bold>
+<italic toggle="yes">Bifidobacterium</italic> levels from embryonic stage to 7 days post‐hatch.</p><p>
+<bold>Figure S11.</bold> In‐ovo injection and co‐culture results.</p><p>
+<bold>Figure S12.</bold> Flow diagram.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="IMT2-4-e70044-s001.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="imt270044-suppl-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1.</bold> The number of SNP sites associated with shared bacteria between maternal and offspring.</p><p>
+<bold>Table S2.</bold> Identification of co‐localized variations in <italic toggle="yes">Bifidobacterium</italic> transmitted from maternal to offspring on chr3.</p><p>
+<bold>Table S3.</bold> Identification of co‐localized variations in <italic toggle="yes">Bifidobacterium</italic> transmitted from maternal to offspring on chr11.</p><p>
+<bold>Table S4.</bold> KEGG enrichment of genetic variants associated with <italic toggle="yes">Lactobacillus</italic>.</p><p>
+<bold>Table S5.</bold> KEGG enrichment of genetic variants associated with <italic toggle="yes">Bifidobacteria</italic>.</p><p>
+<bold>Table S6.</bold> Table composition and nutrient levels of basal diet (air‐dry basis).</p><p>
+<bold>Table S7.</bold> Sequences of the oligonucleotide primers used for quantitative real‐time.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="IMT2-4-e70044-s002.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="imt270044-sec-0290"><title>ACKNOWLEDGMENTS</title><p>We sincerely thank each author and all the other members of the laboratory for their invaluable assistance and contributions to this study. This study was supported by the Natural Science Foundation of Sichuan, China (2025ZNSFSC0978), National Key Research and Development Program of China (2022YFD1300403), China Agriculture Research System Program (CARS‐41), and 2115 Talent Development Program of China Agricultural University.</p></ack><sec sec-type="data-availability" id="imt270044-sec-0320"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are openly available in NCBI at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/" ext-link-type="uri" specific-use="software is-supplemented-by">https://www.ncbi.nlm.nih.gov/</ext-link>, reference number PRJNA1077308. The 16S rRNA gene sequencing and Metagenomics sequencing data generated and analyzed during the current study are available in the NCBI primary data archive with accession number (PRJNA1077308, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA1077308" ext-link-type="uri" specific-use="software is-supplemented-by">https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA1077308</ext-link>). The metabolomics data reported in this paper have been deposited in the OMIX, China National Center for Bioinformation/Beijing Institute of Genomics, Chinese Academy of Sciences (OMIX009784, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ngdc.cncb.ac.cn/omix/release/OMIX009784" ext-link-type="uri" specific-use="software is-supplemented-by">https://ngdc.cncb.ac.cn/omix/release/OMIX009784</ext-link>). The data and scripts for analysis and visualization are saved in GitHub <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/erzhangao/mkiMeta" ext-link-type="uri" specific-use="software is-supplemented-by">https://github.com/erzhangao/mkiMeta</ext-link>. Supplementary materials (figures, tables, graphical abstract, slides, videos, Chinese translated version, and update materials) may be found in the online DOI or iMeta Science <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.imeta.science/" ext-link-type="uri" specific-use="software is-supplemented-by">http://www.imeta.science/</ext-link>.</p></sec><ref-list content-type="cited-references" id="imt270044-bibl-0001"><title>REFERENCES</title><ref id="imt270044-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="imt270044-cit-0001">
+<string-name name-style="western">
+<surname>Vuong</surname>, <given-names>Helen E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Geoffrey N.</given-names>
+<surname>Pronovost</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Drake W.</given-names>
+<surname>Williams</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Elena J. L.</given-names>
+<surname>Coley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Emily L.</given-names>
+<surname>Siegler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Austin</given-names>
+<surname>Qiu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Maria</given-names>
+<surname>Kazantsev</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>The Maternal Microbiome Modulates Fetal Neurodevelopment in Mice</article-title>.” <source>Nature</source>
+<volume>586</volume>: <fpage>281</fpage>–<lpage>286</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-020-2745-3</pub-id>
+<pub-id pub-id-type="pmid">32968276</pub-id>
+<pub-id pub-id-type="pmcid">PMC7554197</pub-id></mixed-citation></ref><ref id="imt270044-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="imt270044-cit-0002">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Cunzheng</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Yuzhu</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Ruqiao</given-names>
+<surname>Duan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yiming</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Haonan</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jindong</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Tao</given-names>
+<surname>Zhang</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Preconception Maternal Gut Dysbiosis Affects Enteric Nervous System Development and Disease Susceptibility in Offspring via the GPR41–GDNF/RET/SOX10 Signaling Pathway</article-title>.” <source>iMeta</source>
+<volume>4</volume>: <elocation-id>e70012</elocation-id>. <pub-id pub-id-type="doi">10.1002/imt2.70012</pub-id>
+<pub-id pub-id-type="pmid">40236770</pub-id>
+<pub-id pub-id-type="pmcid">PMC11995169</pub-id></mixed-citation></ref><ref id="imt270044-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="imt270044-cit-0003">
+<string-name name-style="western">
+<surname>Vatanen</surname>, <given-names>Tommi</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Karolina S.</given-names>
+<surname>Jabbar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Terhi</given-names>
+<surname>Ruohtula</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jarno</given-names>
+<surname>Honkanen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Julian</given-names>
+<surname>Avila‐Pacheco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Heli</given-names>
+<surname>Siljander</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Martin</given-names>
+<surname>Stražar</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Mobile Genetic Elements From the Maternal Microbiome Shape Infant Gut Microbial Assembly and Metabolism</article-title>.” <source>Cell</source>
+<volume>185</volume>: <fpage>4921</fpage>–<lpage>4936.e15</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2022.11.023</pub-id>
+<pub-id pub-id-type="pmid">36563663</pub-id>
+<pub-id pub-id-type="pmcid">PMC9869402</pub-id></mixed-citation></ref><ref id="imt270044-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="imt270044-cit-0004">
+<string-name name-style="western">
+<surname>Pronovost</surname>, <given-names>Geoffrey N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Kristie B.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Elena J. L.</given-names>
+<surname>Coley‐O'rourke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Sahil S.</given-names>
+<surname>Telang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Angela S.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Helen E.</given-names>
+<surname>Vuong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Drake W.</given-names>
+<surname>Williams</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>The Maternal Microbiome Promotes Placental Development in Mice</article-title>.” <source>Science Advances</source>
+<volume>9</volume>: <elocation-id>eadk1887</elocation-id>. <pub-id pub-id-type="doi">10.1126/sciadv.adk1887</pub-id>
+<pub-id pub-id-type="pmid">37801498</pub-id>
+<pub-id pub-id-type="pmcid">PMC10558122</pub-id></mixed-citation></ref><ref id="imt270044-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="imt270044-cit-0005">
+<string-name name-style="western">
+<surname>Connors</surname>, <given-names>Thomas J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Rei</given-names>
+<surname>Matsumoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Shivali</given-names>
+<surname>Verma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Peter A.</given-names>
+<surname>Szabo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Rebecca</given-names>
+<surname>Guyer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Joshua</given-names>
+<surname>Gray</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zicheng</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Site‐Specific Development and Progressive Maturation of Human Tissue‐Resident Memory T Cells Over Infancy and Childhood</article-title>.” <source>Immunity</source>
+<volume>56</volume>: <fpage>1894</fpage>–<lpage>1909.e5</lpage>. <pub-id pub-id-type="doi">10.1016/j.immuni.2023.06.008</pub-id>
+<pub-id pub-id-type="pmid">37421943</pub-id>
+<pub-id pub-id-type="pmcid">PMC10527943</pub-id></mixed-citation></ref><ref id="imt270044-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="imt270044-cit-0006">
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>Xinming</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Qingying</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Tao</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yunlong</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Qu</given-names>
+<surname>Cheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Wanqiu</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Qinglong</given-names>
+<surname>Wu</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Infant Age Inversely Correlates With Gut Carriage of Resistance Genes, Reflecting Modifications in Microbial Carbohydrate Metabolism During Early Life</article-title>.” <source>iMeta</source>
+<volume>3</volume>: <elocation-id>e169</elocation-id>. <pub-id pub-id-type="doi">10.1002/imt2.169</pub-id>
+<pub-id pub-id-type="pmid">38882494</pub-id>
+<pub-id pub-id-type="pmcid">PMC11170968</pub-id></mixed-citation></ref><ref id="imt270044-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="imt270044-cit-0007">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Chenguang</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Huifeng</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Lei</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yue</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xiaodong</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Juan</given-names>
+<surname>Du</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Åsa</given-names>
+<surname>Sjöling</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Junhu</given-names>
+<surname>Yao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Shengru</given-names>
+<surname>Wu</surname>
+</string-name>. <year>2023</year>. “<article-title>An Overview of Host‐derived Molecules That Interact With Gut Microbiota</article-title>.” <source>iMeta</source>
+<volume>2</volume>: <fpage>e88</fpage>. <pub-id pub-id-type="doi">10.1002/imt2.88</pub-id>
+<pub-id pub-id-type="pmid">38868433</pub-id>
+<pub-id pub-id-type="pmcid">PMC10989792</pub-id></mixed-citation></ref><ref id="imt270044-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="imt270044-cit-0008">
+<string-name name-style="western">
+<surname>Stoddard</surname>, <given-names>Mary Caswell</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Eehou</given-names>
+<surname>Yong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Derya</given-names>
+<surname>Akkaynak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Catherine</given-names>
+<surname>Sheard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Joseph A.</given-names>
+<surname>Tobias</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Mahadevan</surname>
+</string-name>. <year>2017</year>. “<article-title>Avian Egg Shape: Form, Function, and Evolution</article-title>.” <source>Science</source>
+<volume>356</volume>: <fpage>1249</fpage>–<lpage>1254</lpage>. <pub-id pub-id-type="doi">10.1126/science.aaj1945</pub-id>
+<pub-id pub-id-type="pmid">28642430</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="imt270044-cit-0009">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>Sangwon</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Tae‐Min</given-names>
+<surname>La</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Hong‐Jae</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>In‐Soo</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Chang‐Seon</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Seung‐Yong</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Joong‐Bok</given-names>
+<surname>Lee</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Sang‐Won</given-names>
+<surname>Lee</surname>
+</string-name>. <year>2019</year>. “<article-title>Characterization of Microbial Communities in the Chicken Oviduct and the Origin of Chicken Embryo Gut Microbiota</article-title>.” <source>Scientific Reports</source>
+<volume>9</volume>: <fpage>6838</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-019-43280-w</pub-id>
+<pub-id pub-id-type="pmid">31048728</pub-id>
+<pub-id pub-id-type="pmcid">PMC6497628</pub-id></mixed-citation></ref><ref id="imt270044-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="imt270044-cit-0010">
+<string-name name-style="western">
+<surname>Ding</surname>, <given-names>Peng</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Yue</given-names>
+<surname>Tong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Huichao</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xin</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jiangjun</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xi</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zehe</given-names>
+<surname>Song</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Haihan</given-names>
+<surname>Zhang</surname>
+</string-name>. <year>2021</year>. “<article-title>Dynamic Changes of Yolk Microbiota in Yellow‐Feathered Broiler and Its Role on Early Colonization of Intestinal Microbiota During the Embryonic Stage</article-title>.” <source>Scientia Agricultura Sinica</source>
+<volume>55</volume>: <fpage>2837</fpage>–<lpage>2849</lpage>. <pub-id pub-id-type="doi">10.3864/j.issn.0578-1752.2022.14.013</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="imt270044-cit-0011">
+<string-name name-style="western">
+<surname>Jin</surname>, <given-names>Jiaming</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Qianqian</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Fangren</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Junying</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Ning</given-names>
+<surname>Yang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Congjiao</given-names>
+<surname>Sun</surname>
+</string-name>. <year>2022</year>. “<article-title>Microbial Composition of Egg Component and Its Association With Hatchability of Laying Hens</article-title>.” <source>Frontiers in Microbiology</source>
+<volume>13</volume>: <elocation-id>943097</elocation-id>. <pub-id pub-id-type="doi">10.3389/fmicb.2022.943097</pub-id>
+<pub-id pub-id-type="pmid">36338054</pub-id>
+<pub-id pub-id-type="pmcid">PMC9632351</pub-id></mixed-citation></ref><ref id="imt270044-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="imt270044-cit-0012">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Shaopu</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. Anthony</given-names>
+<surname>Ryan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Patrick</given-names>
+<surname>Boyaval</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Eugene M.</given-names>
+<surname>Dempsey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. Paul</given-names>
+<surname>Ross</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Catherine</given-names>
+<surname>Stanton</surname>
+</string-name>. <year>2020</year>. “<article-title>Maternal Vertical Transmission Affecting Early‐Life Microbiota Development</article-title>.” <source>Trends In Microbiology</source>
+<volume>28</volume>: <fpage>28</fpage>–<lpage>45</lpage>. <pub-id pub-id-type="doi">10.1016/j.tim.2019.07.010</pub-id>
+<pub-id pub-id-type="pmid">31492538</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="imt270044-cit-0013">
+<string-name name-style="western">
+<surname>Gao</surname>, <given-names>Mingkun</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Jiao</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Zengpeng</given-names>
+<surname>Lv</surname>
+</string-name>. <year>2023</year>. “<article-title>Supplementing Genistein for Breeder Hens Alters the Growth Performance and Intestinal Health of Offspring</article-title>.” <source>Life (Basel)</source>
+<volume>13</volume>: <elocation-id>1468</elocation-id>. <pub-id pub-id-type="doi">10.3390/life13071468</pub-id>
+<pub-id pub-id-type="pmid">37511844</pub-id>
+<pub-id pub-id-type="pmcid">PMC10381885</pub-id></mixed-citation></ref><ref id="imt270044-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="imt270044-cit-0014">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Peng</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Yizhu</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Shaojia</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Bocheng</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yongfa</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Mingkun</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Dazhi</given-names>
+<surname>Tang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Yuming</given-names>
+<surname>Guo</surname>
+</string-name>. <year>2022</year>. “<article-title>Soya Saponin Improves Egg‐Laying Performance and Immune Function of Laying Hens</article-title>.” <source>Journal of Animal Science and Biotechnology</source>
+<volume>12</volume>: <fpage>126</fpage>. <pub-id pub-id-type="doi">10.1186/s40104-021-00647-2</pub-id>
+<pub-id pub-id-type="pmid">34986871</pub-id>
+<pub-id pub-id-type="pmcid">PMC8729039</pub-id></mixed-citation></ref><ref id="imt270044-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="imt270044-cit-0015">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Guihuan</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Wen</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Bahareldin A.</given-names>
+<surname>Abdalla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Hongjia</given-names>
+<surname>Ouyang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jiao</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Fan</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Qinghua</given-names>
+<surname>Nie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Xiquan</given-names>
+<surname>Zhang</surname>
+</string-name>. <year>2017</year>. “<article-title>miRNA‐223 Upregulated by MYOD Inhibits Myoblast Proliferation by Repressing IGF2 and Facilitates Myoblast Differentiation by Inhibiting ZEB1</article-title>.” <source>Cell Death &amp; Disease</source>
+<volume>8</volume>: <elocation-id>e3094</elocation-id>. <pub-id pub-id-type="doi">10.1038/cddis.2017.479</pub-id>
+<pub-id pub-id-type="pmid">28981085</pub-id>
+<pub-id pub-id-type="pmcid">PMC5682648</pub-id></mixed-citation></ref><ref id="imt270044-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="imt270044-cit-0016">
+<string-name name-style="western">
+<surname>Gong</surname>, <given-names>Haizhou</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Taiping</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Min</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Qianran</given-names>
+<surname>Chu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Hainan</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Wuying</given-names>
+<surname>Lang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Lingyu</given-names>
+<surname>Zhu</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Maternal Effects Drive Intestinal Development Beginning in the Embryonic Period on the Basis of Maternal Immune and Microbial Transfer in Chickens</article-title>.” <source>Microbiome</source>
+<volume>11</volume>: <fpage>41</fpage>. <pub-id pub-id-type="doi">10.1186/s40168-023-01490-5</pub-id>
+<pub-id pub-id-type="pmid">36869365</pub-id>
+<pub-id pub-id-type="pmcid">PMC9983169</pub-id></mixed-citation></ref><ref id="imt270044-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="imt270044-cit-0017">
+<string-name name-style="western">
+<surname>Zang</surname>, <given-names>Xinwei</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Huizeng</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Mingyuan</given-names>
+<surname>Xue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Shulin</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Le Luo</given-names>
+<surname>Guan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Jianxin</given-names>
+<surname>Liu</surname>
+</string-name>. <year>2024</year>. “<article-title>Genotype‐Associated Heritable Rumen Bacteria Can be a Stable Microbiota Passed to the Offspring</article-title>.” <source>ISME Communications</source>
+<volume>4</volume>: <elocation-id>ycad020</elocation-id>. <pub-id pub-id-type="doi">10.1093/ismeco/ycad020</pub-id>
+<pub-id pub-id-type="pmid">38328446</pub-id>
+<pub-id pub-id-type="pmcid">PMC10848306</pub-id></mixed-citation></ref><ref id="imt270044-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="imt270044-cit-0018">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Cheng‐Yu</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Chih‐Kuan</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yi‐Ying</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Andrew</given-names>
+<surname>Fang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Grace Tzun‐Wen</given-names>
+<surname>Shaw</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Chih‐Ming</given-names>
+<surname>Hung</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Daryi</given-names>
+<surname>Wang</surname>
+</string-name>. <year>2020</year>. “<article-title>Maternal Gut Microbes Shape the Early‐Life Assembly of Gut Microbiota in Passerine Chicks via Nests</article-title>.” <source>Microbiome</source>
+<volume>8</volume>: <fpage>129</fpage>. <pub-id pub-id-type="doi">10.1186/s40168-020-00896-9</pub-id>
+<pub-id pub-id-type="pmid">32917256</pub-id>
+<pub-id pub-id-type="pmcid">PMC7488855</pub-id></mixed-citation></ref><ref id="imt270044-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="imt270044-cit-0019">
+<string-name name-style="western">
+<surname>van Veelen</surname>, <given-names>H Pieter J</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Joana Falcão</given-names>
+<surname>Salles</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B Irene</given-names>
+<surname>Tieleman</surname>
+</string-name>. <year>2018</year>. “<article-title>Microbiome Assembly of Avian Eggshells and Their Potential as Transgenerational Carriers of Maternal Microbiota</article-title>.” <source>ISME Journal</source>
+<volume>12</volume>: <fpage>1375</fpage>–<lpage>1388</lpage>. <pub-id pub-id-type="doi">10.1038/s41396-018-0067-3</pub-id>
+<pub-id pub-id-type="pmid">29445132</pub-id>
+<pub-id pub-id-type="pmcid">PMC5932060</pub-id></mixed-citation></ref><ref id="imt270044-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="imt270044-cit-0020">
+<string-name name-style="western">
+<surname>Volf</surname>, <given-names>Jiri</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Magdalena</given-names>
+<surname>Crhanova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Daniela</given-names>
+<surname>Karasova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Marcela</given-names>
+<surname>Faldynova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Tereza</given-names>
+<surname>Kubasova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zuzana</given-names>
+<surname>Seidlerova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Alena</given-names>
+<surname>Sebkova</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Eggshell and Feed Microbiota do Not Represent Major Sources of Gut Anaerobes for Chickens in Commercial Production</article-title>.” <source>Microorganisms</source>
+<volume>9</volume>: <elocation-id>1480</elocation-id>. <pub-id pub-id-type="doi">10.3390/microorganisms9071480</pub-id>
+<pub-id pub-id-type="pmid">34361916</pub-id>
+<pub-id pub-id-type="pmcid">PMC8305510</pub-id></mixed-citation></ref><ref id="imt270044-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="imt270044-cit-0021">
+<string-name name-style="western">
+<surname>Jaspan</surname>, <given-names>Heather B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Caroline M.</given-names>
+<surname>Mitchell</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Anna‐Ursula</given-names>
+<surname>Happel</surname>
+</string-name>. <year>2023</year>. “<article-title>The Vagina Question: Can Maternal Vaginal Fluid Impact the Infant Gut Microbiome and Neurodevelopment?</article-title>” <source>Cell Host &amp; Microbe</source>
+<volume>31</volume>: <fpage>1084</fpage>–<lpage>1086</lpage>. <pub-id pub-id-type="doi">10.1016/j.chom.2023.06.007</pub-id>
+<pub-id pub-id-type="pmid">37442096</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="imt270044-cit-0022">
+<string-name name-style="western">
+<surname>Backhed</surname>, <given-names>Fredrik</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Josefine</given-names>
+<surname>Roswall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yangqing</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Qiang</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Huijue</given-names>
+<surname>Jia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Petia</given-names>
+<surname>Kovatcheva‐Datchary</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yin</given-names>
+<surname>Li</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>Dynamics and Stabilization of the Human Gut Microbiome During the First Year of Life</article-title>.” <source>Cell Host &amp; Microbe</source>
+<volume>17</volume>: <fpage>690</fpage>–<lpage>703</lpage>. <pub-id pub-id-type="doi">10.1016/j.chom.2015.04.004</pub-id>
+<pub-id pub-id-type="pmid">25974306</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="imt270044-cit-0023">
+<string-name name-style="western">
+<surname>Wong</surname>, <given-names>Eric A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Zehava</given-names>
+<surname>Uni</surname>
+</string-name>. <year>2021</year>. “<article-title>Centennial Review: The Chicken Yolk Sac Is a Multifunctional Organ</article-title>.” <source>Poultry Science</source>
+<volume>100</volume>: <elocation-id>100821</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.psj.2020.11.004</pub-id>
+<pub-id pub-id-type="pmcid">PMC7936120</pub-id><pub-id pub-id-type="pmid">33518342</pub-id></mixed-citation></ref><ref id="imt270044-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="imt270044-cit-0024">
+<string-name name-style="western">
+<surname>Ding</surname>, <given-names>Peng</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Huichao</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yueyue</given-names>
+<surname>Tong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xi</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xin</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yulong</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Haihan</given-names>
+<surname>Zhang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Zehe</given-names>
+<surname>Song</surname>
+</string-name>. <year>2021</year>. “<article-title>Developmental Change of Yolk Microbiota and Its Role on Early Colonization of Intestinal Microbiota in Chicken Embryo</article-title>.” <source>Animals</source>
+<volume>12</volume>: <elocation-id>16</elocation-id>. <pub-id pub-id-type="doi">10.3390/ani12010016</pub-id>
+<pub-id pub-id-type="pmid">35011123</pub-id>
+<pub-id pub-id-type="pmcid">PMC8749561</pub-id></mixed-citation></ref><ref id="imt270044-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="imt270044-cit-0025">
+<string-name name-style="western">
+<surname>Abdel‐Moneim</surname>, <given-names>Abdel‐Moneim Eid</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Elbaz</given-names>, <surname>Raafat El‐Sayed</surname>
+</string-name>, <string-name name-style="western">
+<surname>Khidr</surname>, <given-names>Faisal Bayoumi</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Ahmed Mohamed</given-names>
+<surname>Elbaz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Raafat El‐Sayed</given-names>
+<surname>Khidr</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Faisal Bayoumi</given-names>
+<surname>Badri</surname>
+</string-name>. <year>2020</year>. “<article-title>Effect of in Ovo Inoculation of Bifidobacterium spp. on Growth Performance, Thyroid Activity, Ileum Histomorphometry, and Microbial Enumeration of Broilers</article-title>.” <source>Probiotics and Antimicrobial Proteins</source>
+<volume>12</volume>: <fpage>873</fpage>–<lpage>882</lpage>. <pub-id pub-id-type="doi">10.1007/s12602-019-09613-x</pub-id>
+<pub-id pub-id-type="pmid">31709505</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="imt270044-cit-0026">
+<string-name name-style="western">
+<surname>Akinyemi</surname>, <given-names>Fisayo T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Jinmei</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Hao</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Ke</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Chuan</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Chengxiao</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yuming</given-names>
+<surname>Zheng</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Dynamic Distribution of Gut Microbiota During Embryonic Development in Chicken</article-title>.” <source>Poultry Science</source>
+<volume>99</volume>: <fpage>5079</fpage>–<lpage>5090</lpage>. <pub-id pub-id-type="doi">10.1016/j.psj.2020.06.016</pub-id>
+<pub-id pub-id-type="pmcid">PMC7598139</pub-id><pub-id pub-id-type="pmid">32988546</pub-id></mixed-citation></ref><ref id="imt270044-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="imt270044-cit-0027">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Tao</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Penghao</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xue</given-names>
+<surname>Bai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Shilin</given-names>
+<surname>Tian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Maosen</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Dong</given-names>
+<surname>Leng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Hua</given-names>
+<surname>Kui</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Vaginal Microbiota Are Associated With In Vitro Fertilization During Female Infertility</article-title>.” <source>iMeta</source>
+<volume>3</volume>: <elocation-id>e185</elocation-id>. <pub-id pub-id-type="doi">10.1002/imt2.185</pub-id>
+<pub-id pub-id-type="pmid">38898981</pub-id>
+<pub-id pub-id-type="pmcid">PMC11183179</pub-id></mixed-citation></ref><ref id="imt270044-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="imt270044-cit-0028">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Xiang</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Dawei</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Boke</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xingwei</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xianjin</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Junwei</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Weichao</given-names>
+<surname>Tu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Yuan</given-names>
+<surname>Shao</surname>
+</string-name>. <year>2020</year>. “<article-title>IMP3 Accelerates the Progression of Prostate Cancer Through Inhibiting PTEN Expression in a SMURF1‐Dependent Way</article-title>.” <source>Journal of Experimental &amp; Clinical Cancer Research</source>
+<volume>39</volume>: <fpage>190</fpage>. <pub-id pub-id-type="doi">10.1186/s13046-020-01657-0</pub-id>
+<pub-id pub-id-type="pmid">32938489</pub-id>
+<pub-id pub-id-type="pmcid">PMC7493339</pub-id><related-article xmlns:xlink="http://www.w3.org/1999/xlink" related-article-type="retraction-forward" ext-link-type="pmc" xlink:href="PMC9843829"/></mixed-citation></ref><ref id="imt270044-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="imt270044-cit-0029">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Wei</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Zhenyu</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zhuohui</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jianrong</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yanliang</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jingyi</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Anguo</given-names>
+<surname>Liu</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Integrating Genome‐ and Transcriptome‐Wide Association Studies to Uncover the Host‐Microbiome Interactions in Bovine Rumen Methanogenesis</article-title>.” <source>iMeta</source>
+<volume>3</volume>: <elocation-id>e234</elocation-id>. <pub-id pub-id-type="doi">10.1002/imt2.234</pub-id>
+<pub-id pub-id-type="pmid">39429883</pub-id>
+<pub-id pub-id-type="pmcid">PMC11487568</pub-id></mixed-citation></ref><ref id="imt270044-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="imt270044-cit-0030">
+<string-name name-style="western">
+<surname>Xiao</surname>, <given-names>Yue</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Qixiao</given-names>
+<surname>Zhai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Hao</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Wei</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Colin</given-names>
+<surname>Hill</surname>
+</string-name>. <year>2021</year>. “<article-title>Gut Colonization Mechanisms of Lactobacillus and Bifidobacterium: An Argument for Personalized Designs</article-title>.” <source>Annual Review of Food Science and Technology</source>
+<volume>12</volume>: <fpage>213</fpage>–<lpage>233</lpage>. <pub-id pub-id-type="doi">10.1146/annurev-food-061120-014739</pub-id>
+<pub-id pub-id-type="pmid">33317320</pub-id></mixed-citation></ref><ref id="imt270044-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="imt270044-cit-0031">
+<string-name name-style="western">
+<surname>Fan</surname>, <given-names>Hao</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Zengpeng</given-names>
+<surname>Lv</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Liping</given-names>
+<surname>Gan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Yuming</given-names>
+<surname>Guo</surname>
+</string-name>. <year>2018</year>. “<article-title>Transcriptomics‐Related Mechanisms of Supplementing Laying Broiler Breeder Hens With Dietary Daidzein to Improve the Immune Function and Growth Performance of Offspring</article-title>.” <source>Journal of Agricultural And Food Chemistry</source>
+<volume>66</volume>: <fpage>2049</fpage>–<lpage>2060</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jafc.7b06069</pub-id>
+<pub-id pub-id-type="pmid">29420022</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="imt270044-cit-0032">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Peng</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Mingkun</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jiahuan</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yizhu</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yongfa</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Shaojia</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zengpeng</given-names>
+<surname>Lv</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Yuming</given-names>
+<surname>Guo</surname>
+</string-name>. <year>2023</year>. “<article-title>Construction of Low Intestinal Bacteria Model and Its Effect on Laying Performance and Immune Function of Laying Hens</article-title>.” <source>Poultry Science</source>
+<volume>102</volume>: <elocation-id>102327</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.psj.2022.102327</pub-id>
+<pub-id pub-id-type="pmcid">PMC9975688</pub-id><pub-id pub-id-type="pmid">36812879</pub-id></mixed-citation></ref><ref id="imt270044-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="imt270044-cit-0033">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Chen</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Xiaolei</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Weixia</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Huanzi</given-names>
+<surname>Zhong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Juanjuan</given-names>
+<surname>Dai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zhou</given-names>
+<surname>Lan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Fei</given-names>
+<surname>Li</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>The Microbiota Continuum Along the Female Reproductive Tract and Its Relation to Uterine‐Related Diseases</article-title>.” <source>Nature Communications</source>
+<volume>8</volume>: <fpage>875</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-017-00901-0</pub-id>
+<pub-id pub-id-type="pmcid">PMC5645390</pub-id><pub-id pub-id-type="pmid">29042534</pub-id></mixed-citation></ref><ref id="imt270044-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="imt270044-cit-0034">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>Peng</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Mingkun</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Bochen</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yongfa</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Shaojia</given-names>
+<surname>Yan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jiaqi</given-names>
+<surname>Lei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yizhu</given-names>
+<surname>Zhao</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Fecal Microbiota Transplantation Reshapes the Physiological Function of the Intestine in Antibiotic‐Treated Specific Pathogen‐Free Birds</article-title>.” <source>Frontiers in Immunology</source>
+<volume>13</volume>: <elocation-id>884615</elocation-id>. <pub-id pub-id-type="doi">10.3389/fimmu.2022.884615</pub-id>
+<pub-id pub-id-type="pmid">35812374</pub-id>
+<pub-id pub-id-type="pmcid">PMC9261465</pub-id></mixed-citation></ref><ref id="imt270044-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="imt270044-cit-0035">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Bo</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Yangmiao</given-names>
+<surname>Ye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Weiwei</given-names>
+<surname>Ye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Vanja</given-names>
+<surname>Perčulija</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Han</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yiyang</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yu</given-names>
+<surname>Li</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Two HEPN Domains Dictate CRISPR RNA Maturation and Target Cleavage in Cas13d</article-title>.” <source>Nature Communications</source>
+<volume>10</volume>: <fpage>2544</fpage>. <pub-id pub-id-type="doi">10.1038/s41467-019-10507-3</pub-id>
+<pub-id pub-id-type="pmcid">PMC6559982</pub-id><pub-id pub-id-type="pmid">31186424</pub-id></mixed-citation></ref><ref id="imt270044-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="imt270044-cit-0036">
+<string-name name-style="western">
+<surname>Okamoto</surname>, <given-names>Mayuko</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Ryo</given-names>
+<surname>Sasaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Koki</given-names>
+<surname>Ikeda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Kasumi</given-names>
+<surname>Doi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Fumiya</given-names>
+<surname>Tatsumi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Kenzi</given-names>
+<surname>Oshima</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Takaaki</given-names>
+<surname>Kojima</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>FcRY Is a Key Molecule Controlling Maternal Blood IgY Transfer to Yolks During Egg Development in Avian Species</article-title>.” <source>Frontiers in Immunology</source>
+<volume>15</volume>: <elocation-id>1305587</elocation-id>. <pub-id pub-id-type="doi">10.3389/fimmu.2024.1305587</pub-id>
+<pub-id pub-id-type="pmid">38487530</pub-id>
+<pub-id pub-id-type="pmcid">PMC10938909</pub-id></mixed-citation></ref><ref id="imt270044-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="imt270044-cit-0037">
+<string-name name-style="western">
+<surname>van der Wagt</surname>, <given-names>Ilonka</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Ingrid C.</given-names>
+<surname>de Jong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Malcolm A.</given-names>
+<surname>Mitchell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Roos</given-names>
+<surname>Molenaar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Henry</given-names>
+<surname>van den Brand</surname>
+</string-name>. <year>2020</year>. “<article-title>A Review on Yolk Sac Utilization in Poultry</article-title>.” <source>Poultry Science</source>
+<volume>99</volume>: <fpage>2162</fpage>–<lpage>2175</lpage>. <pub-id pub-id-type="doi">10.1016/j.psj.2019.11.041</pub-id>
+<pub-id pub-id-type="pmcid">PMC7587635</pub-id><pub-id pub-id-type="pmid">32241502</pub-id></mixed-citation></ref><ref id="imt270044-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="imt270044-cit-0038">
+<string-name name-style="western">
+<surname>Xiao</surname>, <given-names>Liwen</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Fangqing</given-names>
+<surname>Zhao</surname>
+</string-name>. <year>2023</year>. “<article-title>Microbial Transmission, Colonisation and Succession: From Pregnancy to Infancy</article-title>.” <source>Gut</source>
+<volume>72</volume>: <fpage>772</fpage>–<lpage>786</lpage>. <pub-id pub-id-type="doi">10.1136/gutjnl-2022-328970</pub-id>
+<pub-id pub-id-type="pmid">36720630</pub-id>
+<pub-id pub-id-type="pmcid">PMC10086306</pub-id></mixed-citation></ref><ref id="imt270044-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="imt270044-cit-0039">
+<string-name name-style="western">
+<surname>Mahmoud</surname>, <given-names>K. Z.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>F. W.</given-names>
+<surname>Edens</surname>
+</string-name>. <year>2012</year>. “<article-title>Breeder Age Affects Small Intestine Development of Broiler Chicks With Immediate or Delayed Access to Feed</article-title>.” <source>British Poultry Science</source>
+<volume>53</volume>: <fpage>32</fpage>–<lpage>41</lpage>. <pub-id pub-id-type="doi">10.1080/00071668.2011.652596</pub-id>
+<pub-id pub-id-type="pmid">22404802</pub-id></mixed-citation></ref><ref id="imt270044-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="imt270044-cit-0040">
+<string-name name-style="western">
+<surname>Conway</surname>, <given-names>Kara L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Petric</given-names>
+<surname>Kuballa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Joo–Hye</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Khushbu K.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Adam B.</given-names>
+<surname>Castoreno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Omer H.</given-names>
+<surname>Yilmaz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Humberto B.</given-names>
+<surname>Jijon</surname>
+</string-name>, et al. <year>2013</year>. “<article-title>Atg16l1 Is Required for Autophagy in Intestinal Epithelial Cells and Protection of Mice From Salmonella Infection</article-title>.” <source>Gastroenterology</source>
+<volume>145</volume>: <fpage>1347</fpage>–<lpage>1357</lpage>. <pub-id pub-id-type="doi">10.1053/j.gastro.2013.08.035</pub-id>
+<pub-id pub-id-type="pmid">23973919</pub-id>
+<pub-id pub-id-type="pmcid">PMC3840157</pub-id></mixed-citation></ref><ref id="imt270044-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="imt270044-cit-0041">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Cuiyu</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Yuping</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Junjie</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Nannan</given-names>
+<surname>Ning</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Haining</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Wenyang</given-names>
+<surname>Jiang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Xin</given-names>
+<surname>Yu</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Inhibition of GABAA Receptors in Intestinal Stem Cells Prevents Chemoradiotherapy‐Induced Intestinal Toxicity</article-title>.” <source>Journal of Experimental Medicine</source>
+<volume>219</volume>: <elocation-id>e20220541</elocation-id>. <pub-id pub-id-type="doi">10.1084/jem.20220541</pub-id>
+<pub-id pub-id-type="pmid">36125780</pub-id>
+<pub-id pub-id-type="pmcid">PMC9499828</pub-id></mixed-citation></ref><ref id="imt270044-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="imt270044-cit-0042">
+<string-name name-style="western">
+<surname>Strandwitz</surname>, <given-names>Philip</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Ki Hyun</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Darya</given-names>
+<surname>Terekhova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Joanne K.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Anukriti</given-names>
+<surname>Sharma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jennifer</given-names>
+<surname>Levering</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Daniel</given-names>
+<surname>McDonald</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>GABA‐Modulating Bacteria of the Human Gut Microbiota</article-title>.” <source>Nature Microbiology</source>
+<volume>4</volume>: <fpage>396</fpage>–<lpage>403</lpage>. <pub-id pub-id-type="doi">10.1038/s41564-018-0307-3</pub-id>
+<pub-id pub-id-type="pmcid">PMC6384127</pub-id><pub-id pub-id-type="pmid">30531975</pub-id></mixed-citation></ref><ref id="imt270044-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="imt270044-cit-0043">
+<string-name name-style="western">
+<surname>Tang</surname>, <given-names>Xin</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Rudolf</given-names>
+<surname>Jaenisch</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Mriganka</given-names>
+<surname>Sur</surname>
+</string-name>. <year>2021</year>. “<article-title>The Role of GABAergic Signalling in Neurodevelopmental Disorders</article-title>.” <source>Nature Reviews Neuroscience</source>
+<volume>22</volume>: <fpage>290</fpage>–<lpage>307</lpage>. <pub-id pub-id-type="doi">10.1038/s41583-021-00443-x</pub-id>
+<pub-id pub-id-type="pmid">33772226</pub-id>
+<pub-id pub-id-type="pmcid">PMC9001156</pub-id></mixed-citation></ref><ref id="imt270044-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="imt270044-cit-0044">
+<string-name name-style="western">
+<surname>Duranti</surname>, <given-names>Sabrina</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Lorena</given-names>
+<surname>Ruiz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Gabriele Andrea</given-names>
+<surname>Lugli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Héctor</given-names>
+<surname>Tames</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Christian</given-names>
+<surname>Milani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Leonardo</given-names>
+<surname>Mancabelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Walter</given-names>
+<surname>Mancino</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Bifidobacterium Adolescentis as a Key Member of the Human Gut Microbiota in the Production of GABA</article-title>.” <source>Scientific Reports</source>
+<volume>10</volume>: <elocation-id>14112</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41598-020-70986-z</pub-id>
+<pub-id pub-id-type="pmid">32839473</pub-id>
+<pub-id pub-id-type="pmcid">PMC7445748</pub-id></mixed-citation></ref><ref id="imt270044-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="imt270044-cit-0045">
+<string-name name-style="western">
+<surname>Tamés</surname>, <given-names>Héctor</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Carlos</given-names>
+<surname>Sabater</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Abelardo</given-names>
+<surname>Margolles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Lorena</given-names>
+<surname>Ruiz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Patricia</given-names>
+<surname>Ruas‐Madiedo</surname>
+</string-name>. <year>2023</year>. “<article-title>Production of GABA in Milk Fermented by Bifidobacterium Adolescentis Strains Selected on the Bases of Their Technological and Gastrointestinal Performance</article-title>.” <source>Food Research International</source>
+<volume>171</volume>: <elocation-id>113009</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.foodres.2023.113009</pub-id>
+<pub-id pub-id-type="pmid">37330847</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="imt270044-cit-0046">
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Jingle</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Lina</given-names>
+<surname>Qi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Quanwei</given-names>
+<surname>Wei</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Fangxiong</given-names>
+<surname>Shi</surname>
+</string-name>. <year>2022</year>. “<article-title>Maternal Stevioside Supplementation Improves Intestinal Immune Function of Chicken Offspring Potentially via Modulating Gut Microbiota and Down‐Regulating the Promoter Methylation Level of Suppressor of Cytokine Signaling 1 (SOCS1)</article-title>.” <source>Animal Nutrition</source>
+<volume>10</volume>: <fpage>329</fpage>–<lpage>346</lpage>. <pub-id pub-id-type="doi">10.1016/j.aninu.2022.06.002</pub-id>
+<pub-id pub-id-type="pmid">35919247</pub-id>
+<pub-id pub-id-type="pmcid">PMC9307571</pub-id></mixed-citation></ref><ref id="imt270044-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="imt270044-cit-0047">
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Jingle</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Lina</given-names>
+<surname>Qi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Quanwei</given-names>
+<surname>Wei</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Fangxiong</given-names>
+<surname>Shi</surname>
+</string-name>. <year>2021</year>. “<article-title>Maternal Stevioside Supplementation Ameliorates Intestinal Mucosal Damage and Modulates Gut Microbiota in Chicken Offspring Challenged With Lipopolysaccharide</article-title>.” <source>Food &amp; Function</source>
+<volume>12</volume>: <fpage>6014</fpage>–<lpage>6028</lpage>. <pub-id pub-id-type="doi">10.1039/d0fo02871a</pub-id>
+<pub-id pub-id-type="pmid">34036963</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="imt270044-cit-0048">
+<string-name name-style="western">
+<surname>Lv</surname>, <given-names>Zengpeng</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Hao</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Mingkun</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xiaodan</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Guang</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Yuyang</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zhonghua</given-names>
+<surname>Ning</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Yuming</given-names>
+<surname>Guo</surname>
+</string-name>. <year>2024</year>. “<article-title>The Accessible Chromatin Landscape of Lipopolysaccharide‐Induced Systemic Inflammatory Response Identifying Epigenome Signatures and Transcription Regulatory Networks in Chickens</article-title>.” <source>International Journal of Biological Macromolecules</source>
+<volume>266</volume>: <elocation-id>131136</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.ijbiomac.2024.131136</pub-id>
+<pub-id pub-id-type="pmid">38547952</pub-id>
+</mixed-citation></ref><ref id="imt270044-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="imt270044-cit-0049">
+<string-name name-style="western">
+<surname>Gao</surname>, <given-names>Mingkun</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Chaoyong</given-names>
+<surname>Liao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jianyang</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zhonghua</given-names>
+<surname>Ning</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zengpeng</given-names>
+<surname>Lv</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Yuming</given-names>
+<surname>Guo</surname>
+</string-name>. <year>2024</year>. “<article-title>Probiotic Cocktails Accelerate Baicalin Metabolism in the Ileum to Modulate Intestinal Health in Broiler Chickens</article-title>.” <source>Journal of Animal Science and Biotechnology</source>
+<volume>15</volume>: <fpage>25</fpage>. <pub-id pub-id-type="doi">10.1186/s40104-023-00974-6</pub-id>
+<pub-id pub-id-type="pmid">38369501</pub-id>
+<pub-id pub-id-type="pmcid">PMC10874562</pub-id></mixed-citation></ref><ref id="imt270044-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="imt270044-cit-0050">
+<string-name name-style="western">
+<surname>Segata</surname>, <given-names>Nicola</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Jacques</given-names>
+<surname>Izard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Levi</given-names>
+<surname>Waldron</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Dirk</given-names>
+<surname>Gevers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Larisa</given-names>
+<surname>Miropolsky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Wendy S.</given-names>
+<surname>Garrett</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Curtis</given-names>
+<surname>Huttenhower</surname>
+</string-name>. <year>2011</year>. “<article-title>Metagenomic Biomarker Discovery and Explanation</article-title>.” <source>Genome Biology</source>
+<volume>12</volume>: <elocation-id>R60</elocation-id>. <pub-id pub-id-type="doi">10.1186/gb-2011-12-6-r60</pub-id>
+<pub-id pub-id-type="pmid">21702898</pub-id>
+<pub-id pub-id-type="pmcid">PMC3218848</pub-id></mixed-citation></ref><ref id="imt270044-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="imt270044-cit-0051">
+<string-name name-style="western">
+<surname>Purcell</surname>, <given-names>Shaun</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Benjamin</given-names>
+<surname>Neale</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Kathe</given-names>
+<surname>Todd‐Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Lori</given-names>
+<surname>Thomas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Manuel A. R.</given-names>
+<surname>Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>David</given-names>
+<surname>Bender</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Julian</given-names>
+<surname>Maller</surname>
+</string-name>, et al. <year>2007</year>. “<article-title>PLINK: A Tool Set for Whole‐Genome Association and Population‐Based Linkage Analyses</article-title>.” <source>The American Journal of Human Genetics</source>
+<volume>81</volume>: <fpage>559</fpage>–<lpage>575</lpage>. <pub-id pub-id-type="doi">10.1086/519795</pub-id>
+<pub-id pub-id-type="pmid">17701901</pub-id>
+<pub-id pub-id-type="pmcid">PMC1950838</pub-id></mixed-citation></ref><ref id="imt270044-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="imt270044-cit-0052">
+<string-name name-style="western">
+<surname>Manichaikul</surname>, <given-names>Ani</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Josyf C.</given-names>
+<surname>Mychaleckyj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Stephen S.</given-names>
+<surname>Rich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Kathy</given-names>
+<surname>Daly</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Michèle</given-names>
+<surname>Sale</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Wei‐Min</given-names>
+<surname>Chen</surname>
+</string-name>. <year>2010</year>. “<article-title>Robust Relationship Inference in Genome‐Wide Association Studies</article-title>.” <source>Bioinformatics</source>
+<volume>26</volume>: <fpage>2867</fpage>–<lpage>2873</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btq559</pub-id>
+<pub-id pub-id-type="pmid">20926424</pub-id>
+<pub-id pub-id-type="pmcid">PMC3025716</pub-id></mixed-citation></ref><ref id="imt270044-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="imt270044-cit-0053">
+<string-name name-style="western">
+<surname>Yin</surname>, <given-names>Lilin</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Haohao</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zhenshuang</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Jingya</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Dong</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Zhiwu</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Xiaohui</given-names>
+<surname>Yuan</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>rMVP: A Memory‐Efficient, Visualization‐Enhanced, and Parallel‐Accelerated Tool for Genome‐Wide Association Study</article-title>.” <source>Genomics, Proteomics &amp; Bioinformatics</source>
+<volume>19</volume>: <fpage>619</fpage>–<lpage>628</lpage>. <pub-id pub-id-type="doi">10.1016/j.gpb.2020.10.007</pub-id>
+<pub-id pub-id-type="pmcid">PMC9040015</pub-id><pub-id pub-id-type="pmid">33662620</pub-id></mixed-citation></ref><ref id="imt270044-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="imt270044-cit-0054">
+<string-name name-style="western">
+<surname>Noguchi</surname>, <given-names>Hideki</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Jungho</given-names>
+<surname>Park</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Toshihisa</given-names>
+<surname>Takagi</surname>
+</string-name>. <year>2006</year>. “<article-title>MetaGene: Prokaryotic Gene Finding From Environmental Genome Shotgun Sequences</article-title>.” <source>Nucleic Acids Research</source>
+<volume>34</volume>: <fpage>5623</fpage>–<lpage>5630</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkl723</pub-id>
+<pub-id pub-id-type="pmid">17028096</pub-id>
+<pub-id pub-id-type="pmcid">PMC1636498</pub-id></mixed-citation></ref><ref id="imt270044-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="imt270044-cit-0055">
+<string-name name-style="western">
+<surname>Truong</surname>, <given-names>Duy Tin</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Eric A.</given-names>
+<surname>Franzosa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Timothy L.</given-names>
+<surname>Tickle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Matthias</given-names>
+<surname>Scholz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>George</given-names>
+<surname>Weingart</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Edoardo</given-names>
+<surname>Pasolli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Adrian</given-names>
+<surname>Tett</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Curtis</given-names>
+<surname>Huttenhower</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Nicola</given-names>
+<surname>Segata</surname>
+</string-name>. <year>2015</year>. “<article-title>MetaPhlAn2 for Enhanced Metagenomic Taxonomic Profiling</article-title>.” <source>Nature Methods</source>
+<volume>12</volume>: <fpage>902</fpage>–<lpage>903</lpage>. <pub-id pub-id-type="doi">10.1038/nmeth.3589</pub-id>
+<pub-id pub-id-type="pmid">26418763</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>

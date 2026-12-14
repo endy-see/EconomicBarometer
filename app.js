@@ -3,9 +3,12 @@ import {
   disposeSixDimCharts,
   renderBookMindmapChart,
   renderChart,
+  renderDailyMarketChart,
+  setDailyMarketZoomDays,
   renderCompoundGrowthChart,
   renderForecastChart,
   renderMacroStrategyCharts,
+  renderMarketBottomCharts,
   renderSixDimBondChart,
   renderSixDimEconomyChart,
   renderSixDimMarginBalChart,
@@ -46,6 +49,7 @@ const dom = {
   paperDetailView: document.getElementById('paper-detail-view'),
   macroStrategyView: document.getElementById('macro-strategy-view'),
   indexValuationView: document.getElementById('index-valuation-view'),
+  marketBottomView: document.getElementById('market-bottom-view'),
   myEbookView: document.getElementById('my-ebook-view'),
   ebookJumpBookmarkBtn: document.getElementById('ebook-jump-bookmark-btn'),
   chartSection: document.getElementById('chart-section'),
@@ -272,10 +276,86 @@ function renderTertiaryTabs() {
   }
 }
 
+let _funcMedBgPollTimer = null;
+let _funcMedLastCompleted = -1;
+let _funcMedBgTriggeredForVisit = false;
+
+function stopFuncMedBgPoll() {
+  if (_funcMedBgPollTimer) {
+    clearInterval(_funcMedBgPollTimer);
+    _funcMedBgPollTimer = null;
+  }
+}
+
+async function refreshFuncMedSidebarSilently() {
+  try {
+    const resp = await fetch('/api/catalog');
+    if (!resp.ok) return;
+    const nextCat = await resp.json();
+    state.catalog = nextCat;
+    if (state.domainId === 'mine' && state.categoryId === 'functional-medicine') {
+      renderNavList(false);
+    }
+  } catch (_) {
+    // Silent background refresh
+  }
+}
+
+function startFuncMedBgPoll() {
+  if (_funcMedBgPollTimer) return;
+  _funcMedBgPollTimer = setInterval(async () => {
+    try {
+      const resp = await fetch('/api/papers/translate-status');
+      if (!resp.ok) return;
+      const st = await resp.json();
+      if (typeof st.completed === 'number' && st.completed !== _funcMedLastCompleted) {
+        _funcMedLastCompleted = st.completed;
+        await refreshFuncMedSidebarSilently();
+      }
+      if (!st.running) {
+        stopFuncMedBgPoll();
+      }
+    } catch (_) {
+      // Ignore transient poll errors
+    }
+  }, 5000);
+}
+
+async function triggerFuncMedBackgroundTranslation(forceTrigger = false) {
+  if (state.domainId !== 'mine' || state.categoryId !== 'functional-medicine') {
+    _funcMedBgTriggeredForVisit = false;
+    return;
+  }
+  if (_funcMedBgTriggeredForVisit && !forceTrigger) return;
+  _funcMedBgTriggeredForVisit = true;
+  try {
+    const resp = await fetch('/api/papers/translate-missing', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: '{}',
+    });
+    if (!resp.ok) return;
+    const st = await resp.json();
+    _funcMedLastCompleted = st.completed ?? 0;
+    if (st.running || st.started) {
+      startFuncMedBgPoll();
+    }
+  } catch (_) {
+    // Silent background trigger
+  }
+}
+
 function renderNavList(autoSelectFirst = false) {
   const cat = getActiveCategory();
   dom.addHoldingBtn.hidden = !(state.domainId === 'mine' && cat?.editable);
   if (!cat) return;
+
+  const isFuncMed = state.domainId === 'mine' && state.categoryId === 'functional-medicine';
+  if (isFuncMed) {
+    triggerFuncMedBackgroundTranslation(false);
+  } else {
+    _funcMedBgTriggeredForVisit = false;
+  }
 
   const hasSubGroups = Array.isArray(cat.subGroups) && cat.subGroups.length > 0;
   const q = state.filterText.trim().toLowerCase();
@@ -336,7 +416,48 @@ function renderNavList(autoSelectFirst = false) {
       renderNavList(false);
       loadDetail();
     });
-    dom.navList.appendChild(btn);
+
+    if (isFuncMed) {
+      const wrap = document.createElement('div');
+      wrap.className = 'nav-item-wrap';
+      const delBtn = document.createElement('button');
+      delBtn.type = 'button';
+      delBtn.className = 'nav-del-btn';
+      delBtn.title = '看完删除（清除缓存）并从权威期刊补充最新文章';
+      delBtn.setAttribute('aria-label', `删除 ${item.name} 并补充最新文章`);
+      delBtn.textContent = '-';
+      delBtn.addEventListener('click', async (ev) => {
+        ev.stopPropagation();
+        delBtn.disabled = true;
+        delBtn.textContent = '…';
+        try {
+          const resp = await fetch('/api/papers/delete', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ id: item.id }),
+          });
+          if (!resp.ok) {
+            const errData = await resp.json().catch(() => ({}));
+            throw new Error(errData.error || `HTTP ${resp.status}`);
+          }
+          const resData = await resp.json();
+          if (Array.isArray(resData.items)) {
+            cat.items = resData.items;
+          }
+          const wasActive = state.itemId === item.id;
+          renderNavList(wasActive);
+          triggerFuncMedBackgroundTranslation(true);
+        } catch (err) {
+          delBtn.disabled = false;
+          delBtn.textContent = '-';
+          alert(`删除失败：${err.message || err}`);
+        }
+      });
+      wrap.append(btn, delBtn);
+      dom.navList.appendChild(wrap);
+    } else {
+      dom.navList.appendChild(btn);
+    }
   }
 
   if (autoSelectFirst && state.itemId) {
@@ -2530,18 +2651,6 @@ function paginateEbookChapters(chapters, metrics) {
   return { pages, chapterFirstPage };
 }
 
-function renderBlocksHtml(blocks) {
-  return (blocks || [])
-    .map((b) => {
-      const t = escapeHtml(b.text || '');
-      if (b.type === 'h2') return `<h3 class="ebook-sub-h2">${t}</h3>`;
-      if (b.type === 'h3') return `<h4 class="ebook-sub-h3">${t}</h4>`;
-      if (b.type === 'quote') return `<blockquote class="ebook-quote">${t}</blockquote>`;
-      return `<p class="ebook-para">${t}</p>`;
-    })
-    .join('');
-}
-
 function renderMyEbookView(detail) {
   disposeBookMindmap();
   if (_ebookKeyHandler) {
@@ -2615,6 +2724,62 @@ function renderMyEbookView(detail) {
   let pages = [];
   let chapterFirstPage = new Map();
   let totalPages = 1;
+  // Offsets count UTF-16 units in reading order, independent of how paragraphs wrap or split.
+  const chapterSources = new Map();
+  let bookLength = 0;
+  for (const ch of chapters) {
+    const text = ch.title + (ch.blocks || []).map((b) => b.text || '').join('');
+    chapterSources.set(ch.index, { start: bookLength, text });
+    bookLength += text.length;
+  }
+  let activeAnchor = null;
+
+  function renderPassage(tag, cls, text, start) {
+    let html = escapeHtml(text);
+    if (activeAnchor && activeAnchor.start < start + text.length && activeAnchor.end > start) {
+      const a = Math.max(0, activeAnchor.start - start);
+      const b = Math.min(text.length, activeAnchor.end - start);
+      html = escapeHtml(text.slice(0, a)) + `<mark class="ebook-note-highlight">${escapeHtml(text.slice(a, b))}</mark>` + escapeHtml(text.slice(b));
+    }
+    return `<${tag} class="${cls}" data-eb-start="${start}">${html}</${tag}>`;
+  }
+
+  function renderBlocksHtml(blocks, offset) {
+    return (blocks || []).map((block) => {
+      const text = block.text || '';
+      const start = offset;
+      offset += text.length;
+      if (block.type === 'h2') return renderPassage('h3', 'ebook-sub-h2', text, start);
+      if (block.type === 'h3') return renderPassage('h4', 'ebook-sub-h3', text, start);
+      if (block.type === 'quote') return renderPassage('blockquote', 'ebook-quote', text, start);
+      return renderPassage('p', 'ebook-para', text, start);
+    }).join('');
+  }
+
+  function pageAt(offset) {
+    return pages.findIndex((p) => p.start <= offset && offset < p.end);
+  }
+
+  function noteAnchor(note) {
+    const source = chapterSources.get(Number(note.chapterIdx));
+    if (!source) return null;
+    if (Number.isInteger(note.start) && Number.isInteger(note.end) &&
+        note.start >= source.start && note.start < source.start + source.text.length &&
+        note.start < note.end && note.end <= bookLength) return note;
+
+    // Older notes only stored a whitespace-normalized quote and the page at creation.
+    const quote = (note.text || '').trim();
+    if (!quote) return null;
+    const pattern = quote.split(/\s+/).map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s*');
+    const matches = [];
+    for (const match of source.text.matchAll(new RegExp(pattern, 'g'))) {
+      const start = source.start + match.index;
+      matches.push({ start, end: start + match[0].length });
+    }
+    if (matches.length === 1) return matches[0];
+    const onPage = matches.filter((m) => pageAt(m.start) + 1 === Number(note.pageNo));
+    return onPage.length === 1 ? onPage[0] : null;
+  }
 
   // Persist only display preferences; browsing/skipping pages never alters the user's explicit bookmark.
   const persist = () => {
@@ -2786,15 +2951,16 @@ function renderMyEbookView(detail) {
     introTabBtn.textContent = notes.length ? `简介·笔记(${notes.length})` : '内容简介';
     notesScopeBtn.textContent = rState.showAllNoteChapters ? '仅看有笔记' : '全部章节';
 
-    // Group notes by chapterIdx, each sorted by pageNo ascending
     const grouped = new Map();
     for (const n of notes) {
       const cIdx = Number(n.chapterIdx) || 1;
       if (!grouped.has(cIdx)) grouped.set(cIdx, []);
-      grouped.get(cIdx).push(n);
+      const anchor = noteAnchor(n);
+      const pageNo = anchor ? pageAt(anchor.start) + 1 : Number(n.pageNo) || 1;
+      grouped.get(cIdx).push({ note: n, anchor, pageNo });
     }
     for (const arr of grouped.values()) {
-      arr.sort((a, b) => (Number(a.pageNo) || 1) - (Number(b.pageNo) || 1));
+      arr.sort((a, b) => a.pageNo - b.pageNo || (a.anchor?.start ?? Infinity) - (b.anchor?.start ?? Infinity));
     }
 
     const visibleChapters = rState.showAllNoteChapters
@@ -2840,10 +3006,9 @@ function renderMyEbookView(detail) {
         if (!chNotes.length) {
           list.innerHTML = '<li class="ebook-note-empty-ch">该章节暂无笔记</li>';
         } else {
-          for (const note of chNotes) {
+          for (const { note, anchor, pageNo: pNo } of chNotes) {
             const li = document.createElement('li');
             li.className = 'ebook-note-item';
-            const pNo = Math.max(1, Number(note.pageNo) || 1);
             li.innerHTML = `
               <div class="ebook-note-item-top">
                 <button type="button" class="ebook-note-page-btn" title="跳回第 ${pNo} 页原文">P.${pNo}</button>
@@ -2852,18 +3017,23 @@ function renderMyEbookView(detail) {
               </div>
               <div class="ebook-note-quote">${escapeHtml(note.text || '')}</div>
             `;
-            li.querySelector('.ebook-note-page-btn').addEventListener('click', () => {
+            li.addEventListener('click', (event) => {
+              if (event.target.closest('.ebook-note-del-btn')) return;
+              activeAnchor = anchor && { ...anchor, noteId: note.id };
               rState.chapterIdx = ch.index;
               const targetPage = Math.min(totalPages - 1, Math.max(0, pNo - 1));
               rState.pageIdx = targetPage;
               persist();
               renderReaderBody();
-              if (rState.mode === 'scroll') {
-                const targetSec = paperBody.querySelector(`[data-scroll-ch="${ch.index}"]`);
-                if (targetSec) targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
-              }
+              const mark = paperBody.querySelector('.ebook-note-highlight');
+              if (mark) mark.scrollIntoView({ block: 'center' });
+              else showEbookToast('未找到这条笔记对应的原文');
             });
             li.querySelector('.ebook-note-del-btn').addEventListener('click', async () => {
+              if (activeAnchor?.noteId === note.id) {
+                activeAnchor = null;
+                renderReaderBody();
+              }
               rState.notes = rState.notes.filter((x) => x.id !== note.id);
               persistLocalNotes();
               renderNotesTree();
@@ -2956,10 +3126,25 @@ function renderMyEbookView(detail) {
         return;
       }
 
-      // Detect chapter & page accurately in both Page mode and Scroll mode
+      const passages = [...paperBody.querySelectorAll('[data-eb-start]')].filter((el) => range.intersectsNode(el));
+      function boundary(el, node, offset, fallback) {
+        if (!el.contains(node)) return Number(el.dataset.ebStart) + fallback;
+        const prefix = document.createRange();
+        prefix.selectNodeContents(el);
+        prefix.setEnd(node, offset);
+        return Number(el.dataset.ebStart) + prefix.toString().length;
+      }
+      const first = passages[0];
+      const last = passages.at(-1);
+      const start = first && boundary(first, range.startContainer, range.startOffset, 0);
+      const end = last && boundary(last, range.endContainer, range.endOffset, last.textContent.length);
+      const selectedPage = first && start < end ? pages[pageAt(start)] : null;
       let chIdx = rState.chapterIdx;
       let pageNo = rState.pageIdx + 1;
-      if (rState.mode === 'scroll') {
+      if (selectedPage) {
+        chIdx = selectedPage.chapterIndex;
+        pageNo = pageAt(start) + 1;
+      } else if (rState.mode === 'scroll') {
         const el = anchorNode.nodeType === 1 ? anchorNode : anchorNode.parentElement;
         const sec = el?.closest?.('[data-scroll-ch]');
         if (sec) {
@@ -2969,6 +3154,7 @@ function renderMyEbookView(detail) {
       }
       const chObj = chapters.find((c) => c.index === chIdx);
       pendingSelection = {
+        start, end,
         text: selectedText,
         chapterIdx: chIdx,
         chapterTitle: chObj?.title || pages[rState.pageIdx]?.chapterTitle || `第 ${chIdx} 章`,
@@ -3018,13 +3204,14 @@ function renderMyEbookView(detail) {
     }
 
     if (act === 'add-note') {
+      if (!(snap.start < snap.end)) {
+        showEbookToast('请在章节标题或正文中选择笔记原文');
+        return;
+      }
       const tempId = `note-local-${Date.now()}`;
       const localRec = {
         id: tempId,
-        chapterIdx: snap.chapterIdx,
-        chapterTitle: snap.chapterTitle,
-        pageNo: snap.pageNo,
-        text: snap.text,
+        ...snap,
         createdAt: new Date().toLocaleString('zh-CN', { hour12: false }).slice(0, 16),
       };
       rState.notes = [...rState.notes, localRec].sort(
@@ -3173,6 +3360,13 @@ function renderMyEbookView(detail) {
       height: rect.height || 640,
     });
     pages = res.pages;
+    let end = 0;
+    for (const page of pages) {
+      page.start = page.isChapterStart ? chapterSources.get(page.chapterIndex).start : end;
+      page.bodyStart = page.start + (page.isChapterStart ? page.chapterTitle.length : 0);
+      end = page.bodyStart + page.blocks.reduce((n, b) => n + (b.text || '').length, 0);
+      page.end = end;
+    }
     chapterFirstPage = res.chapterFirstPage;
     totalPages = Math.max(1, pages.length);
     pageInput.max = String(totalPages);
@@ -3182,6 +3376,7 @@ function renderMyEbookView(detail) {
     } else {
       rState.pageIdx = Math.min(totalPages - 1, Math.max(0, rState.pageIdx));
     }
+    renderNotesTree();
   }
 
   function syncTocHighlight() {
@@ -3237,8 +3432,8 @@ function renderMyEbookView(detail) {
             <span>${escapeHtml(eb.title)}</span>
             <span>${escapeHtml(p.chapterTitle)}</span>
           </div>
-          ${p.isChapterStart ? `<h2 class="ebook-chapter-heading">${escapeHtml(p.chapterTitle)}</h2>` : ''}
-          <div class="ebook-content-flow">${renderBlocksHtml(p.blocks)}</div>
+          ${p.isChapterStart ? renderPassage('h2', 'ebook-chapter-heading', p.chapterTitle, p.start) : ''}
+          <div class="ebook-content-flow">${renderBlocksHtml(p.blocks, p.bodyStart)}</div>
           <div class="ebook-page-folio">— ${rState.pageIdx + 1} / ${totalPages} —</div>
         </article>
       `;
@@ -3268,8 +3463,8 @@ function renderMyEbookView(detail) {
           (c) => `
           <article class="ebook-scroll-chapter" data-scroll-ch="${c.index}">
             <div class="ebook-scroll-ch-tag">第 ${c.index} / ${chapters.length} 章 · 约 ${c.wordCount} 字</div>
-            <h2 class="ebook-chapter-heading">${escapeHtml(c.title)}</h2>
-            <div class="ebook-content-flow">${renderBlocksHtml(c.blocks)}</div>
+            ${renderPassage('h2', 'ebook-chapter-heading', c.title, chapterSources.get(c.index).start)}
+            <div class="ebook-content-flow">${renderBlocksHtml(c.blocks, chapterSources.get(c.index).start + c.title.length)}</div>
           </article>
         `,
         )
@@ -3436,11 +3631,314 @@ function renderMyEbookView(detail) {
 
   recomputePagination(false);
   renderToc('');
-  renderNotesTree();
   renderReaderBody();
 }
 
+function renderDailyTerminal(daily) {
+  const terminal = document.getElementById('wind-daily-terminal');
+  const dailyChart = document.getElementById('daily-monitor-chart');
+  if (!terminal || !dailyChart) return;
+  const hasBars = Boolean(daily?.bars?.length);
+  terminal.hidden = !hasBars;
+  if (!hasBars) {
+    renderDailyMarketChart(dailyChart, null);
+    return;
+  }
+
+  const bars = daily.bars;
+  const expma = daily.expma || {};
+  const expmaOrder = daily.expmaOrder || [10, 20, 30, 60, 250, 800, 200, 450];
+  const expmaColors = daily.expmaColors || {};
+  const amoMa5 = daily.amoMa5 || [];
+  const amoMa10 = daily.amoMa10 || [];
+  const amoMa20 = daily.amoMa20 || [];
+
+  const ohlcEl = document.getElementById('daily-term-ohlc');
+  const expmaEl = document.getElementById('daily-term-expma');
+  const rangeEl = document.getElementById('daily-term-range');
+  const amoEl = document.getElementById('daily-term-amo');
+  const quoteEl = document.getElementById('daily-term-quote');
+
+  const fmtPct = (v) => (v == null ? '--' : `${v >= 0 ? '+' : ''}${Number(v).toFixed(2)}%`);
+  const fmtSigned = (v) => (v == null ? '--' : `${v >= 0 ? '+' : ''}${Number(v).toFixed(2)}`);
+  const fmtTrillion = (v) => (v == null ? '--' : `${(Number(v) / 10000).toFixed(2)}万亿`);
+
+  const updateStrips = (idx) => {
+    const i = Math.max(0, Math.min(bars.length - 1, idx));
+    const b = bars[i];
+    const [o, c, l, h] = b.ohlc;
+    const chg = b.change ?? 0;
+    const chgPct = b.changePct ?? 0;
+    const prevC = b.prevClose || o;
+    const amp = prevC ? ((h - l) / prevC) * 100 : 0;
+    const toneClass = chg >= 0 ? 'up' : 'down';
+
+    ohlcEl.innerHTML = '';
+    const items = [
+      ['sym', '000985.CSI[中证全指]'],
+      ['dt', b.date.replace(/-/g, '/')],
+      [`kv ${toneClass}`, `收${c.toFixed(2)}`],
+      [`kv ${toneClass}`, `幅${fmtPct(chgPct)}(${fmtSigned(chg)})`],
+      ['kv', `开${o.toFixed(2)}`],
+      ['kv', `高${h.toFixed(2)}`],
+      ['kv', `低${l.toFixed(2)}`],
+      ['kv', `振${amp.toFixed(2)}%`],
+      ['kv', `额${fmtTrillion(b.val)}`],
+    ];
+    for (const [cls, text] of items) {
+      const span = document.createElement('span');
+      span.className = cls;
+      span.textContent = text;
+      ohlcEl.appendChild(span);
+    }
+
+    expmaEl.innerHTML = '';
+    const pHead = document.createElement('span');
+    pHead.className = 'periods';
+    pHead.textContent = `(${expmaOrder.join(',')})`;
+    expmaEl.appendChild(pHead);
+    for (const p of expmaOrder) {
+      const val = expma[String(p)]?.[i];
+      const chip = document.createElement('span');
+      chip.className = 'chip';
+      chip.style.color = expmaColors[String(p)] || '#94a3b8';
+      chip.textContent = `EXPMA${p}: ${val != null ? Number(val).toFixed(2) : '--'}`;
+      expmaEl.appendChild(chip);
+    }
+
+    amoEl.innerHTML = '';
+    const amoItems = [
+      ['amo-v', `AMO: ${fmtTrillion(b.val)}`],
+      ['ma5-v', `MA(5): ${fmtTrillion(amoMa5[i])}`],
+      ['ma10-v', `MA(10): ${fmtTrillion(amoMa10[i])}`],
+      ['ma20-v', `MA(20): ${fmtTrillion(amoMa20[i])}`],
+    ];
+    for (const [cls, text] of amoItems) {
+      const span = document.createElement('span');
+      span.className = cls;
+      span.textContent = text;
+      amoEl.appendChild(span);
+    }
+  };
+
+  // Render right-hand official quote panel
+  const q = daily.quote || {};
+  const qTone = (q.change ?? 0) >= 0 ? 'up' : 'down';
+  quoteEl.innerHTML = '';
+
+  const headDiv = document.createElement('div');
+  headDiv.className = 'wind-tq-head';
+  const nameSpan = document.createElement('span');
+  nameSpan.className = 'wind-tq-name';
+  nameSpan.textContent = q.name || '中证全指';
+  const codeSpan = document.createElement('span');
+  codeSpan.className = 'wind-tq-code';
+  codeSpan.textContent = q.shortCode || '000985';
+  headDiv.append(nameSpan, codeSpan);
+  quoteEl.appendChild(headDiv);
+
+  const priceRow = document.createElement('div');
+  priceRow.className = 'wind-tq-price-row';
+  const priceSpan = document.createElement('span');
+  priceSpan.className = `wind-tq-price ${qTone}`;
+  priceSpan.textContent = q.close != null ? Number(q.close).toFixed(2) : '--';
+  const chgDiv = document.createElement('div');
+  chgDiv.className = `wind-tq-chg ${qTone}`;
+  const chgLine1 = document.createElement('span');
+  chgLine1.textContent = fmtSigned(q.change);
+  const chgLine2 = document.createElement('span');
+  chgLine2.textContent = fmtPct(q.changePct);
+  chgDiv.append(chgLine1, chgLine2);
+  priceRow.append(priceSpan, chgDiv);
+  quoteEl.appendChild(priceRow);
+
+  const subDiv = document.createElement('div');
+  subDiv.className = 'wind-tq-sub';
+  subDiv.textContent = `CSI 收盘 · ${q.date || '--'}`;
+  quoteEl.appendChild(subDiv);
+
+  const listDiv = document.createElement('div');
+  listDiv.className = 'wind-tq-list';
+  const listRows = [
+    ['金额', q.amountTrillion != null ? `${q.amountTrillion.toFixed(2)}万亿` : '--', ''],
+    ['成交量', q.volumeBillion != null ? `${q.volumeBillion.toFixed(2)}亿股` : '--', ''],
+    ['开盘', `${q.open?.toFixed(2) ?? '--'} (${fmtPct(q.openPct)})`, q.openPct >= 0 ? 'up' : 'down'],
+    ['最高', `${q.high?.toFixed(2) ?? '--'} (${fmtPct(q.highPct)})`, q.highPct >= 0 ? 'up' : 'down'],
+    ['最低', `${q.low?.toFixed(2) ?? '--'} (${fmtPct(q.lowPct)})`, q.lowPct >= 0 ? 'up' : 'down'],
+    ['振幅', q.amplitude != null ? `${q.amplitude.toFixed(2)}%` : '--', ''],
+    ['市盈率(官方)', q.pe != null ? q.pe.toFixed(2) : '--', ''],
+  ];
+  for (const [k, v, tone] of listRows) {
+    const r = document.createElement('div');
+    r.className = 'wind-tq-row';
+    const kEl = document.createElement('span');
+    kEl.className = 'k';
+    kEl.textContent = k;
+    const vEl = document.createElement('span');
+    vEl.className = tone ? `v ${tone}` : 'v';
+    vEl.textContent = v;
+    r.append(kEl, vEl);
+    listDiv.appendChild(r);
+  }
+  quoteEl.appendChild(listDiv);
+
+  const grid2 = document.createElement('div');
+  grid2.className = 'wind-tq-grid2';
+  const cells = [
+    ['5日', fmtPct(q.ret5d), q.ret5d >= 0 ? 'up' : 'down'],
+    ['20日', fmtPct(q.ret20d), q.ret20d >= 0 ? 'up' : 'down'],
+    ['60日', fmtPct(q.ret60d), q.ret60d >= 0 ? 'up' : 'down'],
+    ['今年', fmtPct(q.retYtd), q.retYtd >= 0 ? 'up' : 'down'],
+    ['52周高', q.high52w != null ? q.high52w.toFixed(2) : '--', ''],
+    ['52周低', q.low52w != null ? q.low52w.toFixed(2) : '--', ''],
+  ];
+  for (const [k, v, tone] of cells) {
+    const cell = document.createElement('div');
+    cell.className = 'wind-tq-cell';
+    const kEl = document.createElement('span');
+    kEl.className = 'k';
+    kEl.textContent = k;
+    const vEl = document.createElement('span');
+    vEl.className = tone ? `v ${tone}` : 'v';
+    vEl.textContent = v;
+    cell.append(kEl, vEl);
+    grid2.appendChild(cell);
+  }
+  quoteEl.appendChild(grid2);
+
+  const srcDiv = document.createElement('div');
+  srcDiv.className = 'wind-tq-source';
+  srcDiv.textContent = '数据来源：中证指数有限公司官网 (csindex.com.cn · 000985)';
+  quoteEl.appendChild(srcDiv);
+
+  // Wire zoom preset buttons
+  const zoomBtns = terminal.querySelectorAll('.wind-zoom-btn');
+  for (const btn of zoomBtns) {
+    btn.classList.toggle('active', Number(btn.dataset.dailyDays) === 157);
+    btn.onclick = () => {
+      const days = Number(btn.dataset.dailyDays) || 157;
+      for (const b of zoomBtns) b.classList.toggle('active', b === btn);
+      setDailyMarketZoomDays(days);
+    };
+  }
+
+  renderDailyMarketChart(dailyChart, daily, {
+    defaultDays: 157,
+    onHoverBar: (idx) => updateStrips(idx),
+    onLeaveChart: () => updateStrips(bars.length - 1),
+    onRangeChange: (sIdx, eIdx) => {
+      const d1 = bars[sIdx]?.date?.replace(/-/g, '/') || '--';
+      const d2 = bars[eIdx]?.date?.replace(/-/g, '/') || '--';
+      const cnt = Math.max(0, eIdx - sIdx + 1);
+      rangeEl.textContent = `${d1}-${d2}(${cnt}日)`;
+    },
+  });
+}
+
+function renderMarketBottomView(detail) {
+  const host = dom.marketBottomView;
+  const bd = detail?.bottomData;
+  if (!host || !bd) return;
+
+  const m = bd.metrics || {};
+  const toneCls = bd.verdictTone === 'up' ? 'is-up' : (bd.verdictTone === 'down' ? 'is-down' : 'is-neutral');
+
+  host.innerHTML = `
+    <section class="card-block mb-verdict-card ${toneCls}">
+      <div class="mb-verdict-head">
+        <div>
+          <span class="mb-score-pill ${toneCls}">${escapeHtml(bd.verdictBadge || '')}</span>
+          <h2 class="mb-verdict-title">${escapeHtml(bd.verdict || '')}</h2>
+        </div>
+        <span class="card-meta">数据截至 ${escapeHtml(bd.latestDate || '--')} · 刷新于 ${escapeHtml(bd.updatedAtStr || '--')}</span>
+      </div>
+      <div class="mb-advice-banner">
+        <strong>${escapeHtml(bd.adviceAction || '')}</strong>
+      </div>
+      <div class="mb-advice-list">
+        ${(bd.adviceDetail || []).map((line) => `<p>${escapeHtml(line)}</p>`).join('')}
+      </div>
+    </section>
+
+    <section class="card-block">
+      <div class="card-header">
+        <div>
+          <h2>资金跟踪：中证全指、股票型ETF累计净流入与融资余额走势</h2>
+          <span class="card-meta">权威数据源：中证指数官网(000985) · 沪深北交易所两融(RPTA_RZRQ_LSHJ) · 10只核心宽基ETF净流入</span>
+        </div>
+        <div class="range-group" role="group" aria-label="资金跟踪区间">
+          <button type="button" class="mb-range-btn active" data-mb-range="ALL">2024至今</button>
+          <button type="button" class="mb-range-btn" data-mb-range="120D">近120日(含ETF净流)</button>
+        </div>
+      </div>
+      <div id="mb-capital-chart" class="mb-chart-box" role="img" aria-label="中证全指、股票型ETF累计净流入与融资余额走势图"></div>
+      <p class="stats-caption-line">
+        最新状态（${escapeHtml(bd.latestDate || '--')}）：中证全指 <b>${m.csiClose?.toLocaleString() ?? '--'}</b> 点（${m.csiChgPct >= 0 ? '+' : ''}${m.csiChgPct?.toFixed(2) ?? '--'}%），
+        融资余额 <b>${m.latestMargin?.toLocaleString() ?? '--'} 亿元</b>（近20日 ${m.margin20dChg >= 0 ? '+' : ''}${m.margin20dChg?.toFixed(2) ?? '--'} 亿 / 近5日 ${m.margin5dChg >= 0 ? '+' : ''}${m.margin5dChg?.toFixed(2) ?? '--'} 亿），
+        核心宽基ETF近20日净流 <b>${m.etf20dSum >= 0 ? '+' : ''}${m.etf20dSum?.toFixed(2) ?? '--'} 亿元</b>（近60日 ${m.etf60dSum >= 0 ? '+' : ''}${m.etf60dSum?.toFixed(2) ?? '--'} 亿元）。
+      </p>
+    </section>
+
+    <div class="mb-grid-2">
+      <section class="card-block">
+        <div class="card-header">
+          <h2>五维底部研判评分卡</h2>
+          <span class="card-meta">总分 ${bd.totalScore ?? '--'} / 100</span>
+        </div>
+        <div class="mb-factor-list">
+          ${(bd.factors || []).map((f) => {
+            const pct = f.max ? Math.round((f.score / f.max) * 100) : 0;
+            return `
+              <div class="mb-factor-item">
+                <div class="mb-factor-top">
+                  <span class="mb-factor-name">${escapeHtml(f.name)}</span>
+                  <span class="mb-factor-score">${f.score} / ${f.max}</span>
+                </div>
+                <div class="mb-factor-bar"><div class="mb-factor-fill" style="width:${pct}%"></div></div>
+                <div class="mb-factor-detail">${escapeHtml(f.detail)}</div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      </section>
+
+      <section class="card-block">
+        <div class="card-header">
+          <h2>宽基与风格强弱对比（5日 vs 20日）</h2>
+          <span class="card-meta">全市场成交额 ${m.amoTrillion?.toFixed(2) ?? '--'} 万亿（20日均量 ${m.amoRatio20d?.toFixed(2) ?? '--'}x）</span>
+        </div>
+        <div id="mb-style-chart" class="mb-style-chart" role="img" aria-label="宽基与风格强弱对比柱状图"></div>
+        <p class="stats-caption-line">
+          估值安全边际：中证全指官方 PE <b>${m.pe?.toFixed(2) ?? '--'} 倍</b>（近10年 <b>${m.pePercentile10y?.toFixed(1) ?? '--'}%</b> 分位），
+          10年期国债收益率 <b>${m.bond10y?.toFixed(2) ?? '--'}%</b>，股债收益差 ERP <b>${m.erp?.toFixed(2) ?? '--'}%</b>。
+        </p>
+      </section>
+    </div>
+  `;
+
+  const capEl = host.querySelector('#mb-capital-chart');
+  const styleEl = host.querySelector('#mb-style-chart');
+  renderMarketBottomCharts(capEl, styleEl, bd, 'ALL');
+
+  for (const btn of host.querySelectorAll('.mb-range-btn')) {
+    btn.addEventListener('click', () => {
+      for (const b of host.querySelectorAll('.mb-range-btn')) b.classList.toggle('active', b === btn);
+      renderMarketBottomCharts(capEl, styleEl, bd, btn.dataset.mbRange || 'ALL');
+    });
+  }
+}
+
 function renderStage(detail) {
+  if (dom.marketBottomView) {
+    dom.marketBottomView.hidden = !detail.isMarketBottom;
+  }
+  const monitor = document.getElementById('daily-monitor');
+  monitor.hidden = detail.id !== 'csi-all-share';
+  const daily = !monitor.hidden && detail.dailyMonitor;
+  document.getElementById('daily-monitor-reading').textContent = daily?.reading || daily?.error || '暂无官方日行情。';
+  document.getElementById('daily-monitor-context').textContent = daily?.context || '';
+  document.getElementById('daily-monitor-advice').textContent = daily?.advice ? `观察建议（非预测）：${daily.advice}` : '';
+  renderDailyTerminal(daily || null);
   dom.stageBreadcrumb.textContent = `${detail.domainLabel} / ${detail.categoryLabel}`;
   dom.stageCode.textContent = detail.code || '--';
   dom.stageSourceNote.textContent = detail.dataSourceNote || '';
@@ -3470,6 +3968,35 @@ function renderStage(detail) {
     valEl.textContent = kpi.value;
     if (kpi.tone && kpi.tone !== 'neutral') valEl.classList.add(kpi.tone);
     dom.kpiGrid.appendChild(card);
+  }
+
+  if (detail.isMarketBottom) {
+    dom.sixDimensionsView.hidden = true;
+    dom.bookDetailView.hidden = true;
+    dom.paperDetailView.hidden = true;
+    dom.macroStrategyView.hidden = true;
+    dom.indexValuationView.hidden = true;
+    dom.marketBottomView.hidden = false;
+    dom.myEbookView.hidden = true;
+    dom.chartSection.hidden = true;
+    dom.summarySection.hidden = true;
+    dom.returnCompCard.hidden = true;
+    dom.compoundGrowthCard.hidden = true;
+    dom.csi300CompoundCard.hidden = true;
+    dom.divLowVolCompoundCard.hidden = true;
+    csiStatsEls.card.hidden = true;
+    dlvStatsEls.card.hidden = true;
+    dom.freqGroup.hidden = true;
+    dom.logScaleBtn.hidden = true;
+    renderMarketBottomView(detail);
+    resizeChart();
+    aiPanel.setTarget({
+      domain: detail.domain,
+      category: detail.category,
+      id: detail.id,
+      range: state.range,
+    });
+    return;
   }
 
   if (detail.isSixDimensions) {

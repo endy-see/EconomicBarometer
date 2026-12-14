@@ -16,7 +16,10 @@ const COLORS = {
 };
 
 let chartInstance = null;
+let dailyChart = null;
 let forecastChartInstance = null;
+let mbCapChart = null;
+let mbStyleChart = null;
 const compoundChartInstances = new Map();
 const statsAnalysisChartInstances = new Map();
 const sixDimChartInstances = new Map();
@@ -61,6 +64,9 @@ function ensureInstance(container) {
 }
 
 export function resizeChart() {
+  dailyChart?.resize();
+  mbCapChart?.resize();
+  mbStyleChart?.resize();
   if (chartInstance) {
     chartInstance.resize();
   }
@@ -82,6 +88,413 @@ export function resizeChart() {
   if (bookMindmapInstance) {
     bookMindmapInstance.resize();
   }
+}
+
+let _dailyChartMeta = null;
+
+function _computeVisibleMetrics(bars, expma, startIdx, endIdx) {
+  const s = Math.max(0, startIdx);
+  const e = Math.min(bars.length - 1, endIdx);
+  let minVal = Infinity;
+  let maxVal = -Infinity;
+  let minIdx = s;
+  let maxIdx = s;
+  for (let i = s; i <= e; i++) {
+    const [, , low, high] = bars[i].ohlc;
+    if (low < minVal) {
+      minVal = low;
+      minIdx = i;
+    }
+    if (high > maxVal) {
+      maxVal = high;
+      maxIdx = i;
+    }
+  }
+  if (expma) {
+    for (const arr of Object.values(expma)) {
+      for (let i = s; i <= e; i++) {
+        const v = arr?.[i];
+        if (typeof v === 'number' && Number.isFinite(v)) {
+          if (v < minVal) minVal = v;
+          if (v > maxVal) maxVal = v;
+        }
+      }
+    }
+  }
+  if (!Number.isFinite(minVal) || !Number.isFinite(maxVal)) {
+    minVal = 0;
+    maxVal = 100;
+  }
+  const pad = (maxVal - minVal) * 0.08 || 10;
+  const yMin = Math.floor((minVal - pad) * 10) / 10;
+  const yMax = Math.ceil((maxVal + pad) * 10) / 10;
+  const baseClose = bars[s]?.ohlc?.[1] || 1;
+  const pctMin = ((yMin / baseClose) - 1) * 100;
+  const pctMax = ((yMax / baseClose) - 1) * 100;
+
+  return {
+    startIdx: s,
+    endIdx: e,
+    yMin,
+    yMax,
+    pctMin,
+    pctMax,
+    highMark: { date: bars[maxIdx].date, value: bars[maxIdx].ohlc[3] },
+    lowMark: { date: bars[minIdx].date, value: bars[minIdx].ohlc[2] },
+  };
+}
+
+export function setDailyMarketZoomDays(days) {
+  if (!dailyChart || !_dailyChartMeta?.dates?.length) return;
+  const { dates } = _dailyChartMeta;
+  const count = Math.min(dates.length, Math.max(10, Number(days) || 157));
+  const startIdx = Math.max(0, dates.length - count);
+  const endIdx = dates.length - 1;
+  dailyChart.dispatchAction({
+    type: 'dataZoom',
+    startValue: dates[startIdx],
+    endValue: dates[endIdx],
+  });
+}
+
+export function renderDailyMarketChart(container, dailyOrBars, callbacks = {}) {
+  const isObj = dailyOrBars && !Array.isArray(dailyOrBars);
+  const bars = isObj ? dailyOrBars.bars : dailyOrBars;
+  if (!bars?.length) {
+    dailyChart?.dispose();
+    dailyChart = null;
+    _dailyChartMeta = null;
+    return;
+  }
+  if (!dailyChart) dailyChart = window.echarts.init(container);
+
+  const dates = bars.map((b) => b.date);
+  const expma = isObj ? (dailyOrBars.expma || {}) : {};
+  const expmaOrder = isObj && dailyOrBars.expmaOrder?.length ? dailyOrBars.expmaOrder : [10, 20, 30, 60, 250, 800, 200, 450];
+  const expmaColors = isObj ? (dailyOrBars.expmaColors || {}) : {};
+  const amoMa5 = isObj ? (dailyOrBars.amoMa5 || []) : [];
+  const amoMa10 = isObj ? (dailyOrBars.amoMa10 || []) : [];
+  const amoMa20 = isObj ? (dailyOrBars.amoMa20 || []) : [];
+
+  const defaultDays = Math.min(dates.length, callbacks.defaultDays || 157);
+  const initStart = Math.max(0, dates.length - defaultDays);
+  const initEnd = dates.length - 1;
+  _dailyChartMeta = { dates, bars, expma, callbacks };
+
+  const vis = _computeVisibleMetrics(bars, expma, initStart, initEnd);
+  const UP_COLOR = '#f85149';
+  const DOWN_COLOR = '#22d3ee';
+
+  const expmaSeries = expmaOrder
+    .filter((p) => Array.isArray(expma[String(p)]))
+    .map((p) => {
+      const key = String(p);
+      const color = expmaColors[key] || '#94a3b8';
+      const isDashed = p === 200 || p === 450;
+      return {
+        name: `EXPMA${p}`,
+        type: 'line',
+        data: expma[key],
+        xAxisIndex: 0,
+        yAxisIndex: 0,
+        showSymbol: false,
+        smooth: false,
+        lineStyle: { color, width: 1.15, opacity: 0.9, type: isDashed ? 'dashed' : 'solid' },
+        itemStyle: { color },
+        z: 4,
+      };
+    });
+
+  const amoTrillion = bars.map((b) => ({
+    value: b.val != null ? Number((b.val / 10000).toFixed(4)) : (b.volume != null ? Number(b.volume.toFixed(2)) : null),
+    itemStyle: { color: b.ohlc[1] >= b.ohlc[0] ? UP_COLOR : DOWN_COLOR },
+  }));
+  const hasVal = bars.some((b) => b.val != null);
+  const amoUnit = hasVal ? '万亿' : '亿股';
+  const toTrillion = (arr) => arr.map((v) => (v == null ? null : Number((v / 10000).toFixed(4))));
+
+  const option = {
+    backgroundColor: '#0d1117',
+    animation: false,
+    tooltip: {
+      trigger: 'axis',
+      axisPointer: {
+        type: 'cross',
+        lineStyle: { color: '#4b5563', width: 1, type: 'dashed' },
+        crossStyle: { color: '#4b5563', width: 1, type: 'dashed' },
+        label: { backgroundColor: '#1f2937', color: '#e5e7eb', fontSize: 10 },
+      },
+      backgroundColor: 'rgba(13, 17, 23, 0.94)',
+      borderColor: '#30363d',
+      textStyle: { color: '#e6edf3', fontSize: 11, fontFamily: '"DM Mono", monospace' },
+      confine: true,
+      formatter(params) {
+        if (!Array.isArray(params) || !params.length) return '';
+        const idx = params[0].dataIndex;
+        const bar = bars[idx];
+        if (!bar) return '';
+        const [o, c, l, h] = bar.ohlc;
+        const up = c >= o;
+        const chgColor = (bar.change ?? (c - o)) >= 0 ? UP_COLOR : DOWN_COLOR;
+        const lines = [
+          `<div style="font-weight:700;margin-bottom:3px;color:#f8fafc">${bar.date}</div>`,
+          `开盘: <b>${o.toFixed(2)}</b> &nbsp; 最高: <b style="color:${UP_COLOR}">${h.toFixed(2)}</b>`,
+          `最低: <b style="color:${DOWN_COLOR}">${l.toFixed(2)}</b> &nbsp; 收盘: <b style="color:${up ? UP_COLOR : DOWN_COLOR}">${c.toFixed(2)}</b>`,
+        ];
+        if (bar.changePct != null) {
+          const sign = bar.change >= 0 ? '+' : '';
+          lines.push(`涨跌: <b style="color:${chgColor}">${sign}${Number(bar.change).toFixed(2)} (${sign}${Number(bar.changePct).toFixed(2)}%)</b>`);
+        }
+        if (bar.val != null) {
+          lines.push(`成交额: <b>${(bar.val / 10000).toFixed(2)}万亿</b>`);
+        }
+        if (bar.volume != null) {
+          lines.push(`成交量: <b>${bar.volume.toFixed(2)}亿股</b>`);
+        }
+        return lines.join('<br/>');
+      },
+    },
+    axisPointer: { link: [{ xAxisIndex: [0, 1] }] },
+    grid: [
+      { left: 54, right: 54, top: 20, height: '60%' },
+      { left: 54, right: 54, top: '69%', bottom: 44 },
+    ],
+    xAxis: [
+      {
+        type: 'category',
+        data: dates,
+        boundaryGap: true,
+        axisLine: { lineStyle: { color: '#222936' } },
+        axisTick: { show: false },
+        axisLabel: { show: false },
+        splitLine: { show: true, lineStyle: { color: '#161b22', type: 'dashed' } },
+      },
+      {
+        type: 'category',
+        gridIndex: 1,
+        data: dates,
+        boundaryGap: true,
+        axisLine: { lineStyle: { color: '#222936' } },
+        axisTick: { show: false },
+        axisLabel: {
+          color: '#7d8590',
+          fontSize: 10,
+          formatter: (v) => (v && v.length >= 10 ? v.slice(2).replace(/-/g, '/') : v),
+        },
+        splitLine: { show: false },
+      },
+    ],
+    yAxis: [
+      {
+        type: 'value',
+        position: 'left',
+        min: vis.yMin,
+        max: vis.yMax,
+        splitNumber: 5,
+        axisLine: { show: false },
+        axisTick: { show: false },
+        axisLabel: { color: '#7d8590', fontSize: 10, formatter: (v) => Math.round(v) },
+        splitLine: { lineStyle: { color: '#1b2230', type: 'dashed' } },
+      },
+      {
+        type: 'value',
+        gridIndex: 1,
+        position: 'left',
+        splitNumber: 2,
+        axisLine: { show: false },
+        axisTick: { show: false },
+        axisLabel: { color: '#7d8590', fontSize: 10, formatter: (v) => `${v}${amoUnit === '万亿' ? '' : ''}` },
+        splitLine: { lineStyle: { color: '#1b2230', type: 'dashed' } },
+      },
+      {
+        type: 'value',
+        gridIndex: 0,
+        position: 'right',
+        min: vis.pctMin,
+        max: vis.pctMax,
+        splitNumber: 5,
+        axisLine: { show: false },
+        axisTick: { show: false },
+        axisLabel: {
+          color: '#8b949e',
+          fontSize: 10,
+          formatter: (v) => `${v >= 0 ? '' : ''}${Math.round(v)}%`,
+        },
+        splitLine: { show: false },
+      },
+    ],
+    dataZoom: [
+      {
+        type: 'inside',
+        xAxisIndex: [0, 1],
+        startValue: dates[initStart],
+        endValue: dates[initEnd],
+      },
+      {
+        type: 'slider',
+        xAxisIndex: [0, 1],
+        bottom: 6,
+        height: 18,
+        backgroundColor: '#131822',
+        borderColor: '#222936',
+        fillerColor: 'rgba(56, 139, 253, 0.22)',
+        handleStyle: { color: '#388bfd', borderColor: '#388bfd' },
+        textStyle: { color: '#8b949e', fontSize: 10 },
+        dataBackground: {
+          lineStyle: { color: '#30363d' },
+          areaStyle: { color: '#1c2331' },
+        },
+      },
+    ],
+    series: [
+      {
+        name: '日K',
+        type: 'candlestick',
+        xAxisIndex: 0,
+        yAxisIndex: 0,
+        data: bars.map((b) => b.ohlc),
+        itemStyle: {
+          color: UP_COLOR,
+          color0: DOWN_COLOR,
+          borderColor: UP_COLOR,
+          borderColor0: DOWN_COLOR,
+        },
+        markPoint: {
+          symbol: 'circle',
+          symbolSize: 5,
+          data: [
+            {
+              name: '区间高点',
+              coord: [vis.highMark.date, vis.highMark.value],
+              value: vis.highMark.value.toFixed(2),
+              itemStyle: { color: UP_COLOR },
+              label: {
+                show: true,
+                position: 'top',
+                distance: 3,
+                color: UP_COLOR,
+                fontSize: 10,
+                fontWeight: 700,
+                formatter: '{c}',
+              },
+            },
+            {
+              name: '区间低点',
+              coord: [vis.lowMark.date, vis.lowMark.value],
+              value: vis.lowMark.value.toFixed(2),
+              itemStyle: { color: '#22c55e' },
+              label: {
+                show: true,
+                position: 'bottom',
+                distance: 3,
+                color: '#22c55e',
+                fontSize: 10,
+                fontWeight: 700,
+                formatter: '{c}',
+              },
+            },
+          ],
+        },
+        z: 3,
+      },
+      ...expmaSeries,
+      {
+        name: `成交额(${amoUnit})`,
+        type: 'bar',
+        xAxisIndex: 1,
+        yAxisIndex: 1,
+        barMaxWidth: 7,
+        data: amoTrillion,
+        z: 2,
+      },
+      ...(hasVal
+        ? [
+            {
+              name: 'MA(5)',
+              type: 'line',
+              xAxisIndex: 1,
+              yAxisIndex: 1,
+              showSymbol: false,
+              data: toTrillion(amoMa5),
+              lineStyle: { color: '#f8fafc', width: 1 },
+              z: 4,
+            },
+            {
+              name: 'MA(10)',
+              type: 'line',
+              xAxisIndex: 1,
+              yAxisIndex: 1,
+              showSymbol: false,
+              data: toTrillion(amoMa10),
+              lineStyle: { color: '#eab308', width: 1 },
+              z: 4,
+            },
+            {
+              name: 'MA(20)',
+              type: 'line',
+              xAxisIndex: 1,
+              yAxisIndex: 1,
+              showSymbol: false,
+              data: toTrillion(amoMa20),
+              lineStyle: { color: '#d946ef', width: 1 },
+              z: 4,
+            },
+          ]
+        : []),
+    ],
+  };
+
+  dailyChart.setOption(option, true);
+
+  // Wire hover & dataZoom listeners once
+  dailyChart.off('updateAxisPointer');
+  dailyChart.on('updateAxisPointer', (ev) => {
+    const idx = ev?.axesInfo?.[0]?.value;
+    if (typeof idx === 'number' && idx >= 0 && idx < bars.length) {
+      callbacks.onHoverBar?.(idx);
+    }
+  });
+
+  dailyChart.off('globalout');
+  dailyChart.on('globalout', () => {
+    callbacks.onLeaveChart?.();
+  });
+
+  dailyChart.off('dataZoom');
+  dailyChart.on('dataZoom', () => {
+    const opt = dailyChart.getOption();
+    const dz = opt?.dataZoom?.[0];
+    if (!dz) return;
+    let sIdx = typeof dz.startValue === 'number' ? dz.startValue : dates.indexOf(dz.startValue);
+    let eIdx = typeof dz.endValue === 'number' ? dz.endValue : dates.indexOf(dz.endValue);
+    if (sIdx < 0 && typeof dz.start === 'number') sIdx = Math.round((dz.start / 100) * (dates.length - 1));
+    if (eIdx < 0 && typeof dz.end === 'number') eIdx = Math.round((dz.end / 100) * (dates.length - 1));
+    if (sIdx < 0) sIdx = 0;
+    if (eIdx < 0 || eIdx >= dates.length) eIdx = dates.length - 1;
+    const nextVis = _computeVisibleMetrics(bars, expma, sIdx, eIdx);
+    dailyChart.setOption({
+      yAxis: [
+        { min: nextVis.yMin, max: nextVis.yMax },
+        {},
+        { min: nextVis.pctMin, max: nextVis.pctMax },
+      ],
+      series: [
+        {
+          name: '日K',
+          markPoint: {
+            data: [
+              { name: '区间高点', coord: [nextVis.highMark.date, nextVis.highMark.value], value: nextVis.highMark.value.toFixed(2) },
+              { name: '区间低点', coord: [nextVis.lowMark.date, nextVis.lowMark.value], value: nextVis.lowMark.value.toFixed(2) },
+            ],
+          },
+        },
+      ],
+    });
+    callbacks.onRangeChange?.(nextVis.startIdx, nextVis.endIdx);
+  });
+
+  callbacks.onRangeChange?.(initStart, initEnd);
+  callbacks.onLeaveChart?.();
 }
 
 function buildLineVolumeOption(spec) {
@@ -2149,4 +2562,211 @@ export function renderMacroStrategyCharts(rootEl, detail) {
 
   renderStyleDiv('ms-grow-val', st.grow_val, '成长价值分化分位数(MA5)');
   renderStyleDiv('ms-size-div', st.size_div, '大小盘分化分位数(MA5)');
+}
+
+export function disposeMarketBottomCharts() {
+  if (mbCapChart) {
+    mbCapChart.dispose();
+    mbCapChart = null;
+  }
+  if (mbStyleChart) {
+    mbStyleChart.dispose();
+    mbStyleChart = null;
+  }
+}
+
+export function renderMarketBottomCharts(capContainer, styleContainer, bottomData, rangeMode = 'ALL') {
+  if (!window.echarts || !bottomData) return;
+
+  const cap = bottomData.capitalChart || {};
+  const allDates = cap.dates || [];
+  if (capContainer && allDates.length) {
+    if (!mbCapChart || mbCapChart.getDom() !== capContainer) {
+      mbCapChart?.dispose();
+      mbCapChart = window.echarts.init(capContainer);
+    }
+
+    let startIdx = 0;
+    if (rangeMode === '120D') {
+      const firstEtfIdx = (cap.etfCum || []).findIndex((v) => v != null);
+      startIdx = firstEtfIdx >= 0 ? firstEtfIdx : Math.max(0, allDates.length - 120);
+    }
+
+    const dates = allDates.slice(startIdx);
+    const csi = (cap.csi || []).slice(startIdx);
+    const margin = (cap.margin || []).slice(startIdx);
+    const etfCum = (cap.etfCum || []).slice(startIdx);
+
+    mbCapChart.setOption(
+      {
+        animation: false,
+        tooltip: {
+          trigger: 'axis',
+          axisPointer: { type: 'cross' },
+          backgroundColor: 'rgba(255,255,255,0.97)',
+          borderColor: '#cbd5e1',
+          textStyle: { color: '#172321', fontSize: 12 },
+          formatter(params) {
+            if (!Array.isArray(params) || !params.length) return '';
+            const dt = params[0].axisValue;
+            const lines = [`<strong>${dt}</strong>`];
+            for (const p of params) {
+              if (p.value == null) continue;
+              const unit = p.seriesName.includes('全指') ? ' 点' : ' 亿元';
+              lines.push(`${p.marker}${p.seriesName}: <b>${Number(p.value).toLocaleString('zh-CN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}${unit}</b>`);
+            }
+            return lines.join('<br/>');
+          },
+        },
+        legend: {
+          top: 4,
+          left: 'center',
+          itemGap: 18,
+          textStyle: { color: '#334155', fontSize: 12 },
+        },
+        grid: { left: 66, right: 68, top: 42, bottom: 54 },
+        xAxis: {
+          type: 'category',
+          data: dates,
+          boundaryGap: false,
+          axisLine: { lineStyle: { color: '#cbd5e1' } },
+          axisLabel: { color: '#64748b', fontSize: 10 },
+        },
+        yAxis: [
+          {
+            type: 'value',
+            name: '资金(亿元)',
+            scale: true,
+            splitLine: { lineStyle: { color: '#edf2f7', type: 'dashed' } },
+            axisLabel: {
+              color: '#64748b',
+              fontSize: 10,
+              formatter: (v) => Number(v).toLocaleString('zh-CN'),
+            },
+          },
+          {
+            type: 'value',
+            name: '中证全指',
+            position: 'right',
+            scale: true,
+            splitLine: { show: false },
+            axisLabel: {
+              color: '#dc2626',
+              fontSize: 10,
+              formatter: (v) => Number(v).toLocaleString('zh-CN'),
+            },
+          },
+        ],
+        dataZoom: [
+          { type: 'inside', xAxisIndex: 0 },
+          { type: 'slider', xAxisIndex: 0, bottom: 6, height: 18 },
+        ],
+        series: [
+          {
+            name: '宽基股票型ETF累计净流入',
+            type: 'line',
+            yAxisIndex: 0,
+            data: etfCum,
+            connectNulls: false,
+            showSymbol: false,
+            lineStyle: { color: '#2563eb', width: 2.2 },
+            itemStyle: { color: '#2563eb' },
+            endLabel: {
+              show: true,
+              color: '#2563eb',
+              fontWeight: 700,
+              fontSize: 11,
+              formatter: (p) => (p.value == null ? '' : Number(p.value).toLocaleString('zh-CN', { maximumFractionDigits: 2 })),
+            },
+          },
+          {
+            name: '融资余额(沪深北)',
+            type: 'line',
+            yAxisIndex: 0,
+            data: margin,
+            connectNulls: true,
+            showSymbol: false,
+            lineStyle: { color: '#64748b', width: 2 },
+            itemStyle: { color: '#64748b' },
+            endLabel: {
+              show: true,
+              color: '#475569',
+              fontWeight: 700,
+              fontSize: 11,
+              formatter: (p) => (p.value == null ? '' : Number(p.value).toLocaleString('zh-CN', { maximumFractionDigits: 2 })),
+            },
+          },
+          {
+            name: '中证全指(右轴)',
+            type: 'line',
+            yAxisIndex: 1,
+            data: csi,
+            showSymbol: false,
+            lineStyle: { color: '#dc2626', width: 1.9 },
+            itemStyle: { color: '#dc2626' },
+            endLabel: {
+              show: true,
+              color: '#dc2626',
+              fontWeight: 700,
+              fontSize: 11,
+              formatter: (p) => (p.value == null ? '' : Number(p.value).toLocaleString('zh-CN', { maximumFractionDigits: 2 })),
+            },
+          },
+        ],
+      },
+      true,
+    );
+  }
+
+  const styleItems = bottomData.styleChart || [];
+  if (styleContainer && styleItems.length) {
+    if (!mbStyleChart || mbStyleChart.getDom() !== styleContainer) {
+      mbStyleChart?.dispose();
+      mbStyleChart = window.echarts.init(styleContainer);
+    }
+    mbStyleChart.setOption(
+      {
+        animation: false,
+        tooltip: {
+          trigger: 'axis',
+          axisPointer: { type: 'shadow' },
+          valueFormatter: (v) => (v == null ? '--' : `${v >= 0 ? '+' : ''}${Number(v).toFixed(2)}%`),
+        },
+        legend: { top: 2, left: 'center', textStyle: { color: '#475569', fontSize: 11 } },
+        grid: { left: 48, right: 16, top: 34, bottom: 28 },
+        xAxis: {
+          type: 'category',
+          data: styleItems.map((x) => x.name),
+          axisLine: { lineStyle: { color: '#cbd5e1' } },
+          axisLabel: { color: '#334155', fontSize: 11 },
+        },
+        yAxis: {
+          type: 'value',
+          splitLine: { lineStyle: { color: '#edf2f7', type: 'dashed' } },
+          axisLabel: { color: '#64748b', fontSize: 10, formatter: (v) => `${v}%` },
+        },
+        series: [
+          {
+            name: '近5日(或当日)%',
+            type: 'bar',
+            barMaxWidth: 24,
+            data: styleItems.map((x) => ({
+              value: x.ret5d,
+              itemStyle: { color: (x.ret5d ?? 0) >= 0 ? '#c3463d' : '#176b55' },
+            })),
+          },
+          {
+            name: '近20日%',
+            type: 'bar',
+            barMaxWidth: 24,
+            data: styleItems.map((x) => ({
+              value: x.ret20d,
+              itemStyle: { color: (x.ret20d ?? 0) >= 0 ? 'rgba(195,70,61,0.45)' : 'rgba(23,107,85,0.45)' },
+            })),
+          },
+        ],
+      },
+      true,
+    );
+  }
 }

@@ -230,15 +230,16 @@ def fetch_europepmc_papers(
     start_date: str,
     end_date: str,
     page_size: int = 15,
+    sort: str = "CITED desc",
 ) -> list[dict[str, Any]]:
-    """Query Europe PMC for top-cited Open Access full-text papers in the date window."""
+    """Query Europe PMC for Open Access full-text papers in the date window."""
     frag = GROUP_QUERY_FRAGMENTS[group_id]
     query = f"(OPEN_ACCESS:y) AND (HAS_FT:y) AND (FIRST_PDATE:[{start_date} TO {end_date}]) AND ({frag})"
     params = urllib_parse.urlencode({
         "query": query,
         "format": "json",
         "pageSize": str(page_size),
-        "sort": "CITED desc",
+        "sort": sort,
         "resultType": "lite",
     })
     url = f"{EUROPEPMC_SEARCH_URL}?{params}"
@@ -327,8 +328,25 @@ class FunctionalMedicineService:
         self.papers_dir.mkdir(parents=True, exist_ok=True)
         self.index_path = self.papers_dir / "catalog_index.json"
         self.allow_network = allow_network
-        self._lock = threading.Lock()
+        self._lock = threading.RLock()
+        self._bg_lock = threading.Lock()
+        self._bg_thread: threading.Thread | None = None
+        self._bg_state: dict[str, Any] = {
+            "running": False,
+            "total": 0,
+            "completed": 0,
+            "failed": 0,
+            "newlyTranslated": [],
+        }
+        self._paper_locks: dict[str, threading.Lock] = {}
         self._catalog: dict[str, Any] = self._read_json(self.index_path)
+
+    def _get_paper_lock(self, pmcid: str) -> threading.Lock:
+        key = pmcid.strip().upper()
+        with self._bg_lock:
+            if key not in self._paper_locks:
+                self._paper_locks[key] = threading.Lock()
+            return self._paper_locks[key]
 
     @staticmethod
     def _read_json(path: Path) -> dict[str, Any]:
@@ -383,6 +401,11 @@ class FunctionalMedicineService:
             existing_groups: dict[str, list[dict[str, Any]]] = (
                 self._catalog.get("groups") if isinstance(self._catalog.get("groups"), dict) else {}
             )
+            dismissed_ids = {
+                str(x).strip().upper()
+                for x in (self._catalog.get("dismissedIds") or [])
+                if str(x).strip()
+            }
 
             # Determine query window: incremental since last update, or last 2 years on initial load
             is_incremental = bool(prev_updated and self._is_catalog_populated() and prev_updated < today_iso)
@@ -396,7 +419,14 @@ class FunctionalMedicineService:
             fetched: dict[str, list[dict[str, Any]]] = {}
             with ThreadPoolExecutor(max_workers=3) as pool:
                 futs = {
-                    g["id"]: pool.submit(fetch_europepmc_papers, g["id"], start_date, today_iso, 15)
+                    g["id"]: pool.submit(
+                        fetch_europepmc_papers,
+                        g["id"],
+                        start_date,
+                        today_iso,
+                        20,
+                        "P_PDATE_D desc" if is_incremental else "CITED desc",
+                    )
                     for g in GROUP_DEFINITIONS
                 }
                 for gid, fut in futs.items():
@@ -408,8 +438,8 @@ class FunctionalMedicineService:
             merged_groups: dict[str, list[dict[str, Any]]] = {}
             for g in GROUP_DEFINITIONS:
                 gid = g["id"]
-                new_list = fetched.get(gid) or []
-                old_list = existing_groups.get(gid) or []
+                new_list = [p for p in (fetched.get(gid) or []) if str(p.get("pmcid") or "").upper() not in dismissed_ids]
+                old_list = [p for p in (existing_groups.get(gid) or []) if str(p.get("pmcid") or "").upper() not in dismissed_ids]
                 if is_incremental:
                     old_ids = {p["pmcid"] for p in old_list}
                     marked_old = [{**p, "isNew": False} for p in old_list]
@@ -435,6 +465,7 @@ class FunctionalMedicineService:
                 "lastUpdatedDate": today_iso,
                 "windowStart": start_date,
                 "windowMode": window_mode,
+                "dismissedIds": sorted(dismissed_ids),
                 "groups": merged_groups,
             }
             self._write_json(self.index_path, self._catalog)
@@ -623,12 +654,22 @@ class FunctionalMedicineService:
         if not meta:
             raise KeyError(f"未找到论文：{pmcid}")
 
-        zh_path = self.papers_dir / f"{meta['pmcid']}.zh.json"
-        cached = self._read_json(zh_path)
-        if not force and cached and cached.get("aiInterpretation"):
-            return cached
-        if not llm_config.configured and cached and cached.get("aiInterpretation"):
-            return {**cached, "fromCache": True}
+        with self._get_paper_lock(meta["pmcid"]):
+            zh_path = self.papers_dir / f"{meta['pmcid']}.zh.json"
+            cached = self._read_json(zh_path)
+            if not force and cached and cached.get("aiInterpretation"):
+                return cached
+            if not llm_config.configured and cached and cached.get("aiInterpretation"):
+                return {**cached, "fromCache": True}
+
+            return self._translate_and_interpret_unlocked(meta, zh_path, llm_config)
+
+    def _translate_and_interpret_unlocked(
+        self,
+        meta: dict[str, Any],
+        zh_path: Path,
+        llm_config: LlmConfig,
+    ) -> dict[str, Any]:
 
         downloaded = self.ensure_paper_downloaded(meta)
         abstract_text = "\n\n".join(downloaded.get("abstractParagraphs") or []) or meta.get("abstract") or ""
@@ -723,5 +764,179 @@ class FunctionalMedicineService:
                     "translatedAt": datetime.now().strftime("%Y-%m-%d %H:%M"),
                 }
 
+        if not self._find_paper_meta(meta["pmcid"]):
+            return result
         self._write_json(zh_path, result)
         return result
+
+    def delete_and_replenish_paper(
+        self,
+        pmcid: str,
+        llm_config: LlmConfig | None = None,
+    ) -> dict[str, Any]:
+        """Delete a paper from catalog & local cache, record it as dismissed, and prepend latest journal paper(s)."""
+        target = pmcid.strip().upper()
+        if not target:
+            raise KeyError("缺少论文 ID")
+
+        group_id: str | None = None
+        with self._lock:
+            self.ensure_catalog_loaded()
+            groups = self._catalog.get("groups") or {}
+            for gid, papers in groups.items():
+                if any(str(p.get("pmcid") or "").upper() == target for p in papers):
+                    group_id = gid
+                    groups[gid] = [p for p in papers if str(p.get("pmcid") or "").upper() != target]
+                    break
+            if group_id is None:
+                raise KeyError(f"未找到论文：{pmcid}")
+
+            dismissed = {
+                str(x).strip().upper()
+                for x in (self._catalog.get("dismissedIds") or [])
+                if str(x).strip()
+            }
+            dismissed.add(target)
+            self._catalog["dismissedIds"] = sorted(dismissed)
+
+            for suffix in (".xml", ".parsed.json", ".zh.json"):
+                try:
+                    (self.papers_dir / f"{target}{suffix}").unlink(missing_ok=True)
+                except OSError:
+                    pass
+
+            self._write_json(self.index_path, self._catalog)
+
+        added_papers: list[dict[str, Any]] = []
+        if self.allow_network and group_id:
+            today_iso = date.today().isoformat()
+            candidates: list[dict[str, Any]] = []
+            for days_back in (365, 730):
+                start_iso = (date.today() - timedelta(days=days_back)).isoformat()
+                try:
+                    candidates = fetch_europepmc_papers(
+                        group_id,
+                        start_iso,
+                        today_iso,
+                        page_size=30,
+                        sort="P_PDATE_D desc",
+                    )
+                except Exception:
+                    candidates = []
+                if candidates:
+                    with self._lock:
+                        cur_list = (self._catalog.get("groups") or {}).get(group_id) or []
+                        cur_ids = {str(p.get("pmcid") or "").upper() for p in cur_list}
+                        dismissed_now = {
+                            str(x).strip().upper()
+                            for x in (self._catalog.get("dismissedIds") or [])
+                            if str(x).strip()
+                        }
+                        fresh = [
+                            {**p, "isNew": True}
+                            for p in candidates
+                            if str(p.get("pmcid") or "").upper() not in cur_ids
+                            and str(p.get("pmcid") or "").upper() not in dismissed_now
+                        ]
+                        if fresh:
+                            picked = fresh[:1]
+                            (self._catalog["groups"])[group_id] = picked + cur_list
+                            self._catalog["updatedAt"] = time.time()
+                            self._catalog["updatedAtStr"] = datetime.now().strftime("%Y-%m-%d %H:%M")
+                            self._write_json(self.index_path, self._catalog)
+                            added_papers = picked
+                            break
+
+        if llm_config and llm_config.configured:
+            self.start_background_translations(llm_config)
+
+        return {
+            "deleted": target,
+            "groupId": group_id,
+            "added": [p["pmcid"] for p in added_papers],
+            "items": self.get_sidebar_items(),
+        }
+
+    def _list_untranslated_pmcids(self) -> list[str]:
+        catalog = self.ensure_catalog_loaded()
+        groups = catalog.get("groups") or {}
+        missing: list[str] = []
+        for g in GROUP_DEFINITIONS:
+            for p in groups.get(g["id"]) or []:
+                pmcid = str(p.get("pmcid") or "").strip().upper()
+                if not pmcid:
+                    continue
+                zh_cache = self._read_json(self.papers_dir / f"{pmcid}.zh.json")
+                if not (zh_cache and zh_cache.get("aiInterpretation")):
+                    missing.append(pmcid)
+        return missing
+
+    def start_background_translations(self, llm_config: LlmConfig) -> dict[str, Any]:
+        """Silently translate & interpret all untranslated papers across pregnancy/child/adult in background."""
+        missing = self._list_untranslated_pmcids()
+        if not missing:
+            return {
+                "started": False,
+                "running": False,
+                "total": 0,
+                "completed": 0,
+                "remaining": 0,
+                "newlyTranslated": [],
+            }
+        if not llm_config.configured:
+            return {
+                "started": False,
+                "running": False,
+                "reason": "LLM未配置",
+                "total": len(missing),
+                "completed": 0,
+                "remaining": len(missing),
+                "newlyTranslated": [],
+            }
+
+        with self._bg_lock:
+            if self._bg_thread is not None and self._bg_thread.is_alive():
+                st = dict(self._bg_state)
+                st["started"] = False
+                st["remaining"] = max(0, st["total"] - st["completed"] - st["failed"])
+                return st
+
+            self._bg_state = {
+                "running": True,
+                "total": len(missing),
+                "completed": 0,
+                "failed": 0,
+                "newlyTranslated": [],
+            }
+
+            def _worker() -> None:
+                def _process_one(pid: str) -> None:
+                    try:
+                        self.translate_and_interpret(pid, llm_config, force=False)
+                        with self._bg_lock:
+                            self._bg_state["completed"] += 1
+                            self._bg_state["newlyTranslated"].append(pid)
+                    except Exception:
+                        with self._bg_lock:
+                            self._bg_state["failed"] += 1
+
+                try:
+                    with ThreadPoolExecutor(max_workers=2) as pool:
+                        list(pool.map(_process_one, missing))
+                finally:
+                    with self._bg_lock:
+                        self._bg_state["running"] = False
+
+            self._bg_thread = threading.Thread(target=_worker, name="func-med-bg-translate", daemon=True)
+            self._bg_thread.start()
+            st = dict(self._bg_state)
+            st["started"] = True
+            st["remaining"] = len(missing)
+            return st
+
+    def get_background_translation_status(self) -> dict[str, Any]:
+        with self._bg_lock:
+            st = dict(self._bg_state)
+            st["remaining"] = max(0, st["total"] - st["completed"] - st["failed"])
+            st["newlyTranslated"] = list(st["newlyTranslated"])
+            return st

@@ -24,6 +24,7 @@ from csindex_service import (
 )
 from functional_medicine_service import GROUP_DEFINITIONS, FunctionalMedicineService
 from index_valuation_service import get_index_valuation_data
+from market_bottom_service import build_market_bottom_detail
 from live_market_service import LiveMarketService
 from macro_strategy_service import build_macro_strategy_detail, load_macro_strategy_dataset
 from my_ebooks_service import MyEbooksService
@@ -466,12 +467,24 @@ class FinanceDataProvider:
             f_books = pool.submit(self.books.get_all_books, True)
             f_papers = pool.submit(self.func_med.ensure_catalog_loaded, True)
             f_macro_strat = pool.submit(load_macro_strategy_dataset, True) if self.allow_network else None
+            f_bottom = pool.submit(
+                build_market_bottom_detail,
+                self.csi_cache_path,
+                self.live_market,
+                self.allow_network,
+                True,
+            ) if self.allow_network else None
             bundle = f_csi.result()
             live_stats = f_live.result()
             f_books.result()
             f_papers.result()
             if f_macro_strat is not None:
                 f_macro_strat.result()
+            if f_bottom is not None:
+                try:
+                    f_bottom.result()
+                except Exception:
+                    pass
 
         s_985 = bundle["series"]["000985"]
         s_h985 = bundle["series"]["H00985"]
@@ -714,6 +727,15 @@ class FinanceDataProvider:
             "changePct": 0.0,
             "subBadge": "多维估值",
         }
+        market_bottom_item = {
+            "id": "market-bottom-check",
+            "code": "BOTTOM·五维",
+            "name": "判断市场是否跌到位",
+            "meta": "政策·两融·宽基ETF·估值·量价综合研判",
+            "value": "资金跟踪",
+            "changePct": 0.0,
+            "subBadge": "底部研判",
+        }
         macro_index_items = [six_dim_item]
         for x in live_indices:
             macro_index_items.append({
@@ -730,6 +752,7 @@ class FinanceDataProvider:
             })
             if x["id"] == "csi-all-share-tri":
                 macro_index_items.append(index_val_item)
+                macro_index_items.append(market_bottom_item)
 
         return {
             "domains": [
@@ -917,6 +940,12 @@ class FinanceDataProvider:
                         index_code="H00985",
                         range_key=range_key,
                         freq=freq,
+                        allow_network=self.allow_network,
+                    )
+                if item_id == "market-bottom-check":
+                    return build_market_bottom_detail(
+                        self.csi_cache_path,
+                        self.live_market,
                         allow_network=self.allow_network,
                     )
                 if item_id == "index-valuation-percentiles":

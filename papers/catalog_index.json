@@ -1,9 +1,9 @@
 {
-  "updatedAt": 1796706972.4553993,
-  "updatedAtStr": "2026-12-08 13:16",
-  "lastUpdatedDate": "2026-12-08",
-  "windowStart": "2024-12-08",
-  "windowMode": "近2年高关注前沿论文：2024-12-08 至 2026-12-08",
+  "updatedAt": 1797212135.0436223,
+  "updatedAtStr": "2026-12-14 09:35",
+  "lastUpdatedDate": "2026-12-14",
+  "windowStart": "2026-12-13",
+  "windowMode": "增量更新：2026-12-13 至 2026-12-14",
   "groups": {
     "pregnancy": [
       {
@@ -135,22 +135,6 @@
         "isNew": false
       },
       {
-        "pmcid": "PMC11642076",
-        "pmid": "39684937",
-        "doi": "10.3390/ijms252313227",
-        "title": "The Role of the Vaginal and Endometrial Microbiomes in Infertility and Their Impact on Pregnancy Outcomes in Light of Recent Literature.",
-        "authors": "Balla B, Illés A, Tobiás B, Pikó H, Beke A, Sipos M, Lakatos P, Kósa JP.",
-        "journal": "Int J Mol Sci",
-        "pubDate": "2024-12-09",
-        "pubYear": "2024",
-        "citedByCount": 27,
-        "language": "eng",
-        "isOpenAccess": true,
-        "abstract": "",
-        "subGroup": "pregnancy",
-        "isNew": false
-      },
-      {
         "pmcid": "PMC12072551",
         "pmid": "40364153",
         "doi": "10.3390/jcm14093121",
@@ -239,6 +223,22 @@
         "journal": "Diabetes Obes Metab",
         "pubDate": "2025-11-03",
         "pubYear": "2026",
+        "citedByCount": 19,
+        "language": "eng",
+        "isOpenAccess": true,
+        "abstract": "",
+        "subGroup": "pregnancy",
+        "isNew": false
+      },
+      {
+        "pmcid": "PMC11999853",
+        "pmid": "40241987",
+        "doi": "10.3389/fendo.2025.1393883",
+        "title": "The impact of environmental and dietary exposure on gestational diabetes mellitus: a comprehensive review emphasizing the role of oxidative stress.",
+        "authors": "Sun C, Shen J, Fang R, Huang H, Lai Y, Hu Y, Zheng J.",
+        "journal": "Front Endocrinol (Lausanne)",
+        "pubDate": "2025-04-02",
+        "pubYear": "2025",
         "citedByCount": 19,
         "language": "eng",
         "isOpenAccess": true,

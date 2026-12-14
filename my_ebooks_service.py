@@ -473,8 +473,13 @@ class MyEbooksService:
                 "text": text[:2000],
                 "createdAt": now_str,
             }
+            if "start" in note or "end" in note:
+                start, end = note.get("start"), note.get("end")
+                if type(start) is not int or type(end) is not int or not 0 <= start < end:
+                    raise ValueError("笔记原文位置无效。")
+                record.update(start=start, end=end)
             book_notes.append(record)
-            book_notes.sort(key=lambda x: (int(x.get("chapterIdx") or 1), int(x.get("pageNo") or 1), x.get("createdAt") or ""))
+            book_notes.sort(key=lambda x: (int(x.get("chapterIdx") or 1), int(x.get("pageNo") or 1), x.get("start", float("inf"))))
             all_notes[book_id] = book_notes
             self._write_json(self.notes_path, all_notes)
             return record
