@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
@@ -85,6 +86,13 @@ def create_server(
     store = PortfolioStore(portfolio_path or (root / "data" / "portfolio.json"))
     llm_cache = LlmAnalysisCache(llm_cache_path or (root / "data" / "llm_analysis_cache.json"))
     provider = FinanceDataProvider(store, allow_network=allow_network)
+    if allow_network and config.configured:
+        threading.Thread(
+            target=provider.func_med.start_background_translations,
+            args=(config,),
+            name="func-med-startup-translate",
+            daemon=True,
+        ).start()
 
     class FinanceHandler(BaseHTTPRequestHandler):
         protocol_version = "HTTP/1.1"
@@ -175,6 +183,63 @@ def create_server(
                     return self._send_json(200, provider.get_catalog())
                 if pathname == "/api/papers/translate-status":
                     return self._send_json(200, provider.func_med.get_background_translation_status())
+                if pathname == "/api/papers/video/status":
+                    item_id = (query.get("id") or [""])[0].strip()
+                    if not item_id:
+                        raise HttpError(400, "缺少论文 ID。")
+                    return self._send_json(200, provider.func_med.media.get_video_status(item_id))
+                if pathname == "/api/papers/video/file":
+                    item_id = (query.get("id") or [""])[0].strip().upper()
+                    if not item_id or not item_id.startswith("PMC") or not item_id[3:].isdigit():
+                        raise HttpError(400, "无效的论文 ID。")
+                    mp4_path = provider.func_med.papers_dir / f"{item_id}.mp4"
+                    if not mp4_path.is_file():
+                        raise HttpError(404, "该论文尚未导出科普视频。")
+                    download = (query.get("download") or ["0"])[0] == "1"
+                    file_size = mp4_path.stat().st_size
+                    range_hdr = self.headers.get("Range")
+                    start = 0
+                    end = file_size - 1
+                    status_code = 200
+                    if range_hdr and range_hdr.startswith("bytes="):
+                        spec = range_hdr[6:].split(",")[0].strip()
+                        parts = spec.split("-")
+                        try:
+                            if parts[0]:
+                                start = max(0, int(parts[0]))
+                            if len(parts) > 1 and parts[1]:
+                                end = min(file_size - 1, int(parts[1]))
+                            if start <= end < file_size:
+                                status_code = 206
+                            else:
+                                start, end = 0, file_size - 1
+                        except ValueError:
+                            start, end = 0, file_size - 1
+                    chunk_len = end - start + 1
+                    self.send_response(status_code)
+                    self.send_header("Content-Type", "video/mp4")
+                    self.send_header("Accept-Ranges", "bytes")
+                    self.send_header("Content-Length", str(chunk_len))
+                    if status_code == 206:
+                        self.send_header("Content-Range", f"bytes {start}-{end}/{file_size}")
+                    if download:
+                        self.send_header("Content-Disposition", f'attachment; filename="{item_id}_functional_medicine.mp4"')
+                    self.send_header("Cache-Control", "no-store")
+                    self.end_headers()
+                    if self.command != "HEAD":
+                        try:
+                            with mp4_path.open("rb") as f:
+                                f.seek(start)
+                                remaining = chunk_len
+                                while remaining > 0:
+                                    buf = f.read(min(65536, remaining))
+                                    if not buf:
+                                        break
+                                    self.wfile.write(buf)
+                                    remaining -= len(buf)
+                        except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
+                            pass
+                    return
                 if pathname == "/api/detail":
                     domain = (query.get("domain") or [""])[0]
                     category = (query.get("category") or [""])[0]
@@ -199,7 +264,10 @@ def create_server(
             if self.command == "POST":
                 body = self._read_json()
                 if pathname == "/api/refresh":
-                    return self._send_json(200, provider.refresh_all())
+                    refreshed = provider.refresh_all()
+                    if allow_network and config.configured:
+                        provider.func_med.start_background_translations(config)
+                    return self._send_json(200, refreshed)
 
                 if pathname == "/api/portfolio":
                     kind = str(body.get("kind") or "")
@@ -232,6 +300,33 @@ def create_server(
                     except KeyError as exc:
                         raise HttpError(404, str(exc)) from exc
                     return self._send_json(200, result)
+
+                if pathname == "/api/papers/media-copy":
+                    item_id = str(body.get("id") or "").strip()
+                    force = bool(body.get("force", False))
+                    if not item_id:
+                        raise HttpError(400, "缺少论文 ID。")
+                    try:
+                        detail = provider.func_med.get_paper_detail(item_id)
+                        result = provider.func_med.media.generate_media_copy(detail, config, force=force)
+                    except KeyError as exc:
+                        raise HttpError(404, str(exc)) from exc
+                    except RuntimeError as exc:
+                        raise HttpError(500, str(exc)) from exc
+                    return self._send_json(200, result)
+
+                if pathname == "/api/papers/video/generate":
+                    item_id = str(body.get("id") or "").strip()
+                    force = bool(body.get("force", False))
+                    voice = str(body.get("voice") or "zh-CN-XiaoxiaoNeural").strip()
+                    if not item_id:
+                        raise HttpError(400, "缺少论文 ID。")
+                    try:
+                        detail = provider.func_med.get_paper_detail(item_id)
+                        status = provider.func_med.media.start_video_export(detail, config, force=force, voice=voice)
+                    except KeyError as exc:
+                        raise HttpError(404, str(exc)) from exc
+                    return self._send_json(200, status)
 
                 if pathname == "/api/ebooks/bookmark":
                     book_id = str(body.get("bookId") or "").strip()

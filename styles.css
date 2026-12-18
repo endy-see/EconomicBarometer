@@ -4499,5 +4499,301 @@ td.cell-down {
   }
 }
 
+/* ===== Functional Medicine Self-Media Copywriting & Video Export ===== */
+.paper-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.paper-media-body {
+  max-height: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.paper-media-empty {
+  padding: 18px 16px;
+  border-radius: 10px;
+  background: #f5f9f7;
+  border: 1px dashed #b9d5c8;
+  text-align: center;
+  color: #2b3d37;
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.paper-media-empty p {
+  margin: 0 0 12px;
+}
+
+.paper-media-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 13px;
+  border-radius: 7px;
+  border: 1px solid #c9d8d0;
+  background: #ffffff;
+  color: #17493a;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.14s ease;
+}
+
+.paper-media-btn:hover {
+  border-color: var(--moss, #176b55);
+  background: #eef6f2;
+}
+
+.paper-media-btn.is-primary {
+  background: var(--moss, #176b55);
+  border-color: var(--moss, #176b55);
+  color: #ffffff;
+}
+
+.paper-media-btn.is-primary:hover {
+  background: #104536;
+  border-color: #104536;
+}
+
+.paper-media-header-card {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f3f9f6 0%, #fbfcf9 100%);
+  border: 1px solid #cfe2d8;
+}
+
+.paper-media-title-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #176b55;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.paper-media-hook {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.45;
+  color: #12241f;
+}
+
+.paper-media-alts {
+  font-size: 12px;
+  color: #495d56;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #e1ebe6;
+  margin-bottom: 8px;
+}
+
+.paper-media-alt-item {
+  margin-top: 3px;
+}
+
+.paper-media-meta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-bottom: 8px;
+}
+
+.paper-media-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.paper-media-tag {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e5f3ec;
+  color: #135442;
+}
+
+.paper-media-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.paper-media-article-wrap {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e2e8e4;
+}
+
+.paper-scenes-details {
+  border: 1px solid #dde6e1;
+  border-radius: 8px;
+  background: #fafbf9;
+  padding: 8px 12px;
+}
+
+.paper-scenes-details summary {
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #176b55;
+  user-select: none;
+}
+
+.paper-scenes-list {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.paper-scene-item {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #e6ece8;
+  font-size: 12.5px;
+}
+
+.paper-scene-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.paper-scene-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 4px;
+  background: #e6f3ec;
+  color: #145c49;
+}
+
+.paper-scene-pts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 11.5px;
+  color: #4b5e58;
+  margin-bottom: 4px;
+}
+
+.paper-scene-narr {
+  margin: 0;
+  color: #253530;
+  line-height: 1.6;
+}
+
+.paper-video-box {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #f4f8f6;
+  border: 1px solid #cde0d7;
+}
+
+.paper-video-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.paper-video-head h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: #124839;
+}
+
+.paper-video-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.paper-voice-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #364943;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.paper-voice-select {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #c5d5cd;
+  background: #ffffff;
+  color: #172321;
+  font-size: 12px;
+}
+
+.paper-video-progress-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: #144d3d;
+  margin-bottom: 6px;
+}
+
+.paper-video-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: #dbe6e0;
+  overflow: hidden;
+}
+
+.paper-video-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #176b55, #d99a1e);
+  transition: width 0.35s ease;
+}
+
+.paper-video-player {
+  width: 100%;
+  border-radius: 8px;
+  background: #0f1f1b;
+  margin-bottom: 10px;
+  max-height: 360px;
+}
+
+.paper-video-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.paper-video-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.paper-video-error {
+  margin: 0 0 8px;
+  color: #b91c1c;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
 
 

@@ -20,6 +20,7 @@ from urllib import parse as urllib_parse
 from urllib import request as urllib_request
 
 from llm_client import LlmConfig, LlmError, call_chat_completions
+from paper_media_service import PaperMediaService
 
 USER_AGENT = "FinanceFabric/1.0 (+https://europepmc.org/)"
 EUROPEPMC_SEARCH_URL = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
@@ -340,6 +341,7 @@ class FunctionalMedicineService:
         }
         self._paper_locks: dict[str, threading.Lock] = {}
         self._catalog: dict[str, Any] = self._read_json(self.index_path)
+        self.media = PaperMediaService(self.papers_dir)
 
     def _get_paper_lock(self, pmcid: str) -> threading.Lock:
         key = pmcid.strip().upper()
@@ -633,6 +635,8 @@ class FunctionalMedicineService:
                 "translationSkipped": bool(zh_cache.get("translationSkipped", is_chinese)),
                 "translatedAt": zh_cache.get("translatedAt", ""),
                 "model": zh_cache.get("model", ""),
+                "mediaCopy": self.media.get_cached_media_copy(meta["pmcid"]),
+                "videoStatus": self.media.get_video_status(meta["pmcid"]),
             },
             "summary": abstract_text[:600],
             "highlights": [
@@ -799,7 +803,7 @@ class FunctionalMedicineService:
             dismissed.add(target)
             self._catalog["dismissedIds"] = sorted(dismissed)
 
-            for suffix in (".xml", ".parsed.json", ".zh.json"):
+            for suffix in (".xml", ".parsed.json", ".zh.json", ".media.json", ".mp4"):
                 try:
                     (self.papers_dir / f"{target}{suffix}").unlink(missing_ok=True)
                 except OSError:

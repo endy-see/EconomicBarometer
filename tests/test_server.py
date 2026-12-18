@@ -568,6 +568,41 @@ class TestFunctionalMedicineWorkflow(unittest.TestCase):
             finally:
                 fms.fetch_europepmc_papers = orig_fetch
 
+    def test_paper_media_copy_and_consistent_frame_rendering(self) -> None:
+        from paper_media_service import (
+            PaperMediaService,
+            VIDEO_HEIGHT,
+            VIDEO_WIDTH,
+            _render_intro_outro_frame,
+            _render_scene_frame,
+            _split_sentences,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            pdir = Path(tmp)
+            svc = PaperMediaService(pdir)
+            self.assertIsNone(svc.get_cached_media_copy("PMC12064790"))
+            st0 = svc.get_video_status("PMC12064790")
+            self.assertFalse(st0["ready"])
+            self.assertFalse(st0["running"])
+
+            chunks = _split_sentences("肠道菌群不仅影响消化，还通过短链脂肪酸调节母胎免疫耐受。维生素D与Omega-3协同抗炎。")
+            self.assertGreaterEqual(len(chunks), 2)
+
+            scene = {
+                "index": 3,
+                "chapterTag": "03 · 机制拆解",
+                "headline": "肠道菌群如何守护母胎免疫平衡",
+                "visualType": "mechanism_flow",
+                "keyPoints": ["膳食纤维发酵产生丁酸", "加固肠上皮紧密连接", "调节Treg免疫耐受"],
+                "diagramItems": ["膳食多酚与益生元", "短链脂肪酸丁酸", "母胎免疫稳态"],
+                "citationNote": "Nature Communications · PMC12064790",
+            }
+            img = _render_scene_frame(scene, 8, "孕期", "Nature Communications", "PMC12064790", chunks[0], 0.4)
+            self.assertEqual(img.size, (VIDEO_WIDTH, VIDEO_HEIGHT))
+            intro = _render_intro_outro_frame(True, "孕期肠道微生态科普", "严谨功能医学解读", "孕期", "Nature Communications", "PMC12064790", ["#功能医学"])
+            self.assertEqual(intro.size, (VIDEO_WIDTH, VIDEO_HEIGHT))
+
 
 if __name__ == "__main__":
     unittest.main()

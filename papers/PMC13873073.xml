@@ -1,0 +1,1508 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Gut Microbes</journal-id><journal-id journal-id-type="iso-abbrev">Gut Microbes</journal-id><journal-id journal-id-type="pmc-domain-id">1365</journal-id><journal-id journal-id-type="pmc-domain">gmic</journal-id><journal-id journal-id-type="nlm-id">101495343</journal-id><journal-title-group><journal-title>Gut Microbes</journal-title></journal-title-group><issn pub-type="ppub">1949-0976</issn><issn pub-type="epub">1949-0984</issn><publisher><publisher-name>Taylor &amp; Francis</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13873073</article-id><article-id pub-id-type="pmcid-ver">PMC13873073.1</article-id><article-id pub-id-type="pmcaid">13873073</article-id><article-id pub-id-type="pmcaiid">13873073</article-id><article-id pub-id-type="pmid">43179192</article-id><article-id pub-id-type="doi">10.1080/19490976.2026.2776983</article-id><article-id pub-id-type="publisher-id">2776983</article-id><article-version-alternatives><article-version article-version-type="pmc-version">1</article-version><article-version article-version-type="VoR" vocab="JAV" vocab-identifier="http://www.niso.org/publications/rp/RP-8-2008.pdf" vocab-term="Version of Record">Version of Record</article-version></article-version-alternatives><article-categories><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group><subj-group subj-group-type="article-type"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Multi-site maternal microbiome patterns in preeclampsia and associations with postpartum blood pressure and early infant microbiome features</article-title><alt-title alt-title-type="left-running-head">C. L. BIRCHALL ET AL.</alt-title><alt-title alt-title-type="right-running-head">GUT MICROBES</alt-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Birchall</surname><given-names initials="CL">Courtney L.</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff1" ref-type="aff">a</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5178-6478</contrib-id><name name-style="western"><surname>Vargas-Robles</surname><given-names initials="D">Daniela</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff2" ref-type="aff">b</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hickey</surname><given-names initials="DC">Dylan C.</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff2" ref-type="aff">b</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Cohen-Sandler</surname><given-names initials="R">Rose</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff3" ref-type="aff">c</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Dmello</surname><given-names initials="M">Monalisa</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff1" ref-type="aff">a</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Leftwich</surname><given-names initials="HK">Heidi K.</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff1" ref-type="aff">a</xref><xref rid="cor0001" ref-type="corresp">*</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5967-9623</contrib-id><name name-style="western"><surname>Maldonado-Contreras</surname><given-names initials="A">Ana</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Project administration" vocab-term-identifier="https://credit.niso.org/contributor-roles/project-administration/">Project administration</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role><xref rid="aff2" ref-type="aff">b</xref><xref rid="cor0001" ref-type="corresp">*</xref></contrib><aff id="aff1">
+<label>a</label>
+<institution>Chan Medical School, Department of Obstetrics and Gynecology, University of Massachusetts</institution>, <city>Worcester</city>, <state>MA</state>, <country>USA</country>
+</aff><aff id="aff2">
+<label>b</label>
+<institution>Chan Medical School, Department of Microbiology, University of Massachusetts</institution>, <city>Worcester</city>, <state>MA</state>, <country>USA</country>
+</aff><aff id="aff3">
+<label>c</label>
+<institution>Chan Medical School, University of Massachusetts</institution>, <city>Worcester</city>, <state>MA</state>, <country>USA</country>
+</aff></contrib-group><author-notes><corresp id="cor0001">
+<bold>CONTACT</bold> Ana Maldonado-Contreras <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="Ana.Maldonado@umassmed.edu">Ana.Maldonado@umassmed.edu</email>
+<institution>University of Massachusetts Chan Medical School, Department of Microbiology</institution>, <city>Worcester</city>, <state>MA</state>, <country>USA</country>; Heidi K. Leftwich <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="Heidi.Leftwich@umassmemorial.org">Heidi.Leftwich@umassmemorial.org</email>
+<institution>University of Massachusetts Chan Medical School, Department of Obstetrics and Gynecology</institution>, <city>Worcester</city>, <state>MA</state>, <country>USA</country>
+</corresp></author-notes><pub-date date-type="pub" publication-format="electronic"><day>12</day><month>12</month><year>2026</year></pub-date><pub-date date-type="collection" publication-format="electronic"><year>2026</year></pub-date><volume>18</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">502786</issue-id><elocation-id>2776983</elocation-id><pub-history><event event-type="pmc-release"><date><day>12</day><month>12</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>16</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-16 16:19:28.467"><day>16</day><month>12</month><year>2026</year></date></event><event event-type="received"><date><day>27</day><month>4</month><year>2026</year></date></event><event event-type="revised"><date><day>24</day><month>11</month><year>2026</year></date></event><event event-type="accepted"><date><day>7</day><month>12</month><year>2026</year></date></event><event event-type="tagger"><event-desc>MPS</event-desc><date><day>11</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2026 The Author(s). Published with license by Taylor &amp; Francis Group, LLC.</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>The Author(s)</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link>), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="KGMI_18_2776983.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="KGMI_18_2776983.pdf"/><abstract><title>Abstract</title><p>Preeclampsia has been linked to alterations in the maternal microbiome, but the clinical relevance of these microbial features beyond delivery remains unclear. We comprehensively profiled the oral, vaginal, and gut microbiomes of women with (<italic toggle="yes">n</italic> = 49) and without (<italic toggle="yes">n</italic> = 51) preeclampsia, along with early infant stool, in a diverse U.S. cohort. Women were recruited at delivery, and microbiome profiling was performed using <italic toggle="yes">16S rRNA</italic> gene sequencing (maternal oral and vaginal samples and infant stool) and shotgun metagenomics (maternal rectal swabs). Higher maternal oral alpha diversity and gut richness at delivery were associated with lower blood pressure at 6 weeks postpartum, with generally consistent findings across sensitivity analyzes. Preeclampsia itself was associated with modest, site-specific microbiome differences, including altered oral community composition and selected gut taxonomic differences and exploratory functional signals, whereas vaginal differences were more limited and context-dependent. Infants born to women with preeclampsia with severe features had lower diversity than infants born to women without severe features. These findings support a relationship between maternal microbial features and postpartum vascular health while underscoring the site- and context-specific nature of microbiome associations with preeclampsia.</p><sec disp-level="1" id="s0001"><title>Clinical relevance</title><p>This study identifies maternal oral alpha diversity and gut richness at delivery as a correlate of 6-week postpartum blood pressure, linking oral and gut microbiome features to maternal vascular health after pregnancy. Preeclampsia was associated with more modest, site-specific microbial differences rather than a uniform multi-niche dysbiosis. These findings support further longitudinal investigation of the maternal microbiome as a potential marker or mediator of vascular recovery following hypertensive pregnancy, while emphasizing that clinical utility will require validation across pregnancy and the postpartum period.</p></sec></abstract><abstract abstract-type="plain-language-summary"><title>Article highlights</title><p>
+<list list-type="bullet" id="l0001"><list-item><p>Higher oral alpha diversity and gut richness at delivery were associated with lower postpartum blood pressure.</p></list-item><list-item><p>Preeclampsia was associated with modest, site-specific maternal microbiome differences.</p></list-item><list-item><p>Oral community composition showed the clearest community-level disease associationGut findings were primarily taxonomic and exploratory functional signals, while vaginal differences were context-dependent.</p></list-item><list-item><p>Infant microbiome differences were most evident with severe maternal preeclampsia.</p></list-item></list>
+</p></abstract><kwd-group kwd-group-type="author"><title>Keywords</title><kwd>Preeclampsia</kwd><kwd>microbiome</kwd><kwd>oral microbiome</kwd><kwd>vaginal microbiome</kwd><kwd>gut microbiome</kwd><kwd>infant microbiome</kwd><kwd>pregnancy</kwd></kwd-group><support-group><funding-group><award-group><funding-source>
+<institution-wrap><institution>Center for Clinical and Translational Science, University of Massachusetts</institution><institution-id institution-id-type="open-funder-registry">10.13039/100011353</institution-id></institution-wrap>
+</funding-source></award-group><award-group><funding-source>
+<institution-wrap><institution>Gerber Foundation</institution><institution-id institution-id-type="open-funder-registry">10.13039/100001130</institution-id></institution-wrap>
+</funding-source></award-group><funding-statement>This work was funded by a Novice Researcher Grant awarded to Dr. Courtney Birchall by The Gerber Foundation and the Pilot Project Program awarded to Drs. Leftwich and Maldonado-Contreras by the UMass Center for Clinical and Translational Science (UMCCTS). Neither The Gerber Foundation nor the UMCCTS play a role in study design, analysis planning, or manuscript development.</funding-statement></funding-group></support-group><counts><fig-count count="6"/><table-count count="1"/><equation-count count="0"/><ref-count count="54"/><page-count count="18"/><word-count count="6644"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec disp-level="1" id="s0002"><title>Background</title><p>Preeclampsia, a hypertensive disorder of pregnancy, is a leading cause of maternal and neonatal morbidity and mortality worldwide.<xref rid="cit0001" ref-type="bibr">
+<sup>1</sup>
+</xref> In the United States (US), preeclampsia affects up to 10% of pregnancies, and its incidence continues rising remaining as one of the most critical unresolved challenges in obstetric medicine.<xref rid="cit0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Beyond its acute presentation, preeclampsia confers profound and lasting health consequences across the lifespan. Women who experience preeclampsia have a four-fold increased risk of heart failure and a two-fold higher risk of ischemic heart disease, stroke, and cardiovascular mortality later in life,<xref rid="cit0003" ref-type="bibr">
+<sup>3</sup>
+</xref> establishing preeclampsia as an early sentinel event for future cardiovascular disease. To prevent preeclampsia, the current standard of care is the daily ingestion of low-dose aspirin, which only reduces the risk by approximately 20%.<xref rid="cit0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0005" ref-type="bibr">
+<sup>5</sup>
+</xref> The only curative treatment for preeclampsia remains delivery, which frequently occurs preterm to prevent disease progression and prevent maternal and fetal morbidity and mortality.</p><p>Several biological mechanisms and risk factors have been implicated in the development of preeclampsia, including abnormal placentation, endothelial dysfunction, immune dysregulation, genetic predisposition, maternal age, BMI, and the microbiome. The microbiome offers new opportunities to understand the etiology of the disease and to identify potential interventions.</p><p>Altered oral, vaginal, and gut microbiota have been associated with preeclampsia.<xref rid="cit0006" ref-type="bibr">
+<sup>6-10</sup>
+</xref> Studies in mouse models have shown that microbiome differences in preeclampsia can be causal, influencing blood pressure, placental development, and fetal growth through immune and metabolic pathways.<xref rid="cit0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Inoculation of mice with gut microbiota from women with preeclampsia induces hypertension, proteinuria, and impaired fetal and placental growth, alongside a shift toward pro-inflammatory immune responses, including a reduction in regulatory T cells (Tregs) - a change also described in pregnant women with preeclampsia and implicated in abnormal placental development.<xref rid="cit0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0012" ref-type="bibr">
+<sup>12-14</sup>
+</xref> Short-chain fatty acids (SCFAs), produced by bacterial fermentation of dietary fibers, appear central to these effects. Mice lacking SCFA-producing bacteria or raised germ-free show impaired placental growth and vascularization, whereas SCFA supplementation restores normal placental development.<xref rid="cit0011" ref-type="bibr">
+<sup>11</sup>
+</xref> These findings support the hypothesis that depletion of beneficial microbial functions, including SCFA production, may contribute to preeclampsia pathogenesis.</p><p>Most work examining the association between the microbiome and preeclampsia has been conducted outside the U.S. and is focused on the gut microbiome, with only a few examining oral and/or vaginal microbiota. These studies do not represent populations in the U.S., who would have very different environmental factors that directly impact their microbiome, such as diet, lifestyle, and stressors, which could result in different outcome.<xref rid="cit0015" ref-type="bibr">
+<sup>15-19</sup>
+</xref> Here, we aimed to determine whether maternal oral, vaginal, and gut microbiome features at delivery are associated with postpartum blood pressure and to characterize site-specific microbiome differences associated with preeclampsia in a U.S. cohort. We further examined whether maternal preeclampsia was associated with early infant gut microbiome composition, which is key for immune development and programming.<xref rid="cit0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Characterizing microbiome patterns associated with preeclampsia in U.S. populations may generate hypotheses for longitudinal and mechanistic studies.</p></sec><sec disp-level="1" id="s0003"><title>Methods</title><p>
+<italic toggle="yes">Study Design:</italic> We recruited pregnant women with preeclampsia and normotensive controls at the time of delivery at UMass Memorial Health between January 2023 and March 2024. Preeclampsia was defined as new-onset hypertension after 20 weeks’ gestation (≥140 systolic or ≥90 diastolic) along with new-onset proteinuria (≥300 mg proteinuria/24 hours) and/or a severe feature. Severe features of preeclampsia included severe hypertension (≥160 systolic or ≥110 diastolic), impaired liver function (AST and/or ALT ≥ 2x normal), renal insufficiency (creatinine ≥1.1 or a doubling of baseline), persistent right upper quadrant/epigastric pain, neurologic symptoms, pulmonary edema, HELLP syndrome (<underline>h</underline>emolysis, <underline>e</underline>levated <underline>l</underline>iver enzymes, <underline>l</underline>ow <underline>p</underline>latelets), or thrombocytopenia &lt;100,000.<xref rid="cit0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0023" ref-type="bibr">
+<sup>23</sup>
+</xref> All women enrolled were planning a vaginal delivery, known to the Group Beta Streptococcus negative, and had intact membranes at the time of specimen collection. Potential preeclamptic recruits were excluded if they took probiotics regularly, had diagnoses of gestational hypertension or chronic hypertension, and/or received antibiotics or had a known intraamniotic infection during their labor before recruitment. Normotensive controls were women who met the inclusion and exclusion criteria outlined above and did not meet the criteria for preeclampsia during pregnancy before delivery. The study protocol was approved by the UMass Chan Institutional Review Board (Docket # H00020140). Written informed consent was obtained from all participants in the study. The study adhered to the Declaration of Helsinki guidelines.</p><p>
+<italic toggle="yes">Sample and Clinical Data Collection:</italic> Oral, vaginal, and rectal samples from mothers were collected using swabs before rupture of membranes and before any peripartum antibiotic (if any). For infants, soiled diapers were obtained before hospital discharge (0-6 days after delivery). We retrospectively collected clinical data including pre-pregnancy weight, total gestational weight gain, diabetes (gestational or preexisting), peripartum use of antibiotic or during pregnancy, other medications, pregnancy outcomes, post-partum systolic and diastolic blood pressure measurements, infant weight and gender, and NICU admissions, via a chart review of electronic medical records.</p><p>
+<italic toggle="yes">Microbiome Profiling:</italic> Microbial DNA was extracted from all samples using the Qiagen DNeasy PowerSoil Pro Kit following the manufacturer’s protocol, with minor modifications described in the Supplementary Methods. Maternal oral and vaginal microbiomes were profiled by sequencing the V1-V3 region of the <italic toggle="yes">16S rRNA</italic> gene, while infant stool samples were characterized using the V3-V4 region. Maternal gut microbiome composition (assessed by rectal swabs) was examined using shotgun metagenomic sequencing. All libraries were sequenced on an Illumina NextSeq 2000 platform using standard paired-end protocols.</p><p>
+<italic toggle="yes">Bioinformatic Processing of Sequences</italic>. <italic toggle="yes">16S rRNA</italic> gene sequences were processed using standard pipelines in QIIME2<xref rid="cit0024" ref-type="bibr">
+<sup>24</sup>
+</xref> with DADA2<xref rid="cit0025" ref-type="bibr">
+<sup>25</sup>
+</xref> for quality filtering, denoising, and generation of amplicon sequence variants (ASVs). Taxonomic classification was performed using curated reference databases. ASVs classified as archaea, chloroplasts, and mitochondria, unclassified at the order level or higher, or present in only one sample were removed. ASVs with relative abundance below 0.1% in the oral/vaginal or infant stool dataset were removed. Normalization was performed by rarefying each dataset separately. Microbiome diversity metrics were computed using the <italic toggle="yes">vegan</italic>
+<xref rid="cit0026" ref-type="bibr">
+<sup>26</sup>
+</xref> and <italic toggle="yes">phyloseq</italic>
+<sup>
+<xref rid="cit0027" ref-type="bibr">27</xref>
+</sup> functions. Shotgun metagenomic sequences from rectal swabs were quality-filtered to remove contaminants and host DNA using KneadData. Taxonomic profiling was performed using MetaPhlAn4, and species-level profiles were mapped to Genome Taxonomy Database (GTDB) annotations. For detailed description of sequencing processing and success as well as sample counts by body site, preeclampsia status, severity, and ethnicity refer to <bold>Table S1-3.</bold>
+</p><p>
+<italic toggle="yes">Microbiome Diversity and Statistical Analyzes.</italic> Microbial diversity was assessed at the ASV level using normalized data. Alpha diversity was evaluated using observed richness, Shannon, and Simpson indices, and beta diversity using Bray-Curtis and binary Jaccard distances. Analyzes compared preeclampsia status (preeclampsia vs. normotensive controls) and, among women with preeclampsia, disease severity (with vs. without severe features). Alpha-diversity differences were assessed using linear regression, with transformations applied as needed to meet model assumptions and robust regression used when appropriate. Beta-diversity differences were assessed using PERMANOVA<xref rid="cit0028" ref-type="bibr">
+<sup>28</sup>
+</xref> (adonis2; 9,999 permutations; marginal tests), with multivariate dispersion evaluated using betadisper.</p><p>For maternal oral, vaginal, and gut microbiomes, minimally adjusted models included ethnicity, pre-pregnancy BMI, and antibiotic use during pregnancy. Fully adjusted models additionally included gestational age at delivery, gestational diabetes, and antihypertensive medication use. Sensitivity analyzes repeated the minimally adjusted model after restriction to term deliveries (≥37 weeks; <bold>Table S4</bold>). Potential effect modification by pre-pregnancy BMI was assessed using formal preeclampsia-by-BMI interaction terms.</p><p>Ethnicity was included in overall models as Hispanic/Latina versus not Hispanic/Latina. For descriptive and stratified analyzes, participants were classified as Hispanic, non-Hispanic White, or Other; ethnicity-stratified analyzes were restricted to Hispanic and non-Hispanic White participants. Because oral and vaginal microbiome profiles differed by ethnicity, exploratory stratified analyzes were conducted within these groups using models adjusted for pre-pregnancy BMI and antibiotic use during pregnancy, with gestational age added in sensitivity analyzes. Formal preeclampsia-by-race/ethnicity interaction terms were evaluated for oral, vaginal, and gut diversity.</p><p>Among women with preeclampsia, severity analyzes were adjusted for ethnicity, pre-pregnancy BMI, and antibiotic use during pregnancy, with gestational age added in sensitivity analyzes. These analyzes were also repeated among term deliveries. For maternal gut alpha diversity, Shannon diversity was Box-Cox transformed, and Simpson diversity was analyzed using robust regression.</p><p>Infant microbiome analyzes included maternal preeclampsia status, postnatal age at stool collection, and maternal antibiotic use during pregnancy in minimally adjusted models. Fully adjusted models additionally included delivery mode, gestational age at delivery, and infant birth weight. Sensitivity analyzes were restricted to term births (≥37 weeks; <bold>Table S4</bold>). The same modeling framework was applied to analyzes of maternal preeclampsia severity. NICU admission was not included because it was considered a potential consequence of preeclampsia severity and preterm delivery rather than a pre-exposure confounder. Infant feeding and infant antibiotic exposure data were unavailable.</p><p>Taxa prevalence was used to define core (&gt;40% prevalence) and accessory (20-40% prevalence) microbiomes within each body site, as previously described.<xref rid="cit0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</p><p>Differentially abundant taxa were assessed using MaAsLin2.<xref rid="cit0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Taxa were filtered to retain features present in ≥20% of samples and meeting a ≥15% relative-abundance criterion, after which MaAsLin2 minimum prevalence and abundance thresholds were set to zero, as previously described.<xref rid="cit0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0032" ref-type="bibr">
+<sup>32</sup>
+</xref> Analyzes were performed at the genus and species levels using TSS normalization, log transformation, linear models, and standardized covariates.</p><p>
+<italic toggle="yes">Community State Type (CST) Profiling</italic>: Vaginal microbiotas were classified into Community State Type or CST, as described before.<xref rid="cit0033" ref-type="bibr">
+<sup>33</sup>
+</xref> CSTs were defined according to dominant <italic toggle="yes">Lactobacillus</italic> species: CST I, <italic toggle="yes">L. crispatus</italic>; CST II, <italic toggle="yes">L. gasseri</italic>; CST III, <italic toggle="yes">L. iners</italic>; CST IV, non-<italic toggle="yes">Lactobacillus</italic> dominance; and CST V, <italic toggle="yes">L. jensenii.</italic>
+<xref rid="cit0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+</p><p>
+<italic toggle="yes">Postpartum blood pressure analyzes:</italic> Associations between maternal oral, vaginal, and gut alpha diversity at delivery and blood pressure at the 6-week postpartum visit were evaluated using linear regression with heteroskedasticity-consistent type 3 standard errors. Alpha-diversity measures were standardized so that coefficients represent the difference in blood pressure, in mmHg, associated with a one-standard-deviation increase in diversity.</p><p>Models were adjusted for preeclampsia status, ethnicity, pre-pregnancy BMI, antibiotic use during pregnancy, and antihypertensive medication use at the postpartum visit. Gestational age at delivery was added in sensitivity analyzes. Because postpartum follow-up completeness differed according to participant characteristics, inverse-probability-of-follow-up weighted models were performed as sensitivity analyzes. Follow-up was defined as availability of both systolic and diastolic blood pressure at 6 weeks. A logistic model fitted to all 100 women estimated follow-up probability from preeclampsia status, pre-pregnancy BMI, gestational age at delivery, and ethnicity (Hispanic/Latina versus not Hispanic/Latina); these predictors were complete. For women with follow-up, stabilized weights equaled the overall follow-up proportion (73/100) divided by each predicted follow-up probability. Weights were not truncated; among the 73 women with follow-up, their mean was 0.996 (SD 0.188), median 0.973, and range 0.753–1.633. Weighted outcome models used the primary-model covariates and HC3 standard errors. Analyzes used complete cases without covariate imputation. Potential effect modification by ethnicity was evaluated using formal diversity-by-race/ethnicity interaction terms. Benjamini-Hochberg correction was applied across the three alpha-diversity metrics separately within each body site, blood-pressure outcome, and model and, for stratified analyzes, within each racial/ethnic group.</p><p>
+<italic toggle="yes">Functional metagenomic profiling:</italic> Functional profiling of maternal rectal-swab shotgun metagenomes was performed using HUMAnN3. Unstratified MetaCyc pathway and UniRef90 gene-family abundances were normalized to counts per million (CPM); technical HUMAnN3 features were removed, and no rarefaction or additional normalization was applied. Features were retained when detected at ≥1 counts per million (CPM) in ≥20% of samples, with at least three positive samples, mean abundance ≥1 CPM, and non-zero variance. Discriminant metabolic features between groups were assessed using MaAsLin2 with a log transformation and no additional normalization. Analyzes of preeclampsia status, disease severity, and ethnicity-stratified comparisons used the same covariate structures and term-restricted sensitivity analyzes described above for microbiome diversity.</p><p>For targeted exploratory analyzes of pathway contributors, taxonomically stratified HUMAnN3 contributions were extracted and summarized at the genus level.</p><p>
+<italic toggle="yes">Maternal-infant microbiome resemblance:</italic> Maternal oral, vaginal, and gut microbiome profiles and early infant stool profiles were aggregated at the genus level to evaluate maternal-infant microbial resemblance. Comparisons were restricted to genera represented in both datasets for each maternal body site, and relative-abundance profiles were renormalized after this restriction. For maternal gut-infant comparisons, maternal gut profiles generated by shotgun metagenomic sequencing and annotated using GTDB were compared with infant stool profiles generated by <italic toggle="yes">16S rRNA</italic> gene sequencing and annotated using Greengenes2. Genus labels were harmonized across the two taxonomic systems.</p><p>Maternal-infant resemblance was quantified using Bray-Curtis and binary Jaccard dissimilarities and converted to similarity as 1-dissimilarity. For each dyad, true-pair similarity represented similarity between an infant and their own mother. To determine whether true mother-infant pairs were more similar than expected by chance, infant identities were randomly reassigned without replacement within study group × ethnicity strata while preventing true mother-infant matches. A total of 5,000 permutations were performed and observed mean true-pair similarity was compared with the randomized null distribution in the overall cohort and separately among control and preeclampsia dyads. Two-sided permutation <italic toggle="yes">p</italic>-values were calculated, and false discovery rate (FDR) correction was applied across the six maternal-site-by-distance comparisons separately for the overall, control, and preeclampsia analyzes.</p><p>Differences in true mother-infant similarity by preeclampsia status were evaluated using robust linear regression adjusted for infant age at stool collection, delivery mode, maternal antibiotic use during pregnancy, and gestational age at delivery. Models were repeated after restriction to term deliveries (≥37 weeks), and ordinary linear regression using the same covariates was performed as a sensitivity analysis.</p><p>
+<italic toggle="yes">Statistical analyzes:</italic> Continuous variables were summarized using mean and standard deviation or median and interquartile range, as appropriate, and categorical variables using counts and percentages. Between-group comparisons were performed using parametric or nonparametric tests for continuous variables and Fisher’s exact or chi-square tests for categorical variables, as appropriate. Model assumptions were evaluated using residual diagnostics, and transformations or robust methods were used when assumptions were not adequately met. All tests were two-sided, and multiple testing was controlled using the Benjamini-Hochberg FDR. Associations with FDR-adjusted <italic toggle="yes">p</italic> &lt; 0.05 were considered statistically significant and associations with unadjusted <italic toggle="yes">p</italic> &lt; 0.05 are reported as nominal associations. For MaAsLin2 results, we used the standard adjusted <italic toggle="yes">p</italic> &lt; 0.25 to refer to exploratory taxa/metabolic association.</p><p>Analyzes followed a prespecified hierarchical modeling strategy. Unless otherwise indicated, the minimally adjusted model was considered the primary analysis, whereas fully adjusted and sensitivity models were used to assess robustness to additional covariate adjustment and restriction to term deliveries. Primary results are presented from the minimally adjusted model; material changes in effect magnitude, direction, or statistical inference across model specifications are noted in the text, and complete results from all models are provided in the Supplementary Tables.</p></sec><sec sec-type="results" disp-level="1" id="s0004"><title>Results</title><sec disp-level="2" id="s0004-s2001"><title>Cohort characteristics</title><p>A total of 100 pregnant women were recruited (<xref rid="t0001" ref-type="table">Table 1</xref>): 49 diagnosed with preeclampsia and 51 normotensive controls. The mean maternal age was 31.7 years; 59% of participants self-identified as non-Hispanic White (hereafter White) and 27% as Hispanic/Latina (hereafter Hispanic). Compared with controls, women with preeclampsia had a higher pre-pregnancy BMI and were less likely to deliver at term (both <italic toggle="yes">p</italic> &lt; 0.005). Diabetes (either pre-existing or gestational), antibiotic use during pregnancy, and gestational weight gain did not differ between groups. Antihypertensive medication use was more common among women with preeclampsia (<italic toggle="yes">p</italic> &lt; 0.002) but did not differ between those with severe features (PE-SF) and those without severe features (PE-NSF; <bold>Table S5</bold>). Among women with preeclampsia, 57% had PE-SF, and delivered at earlier gestational ages than those with PE-NSF (<bold>Table S5</bold>).</p><table-wrap position="float" id="t0001" orientation="portrait"><label>Table 1.</label><caption><p>Demographic, anthropometric, and clinical characteristics of the pregnant women with preeclampsia (PE) and normotensive controls, recruited for the study between January 2023 and March 2024 and their infants.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" align="left" colspan="1">Variables</th><th colspan="2" align="center" rowspan="1">Preeclampsia Status<hr/></th><th align="center" colspan="1" rowspan="1"> </th></tr><tr><th align="center" colspan="1" rowspan="1">Control (<italic toggle="yes">n</italic> = 51)</th><th align="center" colspan="1" rowspan="1">PE (<italic toggle="yes">n</italic> = 49)</th><th align="center" colspan="1" rowspan="1">
+<italic toggle="yes">P</italic> value<xref rid="t1fn2" ref-type="table-fn">
+<sup>&amp;</sup>
+</xref>
+</th></tr></thead><tbody><tr><td align="left" colspan="1" rowspan="1">Mean age (SD)</td><td align="center" colspan="1" rowspan="1">31.61 (5.19)</td><td align="center" colspan="1" rowspan="1">31.86 (5.53)</td><td align="center" colspan="1" rowspan="1">0.817</td></tr><tr><td align="left" colspan="1" rowspan="1">Race (%)</td><td align="center" colspan="1" rowspan="1"> </td><td align="center" colspan="1" rowspan="1"> </td><td align="center" colspan="1" rowspan="1">0.822</td></tr><tr><td align="left" colspan="1" rowspan="1">White</td><td align="center" colspan="1" rowspan="1">35 (68.6)</td><td align="center" colspan="1" rowspan="1">32 (65.3)</td><td align="center" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Other</td><td align="center" colspan="1" rowspan="1">9 (17.6)</td><td align="center" colspan="1" rowspan="1">12 (24.5)</td><td align="center" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Black or African American</td><td align="center" colspan="1" rowspan="1">3 (5.9)</td><td align="center" colspan="1" rowspan="1">3 (6.1)</td><td align="center" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Asian</td><td align="center" colspan="1" rowspan="1">3 (5.9)</td><td align="center" colspan="1" rowspan="1">1 (2.0)</td><td align="center" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Prefer not to answer</td><td align="center" colspan="1" rowspan="1">1 (2.0)</td><td align="center" colspan="1" rowspan="1">1 (2.0)</td><td align="center" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Ethnicity = Hispanic or Latina (%)</td><td align="center" colspan="1" rowspan="1">14 (27.5)</td><td align="center" colspan="1" rowspan="1">13 (26.5)</td><td align="center" colspan="1" rowspan="1">1.000</td></tr><tr><td align="left" colspan="1" rowspan="1">Mean Pre-pregnancy BMI (SD)</td><td align="center" colspan="1" rowspan="1">28.18 (6.63)</td><td align="center" colspan="1" rowspan="1">32.76 (8.41)</td><td align="center" colspan="1" rowspan="1">
+<bold>0.003</bold>
+</td></tr><tr><td align="left" colspan="1" rowspan="1">Mean gestational weight gain, kg (SD)</td><td align="center" colspan="1" rowspan="1">11.78 (6.67)</td><td align="center" colspan="1" rowspan="1">11.46 (7.44)</td><td align="center" colspan="1" rowspan="1">0.912</td></tr><tr><td align="left" colspan="1" rowspan="1">Gestational diabetes = Yes (%)</td><td align="center" colspan="1" rowspan="1">7 (13.7)</td><td align="center" colspan="1" rowspan="1">7 (14.3)</td><td align="center" colspan="1" rowspan="1">1.000</td></tr><tr><td align="left" colspan="1" rowspan="1">Preexisting diabetes = Yes (%)</td><td align="center" colspan="1" rowspan="1">0 (0.0)</td><td align="center" colspan="1" rowspan="1">2 (4.8)</td><td align="center" colspan="1" rowspan="1">0.238</td></tr><tr><td align="left" colspan="1" rowspan="1">Mean gestational age, weeks (SD)</td><td align="center" colspan="1" rowspan="1">39.89 (0.85)</td><td align="center" colspan="1" rowspan="1">37.44 (2.07)</td><td align="center" colspan="1" rowspan="1">
+<bold>&lt;0.001</bold>
+</td></tr><tr><td align="left" colspan="1" rowspan="1">Term status (&gt;/ = 37 weeks) = term (%)</td><td align="center" colspan="1" rowspan="1">51 (100.0)</td><td align="center" colspan="1" rowspan="1">37 (75.5)</td><td align="center" colspan="1" rowspan="1">
+<bold>0.001</bold>
+</td></tr><tr><td align="left" colspan="1" rowspan="1">Delivery mode = Cesarean Delivery (%)</td><td align="center" colspan="1" rowspan="1">12 (23.5)</td><td align="center" colspan="1" rowspan="1">20 (40.8)</td><td align="center" colspan="1" rowspan="1">0.101</td></tr><tr><td align="left" colspan="1" rowspan="1">Antibiotics during pregnancy = Yes (%)<xref rid="t1fn4" ref-type="table-fn">
+<sup>$</sup>
+</xref>
+</td><td align="center" colspan="1" rowspan="1">4 (7.8)</td><td align="center" colspan="1" rowspan="1">6 (12.5)</td><td align="center" colspan="1" rowspan="1">0.664</td></tr><tr><td align="left" colspan="1" rowspan="1">Antihypertensive medications = Yes (%)<xref rid="t1fn3" ref-type="table-fn">
+<sup>#</sup>
+</xref>
+</td><td align="center" colspan="1" rowspan="1">1 (2.0)</td><td align="center" colspan="1" rowspan="1">11 (22.4)</td><td align="center" colspan="1" rowspan="1">
+<bold>0.002</bold>
+</td></tr><tr><td align="left" colspan="1" rowspan="1">Mother ICU = Yes (%)<xref rid="t1fn4" ref-type="table-fn">
+<sup>$</sup>
+</xref>
+</td><td align="center" colspan="1" rowspan="1">0 (0.0)</td><td align="center" colspan="1" rowspan="1">1 (2.1)</td><td align="center" colspan="1" rowspan="1">0.992</td></tr><tr><td align="left" colspan="1" rowspan="1">Infant sex = Male (%)</td><td align="center" colspan="1" rowspan="1">22 (43.1)</td><td align="center" colspan="1" rowspan="1">23 (46.9)</td><td align="center" colspan="1" rowspan="1">0.856</td></tr><tr><td align="left" colspan="1" rowspan="1">Mean infant weight, grams (SD)</td><td align="center" colspan="1" rowspan="1">3503.8 (440.1)</td><td align="center" colspan="1" rowspan="1">2932.8 (588.8)</td><td align="center" colspan="1" rowspan="1">
+<bold>&lt;0.001</bold>
+</td></tr><tr><td align="left" colspan="1" rowspan="1">Neonatal ICU = Yes (%)</td><td align="center" colspan="1" rowspan="1">4 (7.8)</td><td align="center" colspan="1" rowspan="1">15 (30.6)</td><td align="center" colspan="1" rowspan="1">
+<bold>0.008</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><p>In bold, statistical significant differences between groups.</p></fn><fn id="t1fn2"><label>
+<sup>&amp;</sup>
+</label><p>Numerical and categorical variables were compared using t-test/Kruskal-Wallis or Fisher exact test respectively.</p></fn><fn id="t1fn3"><label>
+<sup>#</sup>
+</label><p>Includes: Labetalol, Nifedipine, Propranolol, Prazosin.</p></fn><fn id="t1fn4"><label>
+<sup>$</sup>
+</label><p>Percentages use the number with available data for each variable: PE antibiotic use during pregnancy 6/48; PE maternal ICU admission 1/48.</p></fn></table-wrap-foot></table-wrap><p>In race/ethnicity-stratified analyzes, White women with preeclampsia had higher pre-pregnancy BMI, more preterm births, and lower gestational age at delivery than White controls, whereas Hispanic women with preeclampsia had lower gestational age at delivery than Hispanic controls (<bold>Table S6</bold>). No demographic or clinical characteristics differed between White and Hispanic women with preeclampsia (<bold>Table S7</bold>). Microbiome diversity and composition by racial/ethnic group across maternal body sites are shown in Figure S1.</p><p>Infants born to women with preeclampsia had lower birth weight (<italic toggle="yes">p</italic> &lt; 0.001) and more frequent NICU admission (<italic toggle="yes">p</italic> = 0.008) than controls, with no significant differences between PE-SF and PE-NSF (<xref rid="t0001" ref-type="table">Tables 1</xref> and <bold>S5</bold>). Infant characteristics also did not differ between White and Hispanic women with preeclampsia (<bold>Table S7</bold>).</p><sec disp-level="3" id="s0004-s2001-s3001"><title>Greater maternal oral alpha diversity and gut richness at delivery are associated with lower postpartum blood pressure</title><p>Because persistent vascular dysfunction after preeclampsia contributes to longer-term maternal cardiovascular risk, we first examined whether maternal microbial features measured at delivery were associated with blood pressure at 6 weeks postpartum. Follow-up blood pressure measurements were available for 73 women, including 32 normotensive controls and 41 women with preeclampsia. Primary models included 71 complete cases (31 controls and 40 women with preeclampsia): one control lacked postpartum antihypertensive medication information and one woman with preeclampsia lacked information on antibiotic use during pregnancy. Women with follow-up were more frequently from the preeclampsia group, had higher pre-pregnancy BMI, and delivered at an earlier gestational age than those without follow-up. Antihypertensive medication use at the postpartum visit was also more common among women with preeclampsia (<bold>Table S8</bold>).</p><p>At 6 weeks postpartum, both systolic and diastolic blood pressure were higher among women with preeclampsia than normotensive controls (<italic toggle="yes">p</italic> = 0.040 and <italic toggle="yes">p</italic> = 0.003, respectively; <xref rid="f0001" ref-type="fig">Figure 1A</xref>). Women with preeclampsia with severe features had higher diastolic blood pressure than controls, whereas systolic blood pressure did not differ significantly across severity groups (<xref rid="f0001" ref-type="fig">Figure 1B</xref>).</p><fig position="float" id="f0001" orientation="portrait"><label>Figure 1.</label><caption><p>Associations between 6-week postpartum blood pressure (BP) and maternal microbiome diversity at delivery. (A) Diastolic and systolic BP by preeclampsia (PE) status. (B) Diastolic and systolic BP by PE severity: control, PE without severe features (PE-NSF), and PE with severe features (PE-SF). (C) Associations between oral alpha diversity (Observed ASVs, Shannon, and Simpson indices) at delivery and 6-week postpartum BP. (D) Corresponding associations for maternal gut alpha diversity. Regression models were adjusted for PE status, ethnicity, pre-pregnancy BMI, antibiotic use during pregnancy, and antihypertensive medication use at 6 weeks postpartum. <italic toggle="yes">P</italic> values and Benjamini-Hochberg-adjusted <italic toggle="yes">p</italic> values are shown in the panels; shaded areas represent 95% confidence intervals.</p></caption><alt-text>Four-panel figure with box and scatter plots showing associations between postpartum blood pressure and microbiome diversity.</alt-text><long-desc>The figure has four panels, A through D,. Panel A contains two box plots. The first shows 6w Postpartum Diastolic Blood Pressure for Control (n=32) and Preeclampsia (PE) (n=41) groups, with a p value of 0.003. The second shows 6w Postpartum Systolic BP for the same groups, with a p value of 0.040. Panel B contains two box plots by PE Status and Severity: Control (n=32), PE without severe features (PE-NSF) (n=17), and PE with severe features (PE-SF) (n=24). For 6w Postpartum Diastolic BP, an adj p value of 0.118 is shown between Control and PE-NSF, and an adj p value of 0.012 between Control and PE-SF. For 6w Postpartum Systolic BP, the p value is 0.122. Panel C, titled Oral alpha diversity, has six scatter plots with regression lines and shaded areas representing 95% confidence intervals (as noted in the caption). Three plots are for Postpartum (PP) Diastolic BP (All women) against ppdiastolic, showing Oral Alpha Diversity for Observed richness (p=0.010, adj p=0.030), Shannon index (p=0.118, adj p=0.177), and Simpson index (p=0.187, adj p=0.187). Three plots are for PP Systolic BP (All women) against ppsystolic, showing Oral Alpha Diversity for Observed richness (p=0.034, adj p=0.048), Shannon index (p=0.019, adj p=0.048), and Simpson index (p=0.048, adj p=0.048).</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2776983_F0001_C.webp"/></fig><p>Higher oral alpha diversity at delivery was associated with lower systolic blood pressure across all three metrics (<italic toggle="yes">p</italic> = 0.019-0.048; adjusted <italic toggle="yes">p</italic> = 0.048), and greater observed richness was associated with lower diastolic blood pressure (<italic toggle="yes">p</italic> = 0.010; adjusted <italic toggle="yes">p</italic> = 0.030; <xref rid="f0001" ref-type="fig">Figure 1C</xref>
+<bold>; Table S9</bold>). Findings were generally consistent in sensitivity analyzes, although the Simpson-systolic and richness-diastolic associations were marginal in one analysis each (adjusted <italic toggle="yes">p</italic> = 0.059 and 0.051; <bold>Table S9</bold>).</p><p>Greater gut richness was associated with lower systolic blood pressure (<italic toggle="yes">p</italic> = 0.005; adjusted <italic toggle="yes">p</italic> = 0.015), whereas its association with lower diastolic blood pressure did not remain significant after correction (<italic toggle="yes">p</italic> = 0.023; adjusted <italic toggle="yes">p</italic> = 0.069; <xref rid="f0001" ref-type="fig">Figure 1D</xref>
+<bold>; Table S9</bold>). The systolic association remained significant in both sensitivity analyzes, whereas the diastolic association did not. Other gut metrics and all vaginal alpha-diversity measures were not associated with postpartum blood pressure (vaginal: all <italic toggle="yes">p</italic> ≥ 0.344; all adjusted <italic toggle="yes">p</italic> ≥ 0.644; <bold>Table S9</bold>).</p><p>Formal interaction analyzes provided no evidence that associations between oral, gut, or vaginal microbial diversity and postpartum blood pressure differed between Hispanic and White women. In exploratory stratified analyzes, oral richness and Shannon diversity were inversely associated with diastolic blood pressure among Hispanic women (adjusted <italic toggle="yes">p</italic> = 0.015 and 0.045; <bold>Figure S2; Table S9</bold>); corresponding systolic associations did not remain significant (adjusted <italic toggle="yes">p</italic> = 0.062). Among White women, gut richness was inversely associated with systolic blood pressure (<italic toggle="yes">p</italic> = 0.007; adjusted <italic toggle="yes">p</italic> = 0.021; <bold>Table S9</bold>). Given the absence of significant interaction terms, these subgroups findings were considered exploratory.</p></sec><sec disp-level="3" id="s0004-s2001-s3002"><title>Preeclampsia is associated with modest differences in oral microbiome composition</title><p>We next evaluated whether oral microbiome features differed by preeclampsia status. Women with preeclampsia had modestly lower Simpson diversity than normotensive controls (<italic toggle="yes">p</italic> = 0.0496), whereas observed richness and Shannon diversity did not differ significantly (<xref rid="f0002" ref-type="fig">Figure 2A</xref>). The Simpson diversity association was not maintained after full adjustment or restriction to term deliveries, indicating limited evidence for a robust difference in overall oral alpha diversity (<bold>Table S10</bold>).</p><fig position="float" id="f0002" orientation="portrait"><label>Figure 2.</label><caption><p>Oral microbiome diversity in pregnant women by preeclampsia (PE) status. (A) Alpha diversity comparisons (Observed ASVs, Shannon, and Simpson indices); <italic toggle="yes">p</italic> values for alpha diversity analyzes were obtained from linear models adjusting by pre-pregnancy BMI, antibiotic used during pregnancy and ethnicity. (B) Beta diversity analysis using Bray-Curtis distance and non-metric multidimensional scaling (NMDS) ordination, with PERMANOVA results reporting <italic toggle="yes">p</italic> value and R<sup>2</sup>. The ellipses represent the 95% confidence intervals. (C) Beta dispersion test based on Bray-Curtis distance, comparing distance-to-centroid. (D) Differentially abundant genera (<italic toggle="yes">p</italic> &lt; 0.050, adjusted <italic toggle="yes">p</italic> &lt; 0.250, MaAsLin2).</p></caption><alt-text>Four-panel figure comparing oral microbiome between control and preeclampsia groups using box and scatter plots.</alt-text><long-desc>The figure has four panels comparing oral microbiome data between Control (n equals 50) and preeclampsia (PE) (n equals 49) groups. Panel A contains three box plots for alpha diversity metrics: Observed richness (p equals 0.102), Shannon index (p equals 0.086), and Simpson index (p equals 0.0496). The vertical axis is labeled Diversity metric, with values ranging from 100 to 300 for Observed richness, 3 to 7 for Shannon index, and 0.80 to 0.95 for Simpson index. Panel B is a scatter plot titled Oral Non-metric Multidimensional Scaling (NMDS) - Bray-Curtis dissimilarity, with axes Non-metric Multidimensional Scaling 1 (NMDS1) and Non-metric Multidimensional Scaling 2 (NMDS2) ranging from negative 0.50 to 0.25. Data points for both groups are plotted with overlapping 95% confidence interval ellipses. Statistical results are p equals 0.013 and R2 equals 1.5%. Panel C is a box plot titled Oral, Betadisper, p equals 0.018, showing Distance to Centroid Bray-Curtis dissimilarity on the vertical axis from 0.50 to 0.65. Panel D contains two box plots showing Relative Abundance (proportion) for specific genera: Rothia (p equals 0.012, adj p equals 0.163) and Neisseria (p equals 0.015, adj p equals 0.163). The vertical axis ranges from 0.0 to 0.4 for Rothia and 0.0 to 0.5 for Neisseria.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2776983_F0002_C.webp"/></fig><p>In contrast, oral community composition differed by preeclampsia status (Bray-Curtis R<sup>2</sup> = 0.015, <italic toggle="yes">p</italic> = 0.013; <xref rid="f0002" ref-type="fig">Figure 2B</xref>), and this association remained evident after full adjustment and among term deliveries. In the overall cohort, Bray-Curtis dispersion also differed between groups (PERMDISP <italic toggle="yes">p</italic> = 0.018; <xref rid="f0002" ref-type="fig">Figure 2C</xref>), indicating that greater within-group heterogeneity contributed to the observed compositional difference. Among term deliveries, however, dispersion no longer differed (<italic toggle="yes">p</italic> = 0.291), while the compositional association persisted (R<sup>2</sup> = 0.019, <italic toggle="yes">p</italic> = 0.006), supporting a modest difference in community composition independent of dispersion in this subset (<bold>Table S10</bold>).</p><p>Taxonomic analyzes provided exploratory evidence of lower <italic toggle="yes">Rothia</italic> and higher <italic toggle="yes">Neisseria</italic> abundance in women with preeclampsia (unadjusted <italic toggle="yes">p</italic> &lt; 0.050, FDR-adjusted <italic toggle="yes">p</italic> &lt; 0.250; <xref rid="f0002" ref-type="fig">Figure 2D</xref>). Both genera include nitrate-reducing bacteria involved in nitric oxide metabolism. Core oral taxa were otherwise largely conserved between groups, although the accessory genus <italic toggle="yes">Tannerella</italic> was nominally less prevalent in women with preeclampsia (16.3% vs. 40.0%, <italic toggle="yes">p</italic> = 0.014, adjusted <italic toggle="yes">p</italic> = 0.175; <bold>Table S11</bold>). Among the covariates evaluated, ethnicity and antibiotic use during pregnancy showed the most consistent associations with oral microbial diversity and composition, whereas associations with other clinical covariates were less consistent (<bold>Table S10</bold>).</p><p>Formal interaction analyzes provided no evidence that oral microbiome associations differed by racial/ethnic group (<bold>Table S12</bold>). Exploratory stratified analyzes identified higher Bray-Curtis dispersion in preeclampsia than controls among Hispanic women (<xref rid="f0003" ref-type="fig">Figure 3A</xref>), as well as depletion of <italic toggle="yes">Granulicatella adiacens</italic> and <italic toggle="yes">Haemophilus parainfluenzae</italic> among Hispanic women with preeclampsia and increased <italic toggle="yes">Neisseria</italic> and decreased <italic toggle="yes">Rothia</italic> among White women (<xref rid="f0003" ref-type="fig">Figure 3B−C</xref>).</p><fig position="float" id="f0003" orientation="portrait"><label>Figure 3.</label><caption><p>Oral microbiome diversity of pregnant women by preeclampsia (PE) status, stratified by ethnicity. (A) Beta dispersion test based on Bray-Curtis distance among Hispanic women, comparing distance to centroid. Differentially abundant taxa (<italic toggle="yes">p</italic> &lt; 0.050, adjusted <italic toggle="yes">p</italic> &lt; 0.250, MaAsLin2) among Hispanic (B) and White women (C).</p></caption><alt-text>A seven-panel figure with box plots comparing the oral microbiome between control and preeclampsia groups.</alt-text><long-desc>The figure has seven panels. Panel A is a box plot for Hispanic women showing Distance to Centroid Bray-Curtis dissimilarity on the vertical axis, ranging from 0.50 to 0.60. The horizontal axis is preeclampsia (PE) status with two groups: Control (n=14) and PE (n=13). The PE group has a higher median dissimilarity than the Control group, with a p-value of 0.013, as noted in the caption. The subtitle reads Oral betadisper, p =0.013. Panel B contains three box plots for Hispanic women showing Relative Abundance (proportion) on the vertical axis for different taxa. The first plot is for Granulicatella (p = 0.005, adj p = 0.205), the second for Granulicatella adiacens (p = 0.002, adj p = 0.199), and the third for Amplicon Sequence Variant (ASV): Haemophilus parainfluenzae (p = 0.006, adj p = 0.022). In all three plots, the Control group (n=14) has a higher median relative abundance than the PE group (n=13). Panel C contains three box plots for White women showing Relative Abundance (proportion) on the vertical axis. The first plot is for Neisseria (p = 0.010, adj p = 0.103), the second for Neisseria subflava (p = 0.006, adj p = 0.243), and the third for Rothia (p = 0.029, adj p = 0.164). For Neisseria and Neisseria subflava, the PE group (n=29) has a higher median relative abundance than the Control group (n=29).</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2776983_F0003_C.webp"/></fig></sec><sec disp-level="3" id="s0004-s2001-s3003"><title>Gut microbiome differences are taxonomic and functional rather than community-wide</title><p>We next evaluated maternal gut microbiome differences associated with preeclampsia. Maternal gut alpha and beta diversity did not differ significantly by preeclampsia status, and these findings were unchanged after full adjustment or restriction to term deliveries (<bold>Table S13</bold>). Similarly, no consistent differences in gut alpha or beta diversity were observed between women with preeclampsia with and without severe features. Multivariate dispersion also did not differ by preeclampsia status or severity.</p><p>Despite the absence of community-wide diversity differences, several taxonomic associations were observed. Women with preeclampsia had significantly lower prevalence of <italic toggle="yes">Faecousia</italic>, a member of the class <italic toggle="yes">Clostridia</italic> (16.3% vs. 51.0%, <italic toggle="yes">p</italic> = 0.0003, adjusted <italic toggle="yes">p</italic> = 0.021), together with exploratory reductions in <italic toggle="yes">Alistipes</italic> and <italic toggle="yes">Bacteroides</italic> (<bold>Table S11</bold>). The median <italic toggle="yes">Prevotella:Bacteroides</italic> ratio did not differ by preeclampsia status or severity overall or within racial/ethnic groups, although greater variability in this ratio was observed among women with preeclampsia overall and among Hispanic women (<bold>Table S14</bold>).</p><p>Formal preeclampsia-by-racial/ethnic group interactions were observed for Shannon and Simpson diversity but not for observed richness or beta diversity (<bold>Table S12</bold>). Exploratory stratified analyzes did not identify consistent differences in gut alpha or beta diversity among either Hispanic or White women. However, Hispanic women with preeclampsia had lower relative abundance of the class <italic toggle="yes">Clostridia</italic> than Hispanic controls (<italic toggle="yes">p</italic> = 0.002, adjusted <italic toggle="yes">p</italic> = 0.060; <xref rid="f0004" ref-type="fig">Figure 4A</xref>). Because this association did not meet the conventional FDR threshold, it was considered exploratory.</p><fig position="float" id="f0004" orientation="portrait"><label>Figure 4.</label><caption><p>Maternal gut microbiome and functional metagenomic findings according to preeclampsia (PE) status. (A) Relative abundance of the Clostridia class among Hispanic women. (B) Exploratory HUMAnN3 MetaCyc pathway associations in maternal gut metagenomes, shown for the minimally adjusted model. (C) Detection of PWY-5265 (peptidoglycan biosynthesis II; &gt; 1 CPM). (D) PWY-5265 abundance among samples with detectable pathway. (E) Detectable Streptococcus-derived contribution to PWY-5265. Functional panels estimate microbial functional potential from gut metagenomes and do not measure metabolic activity or metabolites directly. <italic toggle="yes">P</italic> values are shown in the panels.</p></caption><alt-text>Five-panel figure with box, volcano, and bar plots comparing gut taxa and metabolites in controls and preeclampsia groups.</alt-text><long-desc>The figure consists of five panels. Panel A is a box plot showing relative abundance of Clostridia among Hispanic women, with the Control group (n=14) having a higher median proportion than the preeclampsia (PE) group (n=13), p=0.002, adj p=0.060. Panel B is a volcano plot for maternal gut functional profiling, plotting -log10(p) against MaAsLin2 coefficient (PE vs Control). Points are labeled Lower in PE and Higher in PE, with specific pathways highlighted: pathway (PWY)-5367 Petroselinate biosynthesis (lower), PWY-5265 Peptidoglycan biosynthesis II (higher), and METHGLYUT-PWY Methylglyoxal degradation (higher). A vertical dashed line is at x=0.0, and a horizontal dotted line is at y=1.3 (corresponding to p=0.05). The annotation p&lt;0.050 is above this line. Panel C is a bar graph showing PWY-5265 detection (Detection threshold: &gt;1 counts per million (CPM)), with 21/51 participants in the Control group and 29/49 in the PE group, Fisher p=0.109. Panel D is a box plot of PWY-5265 abundance among detected samples, showing higher log10(CPM + 1) values in the PE group compared to Control, p=0.0029, adj p=0.957. Panel E is a bar graph showing detectable Streptococcus, with 1/51 participants in the Control group and 10/49 in the PE group, Fisher p=0.0035, adj p=0.0070. In panels A, C, D, and E, fill color is used for Control groups and PE groups.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2776983_F0004_C.webp"/></fig><p>Among the covariates evaluated, antibiotic use during pregnancy was associated with lower gut microbial richness, whereas associations with other clinical covariates were less consistent (<bold>Table S13</bold>).</p><p>Functional profiling similarly identified no pathway-level differences that survived multiple-testing correction. However, peptidoglycan biosynthesis II (PWY-5265) showed the most consistent nominal association, with higher abundance in women with preeclampsia across the minimally adjusted, fully adjusted, and term-restricted analyzes (<xref rid="f0004" ref-type="fig">Figure 4B−D</xref>
+<bold>; Table S15</bold>). Because this represented the most reproducible pathway-level signal, we performed a targeted analysis of its taxonomically stratified contributors. After aggregation at the genus level, <italic toggle="yes">Streptococcus</italic>-derived peptidoglycan biosynthesis II abundance was higher in women with preeclampsia across all model specifications (<xref rid="f0004" ref-type="fig">Figure 4E</xref>
+<bold>; Table S16</bold>). A detectable <italic toggle="yes">Streptococcus</italic>-derived contribution was present in 20.4% of women with preeclampsia compared with 2.0% of controls (10/49 vs. 1/51; <italic toggle="yes">p</italic> = 0.004, adjusted <italic toggle="yes">p</italic> = 0.007), with a similar difference among term pregnancies. No UniRef90 gene families or targeted pathways related to acetate, propionate, or butyrate production differed significantly between groups. Because the parent peptidoglycan biosynthesis pathway did not survive pathway-wide FDR correction, the <italic toggle="yes">Streptococcus</italic>-related findings were considered targeted exploratory evidence.</p></sec><sec disp-level="3" id="s0004-s2001-s3004"><title>Vaginal microbiome differences are limited and context-dependent</title><p>Preeclampsia was not associated with vaginal observed richness, Shannon diversity, Simpson diversity, or beta-diversity centroid location, and these findings remained unchanged after full adjustment and restriction to term deliveries (<bold>Table S10</bold>). Jaccard dispersion, however, differed between women with and without preeclampsia in both the overall and term-restricted cohorts, indicating greater heterogeneity in presence/absence community structure rather than a consistent shift in community composition. Vaginal alpha and beta diversity also did not differ consistently according to preeclampsia severity.</p><p>Formal preeclampsia-by-racial/ethnic group interaction analyzes were significant for Shannon and Simpson diversity but not observed richness (<bold>Table S12</bold>). In exploratory stratified analyzes, Hispanic women with preeclampsia had lower Shannon and Simpson diversity, and Simpson diversity was particularly reduced among Hispanic women with severe features. These associations were not consistently maintained after adjustment for gestational age. No comparable alpha-diversity differences were observed among White women, and beta diversity was not consistently associated with preeclampsia status or severity within either racial/ethnic group (<xref rid="f0005" ref-type="fig">Figure 5A−B</xref>).</p><fig position="float" id="f0005" orientation="portrait"><label>Figure 5.</label><caption><p>Vaginal microbiome diversity and differentially abundant taxa according to preeclampsia (PE) status and severity, stratified by ethnicity. (A) Vaginal alpha diversity among Hispanic women by PE status. (B) Vaginal alpha diversity among Hispanic women by PE severity. (C) <italic toggle="yes">Lactobacillus jensenii</italic> abundance among Hispanic women by PE severity. (D) <italic toggle="yes">Ureaplasma parvum</italic> abundance among White women by PE status. Taxonomic associations were identified using MaAsLin2 and are shown as nominal (<italic toggle="yes">p</italic> &lt; 0.050) and exploratory (adjusted <italic toggle="yes">p</italic> &lt; 0.250) findings. <italic toggle="yes">P</italic> values are shown in the panels.</p></caption><alt-text>A four-panel figure with box plots comparing the vaginal microbiome between controls and preeclampsia groups .</alt-text><long-desc>The figure has four panels. Panel A, titled Hispanic women, shows three box plots for Vaginal Alpha Diversity by preeclampsia (PE) status: Observed richness (p greater than 0.050), Shannon index (p equals 0.032), and Simpson index (p equals 0.050). Data is for Control (n equals 14) and PE (n equals 13) groups. Panel B, also for Hispanic women, shows three box plots by Severity: Observed amplicon sequence variants (AVS) (p greater than 0.050), Shannon index (p equals 0.064), and Simpson index (p equals 0.035). Data is for PE with severe features (PE-SF) (n equals 6) and PE without severe features (PE-NSF) (n equals 7) groups. Panel C, for Hispanic women, shows Relative Abundance (proportion) of Lactobacillus jensenii by Severity (p equals 0.020, adj p equals 0.153). An inset shows Log transformation. Data is for PE-SF (n equals 6) and PE-NSF (n equals 7) groups. Panel D, for White women, shows Relative Abundance (proportion) of Ureaplasma parvum by PE status (p equals 0.013, adj p equals 0.124). An inset shows Log transformation. Data is for Control (n equals 29) and PE (n equals 29) groups. In Panels A and D, Control boxes are one color and PE boxes are another. In Panels B and C, PE-SF boxes are one color and PE-NSF boxes are another.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2776983_F0005_C.webp"/></fig><p>Taxonomic analyzes among Hispanic women showed lower abundance of <italic toggle="yes">Lactobacillus jensenii</italic> (<xref rid="f0005" ref-type="fig">Figure 5C</xref>). Among White women, <italic toggle="yes">Ureaplasma parvum</italic> was more abundant in preeclampsia (<italic toggle="yes">p</italic> = 0.013, adjusted <italic toggle="yes">p</italic> = 0.124; <xref rid="f0005" ref-type="fig">Figure 5D</xref>). Vaginal community state types were predominantly <italic toggle="yes">Lactobacillus</italic>-dominated and did not differ by preeclampsia status (<bold>Table S17</bold>). Pre-pregnancy BMI showed the most consistent associations with vaginal microbial diversity among evaluated covariates, whereas associations with other clinical covariates were less consistent (<bold>Table S10</bold>).</p><p>Overall, preeclampsia was associated with modest and site-specific maternal microbiome differences, with the most reproducible community-level signal observed in the oral microbiome and more targeted taxonomic or context-dependent differences in the gut and vaginal microbiomes.</p></sec><sec disp-level="3" id="s0004-s2001-s3005"><title>Infant microbiome differences are most evident with severe maternal preeclampsia</title><p>We next examined whether maternal preeclampsia was associated with differences in the early infant microbiome. Infant stool microbiome data were successfully generated for 79 mother-infant pairs, with complete covariate information available for 78 infants (<bold>Tables S18 and S19</bold>). Infants born to women with preeclampsia had lower observed richness than infants born to normotensive controls (<italic toggle="yes">p</italic> = 0.018), whereas Shannon and Simpson diversity did not differ significantly. The richness association was attenuated after full adjustment but remained evident among term births (<italic toggle="yes">p</italic> = 0.025), indicating that the association was not restricted to preterm deliveries.</p><p>Associations were stronger when maternal preeclampsia severity was considered. In minimally adjusted three-group models (<italic toggle="yes">n</italic> = 78), maternal preeclampsia severity was associated with infant Shannon (overall <italic toggle="yes">p</italic> = 0.005) and Simpson (overall <italic toggle="yes">p</italic> = 0.006) diversity. Pairwise comparisons showed lower Shannon and Simpson diversity among infants born to women with severe features (PE-SF) than among controls or infants born to women with preeclampsia without severe features (PE-NSF; all four FDR-adjusted q = 0.008; <bold>Table S4</bold>). These associations were attenuated after full adjustment, although Shannon diversity remained nominally associated with severity. In the term-restricted analysis, the Shannon association remained nominal (pairwise comparisons did not meet q &lt; 0.05 after correction). Together, these analyzes indicate that infant alpha-diversity differences were most pronounced in relation to severe maternal preeclampsia but were partially influenced by associated perinatal characteristics.</p><p>Maternal preeclampsia status was not associated with infant beta-diversity centroid location based on Bray-Curtis or Jaccard distances. Jaccard dispersion differed between groups, however, indicating greater heterogeneity in presence/absence community structure among infants born to women with preeclampsia. Beta diversity was not consistently associated with maternal disease severity (<xref rid="f0006" ref-type="fig">Figure 6B-C</xref>
+<bold>; Table S4</bold>).</p><fig position="float" id="f0006" orientation="portrait"><label>Figure 6.</label><caption><p>Infant stool microbiome diversity and taxonomic associations according to maternal preeclampsia (PE) severity. (A) Alpha-diversity comparisons (observed richness, Shannon, and Simpson indices) between PE-NSF and PE-SF infants only. Displayed <italic toggle="yes">P</italic> values are nominal PE-NSF versus PE-SF pairwise contrasts from the minimally adjusted three-group model (<italic toggle="yes">n</italic> = 78); q values use Benjamini-Hochberg adjustment across nine pairwise comparisons (three diversity metrics × three group contrasts). Omnibus and control versus PE-SF results are reported in Table S4. (B) Jaccard beta-dispersion comparison between infants of normotensive controls and mothers with PE. (C) Bray-Curtis NMDS ordination comparing PE-NSF and PE-SF infants; significance and R<sup>2</sup> were assessed by PERMANOVA. (D) Species-level differential abundance between PE-NSF and PE-SF infants using MaAsLin2. Alpha-diversity models were adjusted for postnatal stool age at collection and maternal antibiotic use during pregnancy.</p></caption><alt-text>A four-panel figure with box and scatter plots comparing infant microbiome by maternal preeclampsia severity.</alt-text><long-desc>The figure has four panels. Panel A, titled Infant, contains three box plots comparing alpha-diversity metrics between Preeclampsia-Non-Severe Features (PE-NSF) (n=18) and Preeclampsia-Severe Features (PE-SF) (n=20) infants. The subplots are Observed richness (p=0.782), Shannon index (p=0.006), and Simpson index (p=0.011). The vertical axis is labeled Diversity metric with ticks from 90 to 210, 1 to 4, and 0.25 to 1.00, respectively. The horizontal axis is Maternal PE Severity. Panel B is a box plot comparing Jaccard dissimilarity between Control (n=40) and Preeclampsia (PE) (n=39) infants, with p=0.012. The vertical axis is labeled Distance to Centroid Jaccard dissimilarity with ticks from 0.50 to 0.60. The horizontal axis is Maternal PE status. Panel C is an Infant Stool Non-metric Multidimensional Scaling (NMDS) ordination scatter plot comparing PE-NSF and PE-SF infants using Bray-Curtis dissimilarity. The axes are NMDS1 and NMDS2, both with ticks from negative 2 to 2. Ellipses surround the data points, and statistical results are PERMANOVA, p=0.041, R squared=5.3%. Panel D contains three box plots showing species-level differential abundance between PE-NSF and PE-SF infants for Gemmiger A 73129 qucibialis (p=2.1 E-4, adj p=0.033), Ruminococcus E bromii B (p=0.003, adj p=0.141), and Mediterraneibacter A 155507 torques (p=0.004, adj p=0.141).</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="KGMI_A_2776983_F0006_C.webp"/></fig><p>Among infants born to women with preeclampsia, <italic toggle="yes">Gemmiger_A_73129 qucibialis</italic> was less abundant among infants of women with severe versus non-severe disease (adjusted <italic toggle="yes">p</italic> = 0.033). <italic toggle="yes">Ruminococcus_E bromii_B</italic> and <italic toggle="yes">Mediterraneibacter_A_155507 torques</italic> showed nominal associations but did not survive FDR correction (<xref rid="f0006" ref-type="fig">Figure 6D</xref>
+<bold>; Table S20</bold>).</p><p>No single measured perinatal covariate consistently accounted for the observed infant diversity patterns; attenuation was observed after joint adjustment for delivery mode, gestational age, and infant birth weight.</p><p>Formal preeclampsia-by-pre-pregnancy BMI interaction analyzes provided no evidence that BMI modified associations between preeclampsia and alpha or beta diversity at any maternal body site in either the minimally or fully adjusted models (all interaction <italic toggle="yes">p</italic> ≥ 0.096; Table S21).</p></sec><sec disp-level="3" id="s0004-s2001-s3006"><title>No differences in maternal-infant microbiome resemblance were detected by preeclampsia status</title><p>Finally, we evaluated whether preeclampsia was associated with altered maternal-infant microbiome resemblance across maternal oral, vaginal, and gut sites. After adjustment for infant age at stool collection, delivery mode, maternal antibiotic use during pregnancy, and gestational age at delivery, maternal-infant Bray-Curtis and Jaccard similarities did not differ by preeclampsia status for any maternal body site (<italic toggle="yes">p</italic> = 0.146-0.890; <bold>Table S22).</bold> Findings remained nonsignificant after restriction to term deliveries and in conventional linear-regression sensitivity analyzes. These results provide no evidence that preeclampsia was associated with altered maternal-infant microbiome resemblance during the early postnatal period.</p></sec></sec></sec><sec sec-type="discussion" disp-level="1" id="s0005"><title>Discussion</title><p>Preeclampsia is a major cause of maternal and perinatal morbidity and is associated with persistent hypertension and increased cardiovascular risk after pregnancy.<xref rid="cit0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Growing evidence implicates the maternal microbiome as a modifiable factor in disease risk. In this multi-site profiling study of a diverse U.S. cohort, higher oral alpha diversity and gut richness at delivery were associated with lower blood pressure at 6-weeks postpartum after correction across the three alpha-diversity metrics within each body site and blood-pressure outcome. Findings were generally consistent across sensitivity analyzes, although some associations were attenuated. The association between maternal microbial diversity and postpartum blood pressure is particularly relevant because blood-pressure abnormalities frequently persist beyond delivery and contribute to subsequent cardiovascular risk among women with hypertensive disorders of pregnancy. In fact, women who experience preeclampsia have a four-fold increased risk of heart failure and a two-fold higher risk of ischemic heart disease, stroke, and cardiovascular mortality later in life,<xref rid="cit0003" ref-type="bibr">
+<sup>3</sup>
+</xref> establishing preeclampsia as a potential early sentinel event for future cardiovascular health.</p><p>A biological connection between the oral microbiome and vascular physiology is plausible through the enterosalivary nitrate-nitrite-nitric oxide pathway, in which oral bacteria reduce dietary nitrate to nitrite, providing an alternative source of bioactive nitric oxide to support endothelial function, vascular tone, and uteroplacental perfusion.<xref rid="cit0035" ref-type="bibr">
+<sup>35-38</sup>
+</xref> Human intervention studies have demonstrated that dietary nitrate alters the oral microbial community, favor nitrate-reducing genera that influence nitric oxide bioavailability, increases circulating nitrite, and can reduce blood pressure, although the relationship between individual nitrate-reducing taxa and hypertension is not uniform across studies.<xref rid="cit0039" ref-type="bibr">
+<sup>39</sup>
+</xref>
+</p><p>Gut microbiome-blood pressure associations have also been reported during early pregnancy. In overweight and obese pregnant women, higher systolic and diastolic blood pressure in early pregnancy was associated with altered gut microbial composition and differences in butyrate-producing bacteria.<xref rid="cit0040" ref-type="bibr">
+<sup>40</sup>
+</xref> In nonpregnant populations, hypertension and higher systolic blood pressure have similarly been associated with lower gut microbial richness and alpha diversity, including in the CARDIA cohort and in independent cohorts of women.<xref rid="cit0041" ref-type="bibr">
+<sup>41</sup>
+</xref> Experimental studies further support the biological plausibility and modifiability of this relationship, as manipulation of the gut microbiota through fecal microbiota transplantation or probiotic administration can alter blood pressure in hypertensive animal models.<xref rid="cit0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+</p><p>Overall, our findings suggest that maternal microbial features measured at delivery may relate to postpartum vascular health, although longitudinal studies are needed to determine whether these features contribute to, reflect, or simply track with changes in blood pressure after pregnancy.</p><p>Against this clinically relevant backdrop, preeclampsia itself was associated with modest and site-specific microbial differences. For the oral microbiome, we observed depletion of <italic toggle="yes">Rothia</italic> and enrichment of <italic toggle="yes">Neisseria</italic>, two key nitrate-reducing genera that influence nitric oxide bioavailability.<xref rid="cit0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0039" ref-type="bibr">
+<sup>39</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0044" ref-type="bibr">
+<sup>44</sup>
+</xref> Our finding of reduced <italic toggle="yes">Rothia</italic> together with increased <italic toggle="yes">Neisseria</italic> may reflect reorganization rather than uniform depletion of the nitrate-reducing community. This interpretation is consistent with previous pregnancy studies reporting reduced abundance of several nitrate-reducing oral taxa before clinical disease onset, or lower <italic toggle="yes">Rothia</italic> but higher <italic toggle="yes">Neisseria</italic> in women with preeclampsia.<xref rid="cit0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Although reverse causation cannot be excluded, these findings are consistent with established roles of oral nitrate-reducing bacteria in the nitrate-nitrite-nitric oxide pathway. Future studies will be needed to determine whether these taxonomic differences translate into altered nitrate metabolism or nitric oxide bioavailability.</p><p>Alterations in the gut microbiome provided complementary context for biologically plausible immune-metabolic mechanisms. Women with preeclampsia showed reduced prevalence of <italic toggle="yes">Faecousia</italic>, a member of the class <italic toggle="yes">Clostridia</italic>, and an exploratory reduction in <italic toggle="yes">Clostridia</italic> among Hispanic women. Members of the <italic toggle="yes">Clostridia</italic> class are major producers of short-chain fatty acids (SCFAs), metabolites that contribute to immune homeostasis and have been implicated in placental development, endothelial function, and blood pressure regulation through effects on regulatory T cells and G protein-coupled receptor signaling.<xref rid="cit0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0045" ref-type="bibr">
+<sup>45-47</sup>
+</xref> Prior studies of preeclampsia have likewise reported alterations in butyrate-producing gut bacteria. Altemani et al.<xref rid="cit0010" ref-type="bibr">
+<sup>10</sup>
+</xref> identified reduced <italic toggle="yes">Coprococcus</italic>, lower abundance of butyrate-forming genes, and lower circulating butyrate before the clinical onset of preeclampsia. However, despite the observed decrease in <italic toggle="yes">Clostridia</italic>, targeted acetate-, propionate-, and butyrate-production pathways did not differ between groups, providing no evidence of a broad alteration in encoded SCFA-production capacity. Exploratory findings hint to an increased genomic capacity of peptidoglycan biosynthesis in women with preeclampsia with <italic toggle="yes">Streptococcus</italic> being the main contributor for such increased capacity. Peptidoglycan biosynthesis provides a biologically plausible hypothesis, as bacterial peptidoglycan is recognized by innate immune receptors such as NOD1, and increased decidual NOD1 expression has been reported in preeclampsia.<xref rid="cit0048" ref-type="bibr">
+<sup>48</sup>
+</xref> Although functional profiling was performed for maternal gut metagenomes, it estimates only the encoded functional potential rather than metabolite production. Together, these site-specific findings raise the possibility that distinct microbial pathways, including oral nitrate reduction and gut SCFA-related signaling, may converge on maternal vascular and immune regulation, although these mechanisms were not directly measured in our study. Accordingly, these mechanisms remain hypothesis-generating and will require validation through longitudinal studies integrating microbial, metabolic, immune, and vascular measurements.</p><p>In contrast to the oral and gut findings, vaginal microbiome differences were limited and more dependent on population context. The vaginal microbiome may be particularly sensitive to population and environmental context, which could help explain the heterogeneity of findings across preeclampsia studies. During pregnancy, vaginal communities typically shift toward <italic toggle="yes">Lactobacillus</italic>-dominated states, but the composition and dynamics of these communities differ across racial/ethnic groups and are influenced by both host and environmental factors.<xref rid="cit0049" ref-type="bibr">
+<sup>49</sup>
+</xref> Prior work from our group further illustrates this context dependence: among pregnant individuals with and without inflammatory bowel disease, overall vaginal microbial diversity and composition did not differ by disease status, whereas greater diversity was associated with local IL-6 and TNF-<italic toggle="yes">α</italic> expression, and <italic toggle="yes">L. crispatus</italic> dominance was associated with healthier dietary patterns.<xref rid="cit0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Prior studies of preeclampsia have likewise reported nonuniform vaginal signatures. In Taiwanese women with severe preeclampsia, enrichment of <italic toggle="yes">Prevotella bivia</italic> in the vaginal mucosa, with BMI emerged as an important correlate to disease.<xref rid="cit0050" ref-type="bibr">
+<sup>50</sup>
+</xref> In South African women with preeclampsia, higher vaginal diversity and reduced <italic toggle="yes">Lactobacillus</italic> abundance was associated with disease onset.<xref rid="cit0007" ref-type="bibr">
+<sup>7</sup>
+</xref> More recently, first-trimester profiling of a U.S. cohort identified associations between subsequent severe preeclampsia and specific vaginal taxa, including <italic toggle="yes">Bifidobacterium spp</italic>., <italic toggle="yes">Prevotella timonensis</italic>, and <italic toggle="yes">Sneathia vaginalis</italic>, with several associations varying by BMI.<xref rid="cit0008" ref-type="bibr">
+<sup>8</sup>
+</xref> A separate 2025 preprint reanalyzing vaginal microbiome from women with and without preeclampsia found no overall diversity difference but reported differences in <italic toggle="yes">Lactobacillus</italic>-defined community states, including a lower frequency of D-lactic-acid-producing community types among women with preeclampsia.<xref rid="cit0051" ref-type="bibr">
+<sup>51</sup>
+</xref> Together, these observations support the concept that vaginal microbial ecology may reflect local inflammatory, gestational timing, and environmental influences that are not captured by disease status alone. In this context, the lower abundance of <italic toggle="yes">L. jensenii</italic> observed in our Hispanic subgroup may represent one manifestation of altered vaginal ecological stability, but the absence of a consistent cohort-wide signal, along with previous reports, argues against a universal vaginal microbiome signature of preeclampsia.</p><p>The infant findings suggest that early-life microbial differences may be more closely related to maternal disease severity and associated perinatal exposures than to preeclampsia status alone. This interpretation is consistent with emerging evidence that maternal preeclampsia is associated with altered offspring gut microbial development, particularly at the level of specific taxa, while prematurity and related perinatal exposures can substantially shape early microbiome trajectories.<xref rid="cit0052" ref-type="bibr">
+<sup>52</sup>
+</xref>
+<sup>,</sup>
+<xref rid="cit0053" ref-type="bibr">
+<sup>53</sup>
+</xref> In our cohort, we did not detect differences by maternal preeclampsia status in genus-level maternal-infant Bray-Curtis or Jaccard similarity. These analyzes assess community resemblance and do not directly measure maternal-to-infant microbial transmission. A prior study reported offspring gut microbiome differences associated with preeclampsia.<xref rid="cit0054" ref-type="bibr">
+<sup>54</sup>
+</xref> Together, these observations highlight the need for larger and longitudinal studies focused on the offspring microbiome to disentangle the contributions of maternal disease severity or other factors (gestational age, delivery mode, antibiotic exposure, feeding) to early microbiome development.</p><p>Several limitations should be acknowledged. Samples were collected at delivery in a single-center observational cohort, precluding determination of whether microbial features preceded preeclampsia or resulted from disease, treatment, or delivery-related exposures. Postpartum blood pressure was available for a subset of participants, and follow-up differed according to several maternal characteristics. Racial/ethnic and severity-stratified analyzes had modest sample sizes and should be considered exploratory. Labor status, antenatal corticosteroid exposure, and magnesium sulfate treatment were not consistently available, and infant feeding and direct infant antibiotic exposure were unavailable. Functional profiling was restricted to maternal gut metagenomes and measures encoded metabolic potential rather than pathway activity or circulating microbial metabolites. Finally, the observed associations between microbiome diversity and postpartum blood pressure do not establish directionality or causality.</p><p>In summary, our findings suggest a relationship between the maternal microbiome and vascular health extending into the postpartum period, while indicating that microbiome associations with preeclampsia are modest, site-specific, and shaped by population and clinical context. The inverse associations observed for oral alpha diversity and gut richness in relation to postpartum blood pressure, together with more selective taxonomic and functional differences across maternal niches and early infant microbial changes associated with disease severity, underscore the complexity of microbiome-host interactions in hypertensive pregnancy. Longitudinal studies spanning early pregnancy through the postpartum period, with integrated microbial, metabolic, immune, and vascular measurements, will be needed to clarify the temporal and biological significance of these associations.</p></sec><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material id="SM4432" position="float" content-type="local-data" orientation="portrait"><caption><title>20261119_supp_tables_reviewer2_revised.xlsx</title></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="KGMI_A_2776983_SM4432.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack><title>Acknowledgments</title><p>We thank the pregnant women and infants who participated, UMass Memorial Health staff for recruitment and sample collection. We appreciate our colleagues' feedback.</p></ack><sec sec-type="COI-statement" disp-level="1" id="s0006"><title>Disclosure of potential conflicts of interest</title><p>No potential conflicts of interest were disclosed.</p></sec><sec sec-type="data-availability" disp-level="1" id="s0007"><title>Data availability statement</title><p>The <italic toggle="yes">16S rRNA</italic> gene sequencing and shotgun metagenomic sequencing data as well as the associated metadata have been deposited at the NCBI Sequence Read Archive (<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ncbi.nlm.nih.gov%2Fbioproject%2FPRJNA1306676&amp;data=05%7C02%7CAna.Maldonado%40umassmed.edu%7C75cc1bd9580f47e4690b08de285facfe%7Cee9155fe2da34378a6c44405faf57b2e%7C0%7C0%7C638992588542967904%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=vmspAfCBLdPrIoODifCqhWLCeMxs6g5UsplKzQSr3ls%3D&amp;reserved=0">https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1306676</uri>). The complete code used for the bioinformatics and statistical analysis presented in this study is publicly available in the following GitHub repository: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/UMassDVR/Preeclampsia_microbiome_analyses_scripts.git">https://github.com/UMassDVR/Preeclampsia_microbiome_analyses_scripts.git</uri>. All other data relevant to the study are included in the article or uploaded as online supplemental information.</p></sec><sec sec-type="supplementary-material" disp-level="1" id="s0008"><title>Supplementary material</title><p>Supplemental data for this article can be accessed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1080/19490976.2026.2776983" ext-link-type="uri">https://doi.org/10.1080/19490976.2026.2776983</ext-link>.</p></sec><ref-list><title>References</title><ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Folk</surname>
+<given-names>DM</given-names>
+</string-name>
+</person-group>. <article-title>Hypertensive disorders of pregnancy: overview and current recommendations</article-title>. <source>J Midwifery Womens Health</source>. <year>2018</year>;<volume>63</volume>:<fpage>289</fpage>–<lpage>300</lpage>. doi: <pub-id pub-id-type="doi">10.1111/jmwh.12725</pub-id>.<pub-id pub-id-type="pmid">29764001</pub-id></mixed-citation></ref><ref id="cit0002"><label>2.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Dawson</surname>
+<given-names>EL</given-names>
+</string-name>. <collab>(ed Centers for Disease Control and Prevention)</collab>
+</person-group>. <year>2022</year>.</mixed-citation></ref><ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haththotuwa</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kwok</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Babu</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kotronias</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rushton</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaman</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fryer</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kadam</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chew-Graham</surname>
+<given-names>CA</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Preeclampsia and future cardiovascular health: a systematic review and meta-analysis</article-title>. <source>Circ Cardiovasc Qual Outcomes</source>. <year>2017</year>;<volume>10</volume>. doi: <pub-id pub-id-type="doi">10.1161/CIRCOUTCOMES.116.003497</pub-id>.<pub-id pub-id-type="pmid">28228456</pub-id></mixed-citation></ref><ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Henderson</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whitlock</surname>
+<given-names>EP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Connor</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Senger</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rowland</surname>
+<given-names>MG</given-names>
+</string-name>
+</person-group>. <article-title>Low-dose aspirin for prevention of morbidity and mortality from preeclampsia: a systematic evidence review for the U.S. Preventive services task force</article-title>. <source>Ann Intern Med</source>. <year>2014</year>;<volume>160</volume>:<fpage>695</fpage>–<lpage>703</lpage>. doi: <pub-id pub-id-type="doi">10.7326/M13-2844</pub-id>.<pub-id pub-id-type="pmid">24711050</pub-id></mixed-citation></ref><ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal">
+<article-title>CLASP: a randomised trial of low-dose aspirin for the prevention and treatment of pre-eclampsia among 9364 pregnant women</article-title>. <source>CLASP (Collaborative Low-dose Aspirin Study in Pregnancy) Collaborative Group Lancet</source>. <year>1994</year>;<volume>343</volume>:<fpage>619</fpage>–<lpage>629</lpage>. doi: <pub-id pub-id-type="doi">10.1016/S0140-6736(94)92633-6</pub-id>.<pub-id pub-id-type="pmid">7906809</pub-id></mixed-citation></ref><ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Altemani</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>HL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Callaway</surname>
+<given-names>LK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIntyre</surname>
+<given-names>HD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dekker Nitert</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group>. <article-title>Reduced abundance of nitrate-reducing bacteria in the oral microbiota of women with future preeclampsia</article-title>. <source>Nutrients</source>. <year>2022</year>;<volume>14</volume>:<fpage>1139</fpage>. doi: <pub-id pub-id-type="doi">10.3390/nu14061139</pub-id>.<pub-id pub-id-type="pmcid">PMC8953404</pub-id><pub-id pub-id-type="pmid">35334796</pub-id></mixed-citation></ref><ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Geldenhuys</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Redelinghuys</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lombaard</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ehlers</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cowan</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kock</surname>
+<given-names>MM</given-names>
+</string-name>
+</person-group>. <article-title>Diversity of the gut, vaginal and oral microbiome among pregnant women in South Africa with and without pre-eclampsia</article-title>. <source>Front Glob Womens Health</source>. <year>2022</year>;<volume>3</volume>:<elocation-id>810673</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fgwh.2022.810673</pub-id>.<pub-id pub-id-type="pmcid">PMC9525020</pub-id><pub-id pub-id-type="pmid">36188424</pub-id></mixed-citation></ref><ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kindschuh</surname>
+<given-names>WF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Austin</surname>
+<given-names>GI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meydan</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Urban</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watters</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pollak</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saade</surname>
+<given-names>GR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mercer</surname>
+<given-names>BM</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Early prediction of preeclampsia using the first trimester vaginal microbiome</article-title>. <source>bioRxiv</source>. <year>2024</year>. doi: <pub-id pub-id-type="doi">10.1101/2024.12.01.626267</pub-id>.</mixed-citation></ref><ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tang</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yue</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhuang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Gut dysbiosis induces the development of pre-eclampsia through bacterial translocation</article-title>. <source>Gut</source>. <year>2020</year>;<volume>69</volume>:<fpage>513</fpage>–<lpage>522</lpage>. doi: <pub-id pub-id-type="doi">10.1136/gutjnl-2019-319101</pub-id>.<pub-id pub-id-type="pmid">31900289</pub-id></mixed-citation></ref><ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Altemani</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>HL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gomez-Arango</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Josh</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>David McIntyre</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Callaway</surname>
+<given-names>LK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morrison</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tyson</surname>
+<given-names>GW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dekker Nitert</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group>. <article-title>Pregnant women who develop preeclampsia have lower abundance of the butyrate-producer coprococcus in their gut microbiota</article-title>. <source>Pregnancy Hypertens</source>. <year>2021</year>;<volume>23</volume>:<fpage>211</fpage>–<lpage>219</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.preghy.2021.01.002</pub-id>.<pub-id pub-id-type="pmid">33530034</pub-id></mixed-citation></ref><ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Pronovost</surname>
+<given-names>GN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>KB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coley-O’Rourke</surname>
+<given-names>EJL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Telang</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vuong</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chandra</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rendon</surname>
+<given-names>TK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paramo</surname>
+<given-names>J</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>The maternal microbiome promotes placental development in mice</article-title>. <source>Sci Adv</source>. <year>2023</year>;<volume>9</volume>:<elocation-id>eadk1887</elocation-id>. doi: <pub-id pub-id-type="doi">10.1126/sciadv.adk1887</pub-id>.<pub-id pub-id-type="pmcid">PMC10558122</pub-id><pub-id pub-id-type="pmid">37801498</pub-id></mixed-citation></ref><ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hosking</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moldenhauer</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tran</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>
+<given-names>HY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Groome</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lovell</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Hara</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roberts</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foyle</surname>
+<given-names>KL</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Treg cells promote decidual vascular remodeling and modulate uterine NK cells in pregnant mice</article-title>. <source>JCI Insight</source>. <year>2024</year>;<volume>10</volume>. doi: <pub-id pub-id-type="doi">10.1172/jci.insight.169836</pub-id>.<pub-id pub-id-type="pmcid">PMC11790030</pub-id><pub-id pub-id-type="pmid">39656539</pub-id></mixed-citation></ref><ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Care</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bourque</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morton</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hjartarson</surname>
+<given-names>EP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robertson</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davidge</surname>
+<given-names>ST</given-names>
+</string-name>
+</person-group>. <article-title>Reduction in regulatory T cells in early pregnancy causes uterine artery dysfunction in mice</article-title>. <source>Hypertension</source>. <year>2018</year>;<volume>72</volume>:<fpage>177</fpage>–<lpage>187</lpage>. doi: <pub-id pub-id-type="doi">10.1161/HYPERTENSIONAHA.118.10858</pub-id>.<pub-id pub-id-type="pmid">29785960</pub-id></mixed-citation></ref><ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Braga</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neves</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guimaraes</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Braga</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vasconcelos</surname>
+<given-names>C</given-names>
+</string-name>
+</person-group>. <article-title>Th17/Treg ratio: a prospective study in a group of pregnant women with preeclampsia and fetal growth restriction</article-title>. <source>J Reprod Immunol</source>. <year>2023</year>;<volume>159</volume>:<elocation-id>104122</elocation-id>. doi: <pub-id pub-id-type="doi">10.1016/j.jri.2023.104122</pub-id>.<pub-id pub-id-type="pmid">37566960</pub-id></mixed-citation></ref><ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Porras</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Callahan</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montenegro-Bethancourt</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Solomons</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brito</surname>
+<given-names>IL</given-names>
+</string-name>
+</person-group>. <article-title>Geographic differences in gut microbiota composition impact susceptibility to enteric infection</article-title>. <source>Cell Rep</source>. <year>2021</year>;<volume>36</volume>:<elocation-id>109457</elocation-id>. doi: <pub-id pub-id-type="doi">10.1016/j.celrep.2021.109457</pub-id>.<pub-id pub-id-type="pmcid">PMC8333197</pub-id><pub-id pub-id-type="pmid">34320343</pub-id></mixed-citation></ref><ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gupta</surname>
+<given-names>VK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paul</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dutta</surname>
+<given-names>C</given-names>
+</string-name>
+</person-group>. <article-title>Geography, ethnicity or subsistence-specific variations in human microbiome composition and diversity</article-title>. <source>Front Microbiol</source>. <year>2017</year>;<volume>8</volume>:<fpage>1162</fpage>. doi: <pub-id pub-id-type="doi">10.3389/fmicb.2017.01162</pub-id>.<pub-id pub-id-type="pmcid">PMC5481955</pub-id><pub-id pub-id-type="pmid">28690602</pub-id></mixed-citation></ref><ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Dwiyanto</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hussain</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reidpath</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ong</surname>
+<given-names>KS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qasim</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>SWH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foo</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chong</surname>
+<given-names>CW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahman</surname>
+<given-names>S</given-names>
+</string-name>
+</person-group>. <article-title>Ethnicity influences the gut microbiota of individuals sharing a geographical location: a cross-sectional study from a middle-income country</article-title>. <source>Sci Rep</source>. <year>2021</year>;<volume>11</volume>:<fpage>2618</fpage>. doi: <pub-id pub-id-type="doi">10.1038/s41598-021-82311-3</pub-id>.<pub-id pub-id-type="pmcid">PMC7846579</pub-id><pub-id pub-id-type="pmid">33514807</pub-id></mixed-citation></ref><ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Yatsunenko</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rey</surname>
+<given-names>FE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manary</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trehan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dominguez-Bello</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Contreras</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Magris</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hidalgo</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baldassano</surname>
+<given-names>RN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anokhin</surname>
+<given-names>AP</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Human gut microbiome viewed across age and geography</article-title>. <source>Natur</source>. <year>2012</year>;<volume>486</volume>:<fpage>222</fpage>–<lpage>227</lpage>. doi: <pub-id pub-id-type="doi">10.1038/nature11053</pub-id>.<pub-id pub-id-type="pmcid">PMC3376388</pub-id><pub-id pub-id-type="pmid">22699611</pub-id></mixed-citation></ref><ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gaulke</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharpton</surname>
+<given-names>TJ</given-names>
+</string-name>
+</person-group>. <article-title>The influence of ethnicity and geography on human gut microbiome composition</article-title>. <source>Nat Med</source>. <year>2018</year>;<volume>24</volume>:<fpage>1495</fpage>–<lpage>1496</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41591-018-0210-8</pub-id>.<pub-id pub-id-type="pmid">30275567</pub-id></mixed-citation></ref><ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Olszak</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>An</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeissig</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vera</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richter</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franke</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glickman</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siebert</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baron</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kasper</surname>
+<given-names>DL</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Microbial exposure during early life has persistent effects on natural killer T cell function</article-title>. <source>Sci</source>. <year>2012</year>;<volume>336</volume>:<fpage>489</fpage>–<lpage>493</lpage>. doi: <pub-id pub-id-type="doi">10.1126/science.1219328</pub-id>.<pub-id pub-id-type="pmcid">PMC3437652</pub-id><pub-id pub-id-type="pmid">22442383</pub-id></mixed-citation></ref><ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Dominguez-Bello</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Godoy-Vitorino</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knight</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blaser</surname>
+<given-names>MJ</given-names>
+</string-name>
+</person-group>. <article-title>Role of the microbiome in human development</article-title>. <source>Gut</source>. <year>2019</year>;<volume>68</volume>:<fpage>1108</fpage>–<lpage>1114</lpage>. doi: <pub-id pub-id-type="doi">10.1136/gutjnl-2018-317503</pub-id>.<pub-id pub-id-type="pmcid">PMC6580755</pub-id><pub-id pub-id-type="pmid">30670574</pub-id></mixed-citation></ref><ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal">
+<article-title>Gestational hypertension and preeclampsia: ACOG practice bulletin, number 222</article-title>. <source>Obstet Gynecol</source>. <year>2020</year>;<volume>135</volume>:<fpage>e237</fpage>–<lpage>e260</lpage>. doi: <pub-id pub-id-type="doi">10.1097/AOG.0000000000003891</pub-id>.<pub-id pub-id-type="pmid">32443079</pub-id></mixed-citation></ref><ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal">
+<article-title>Hypertension in pregnancy. Report of the American college of obstetricians and Gynecologists' task force on hypertension in pregnancy</article-title>. <source>Obstet Gynecol</source>. <year>2013</year>;<volume>122</volume>:<fpage>1122</fpage>–<lpage>1131</lpage>. doi: <pub-id pub-id-type="doi">10.1097/01.AOG.0000437382.03963.88</pub-id>.<pub-id pub-id-type="pmid">24150027</pub-id></mixed-citation></ref><ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Bolyen</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rideout</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dillon</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bokulich</surname>
+<given-names>NA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abnet</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Al-Ghalith</surname>
+<given-names>GA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alexander</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alm</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arumugam</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Asnicar</surname>
+<given-names>F</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2</article-title>. <source>Nat Biotechnol</source>. <year>2019</year>;<volume>37</volume>:<fpage>852</fpage>–<lpage>857</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41587-019-0209-9</pub-id>.<pub-id pub-id-type="pmcid">PMC7015180</pub-id><pub-id pub-id-type="pmid">31341288</pub-id></mixed-citation></ref><ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Callahan</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McMurdie</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosen</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Han</surname>
+<given-names>AW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>AJA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holmes</surname>
+<given-names>SP</given-names>
+</string-name>
+</person-group>. <article-title>DADA2: high-resolution sample inference from illumina amplicon data</article-title>. <source>Nat Methods</source>. <year>2016</year>;<volume>13</volume>:<fpage>581</fpage>–<lpage>583</lpage>. doi: <pub-id pub-id-type="doi">10.1038/nmeth.3869</pub-id>.<pub-id pub-id-type="pmcid">PMC4927377</pub-id><pub-id pub-id-type="pmid">27214047</pub-id></mixed-citation></ref><ref id="cit0026"><label>26.</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Oksanen</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simpson</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blanchet</surname>
+<given-names>FG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kindt</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legendre</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minchin</surname>
+<given-names>PR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Hara</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Solymos</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>H Stevens</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szoecs</surname>
+<given-names>E</given-names>
+</string-name>
+</person-group>, <year>2026</year> vegan: Community Ecology Package. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://vegandevs.github.io/vegan/">https://vegandevs.github.io/vegan/</uri>.</mixed-citation></ref><ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>McMurdie</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holmes</surname>
+<given-names>S</given-names>
+</string-name>
+</person-group>. <article-title>Phyloseq: an R package for reproducible interactive analysis and graphics of microbiome census data</article-title>. <source>PLoS One</source>. <year>2013</year>;<volume>8</volume>:<fpage>e61217</fpage>. doi: <pub-id pub-id-type="doi">10.1371/journal.pone.0061217</pub-id>.<pub-id pub-id-type="pmcid">PMC3632530</pub-id><pub-id pub-id-type="pmid">23630581</pub-id></mixed-citation></ref><ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>MJ</given-names>
+</string-name>
+</person-group>. <article-title>Permutational multivariate analysis of variance (PERMANOVA)</article-title>. <source>Wiley statsref: statistics reference online</source>. <year>2014</year>:<fpage>1</fpage>–<lpage>15</lpage>.</mixed-citation></ref><ref id="cit0029"><label>29.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Alessandri</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fontana</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mancabelli</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lugli</surname>
+<given-names>GA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tarracchini</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Argentini</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Longhi</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Viappiani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milani</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turroni</surname>
+<given-names>F</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Exploring species-level infant gut bacterial biodiversity by meta-analysis and formulation of an optimized cultivation medium</article-title>. <source>NPJ Biofilms Microbiomes</source>. <year>2022</year>;<volume>8</volume>:<fpage>88</fpage>. doi: <pub-id pub-id-type="doi">10.1038/s41522-022-00349-1</pub-id>.<pub-id pub-id-type="pmcid">PMC9622858</pub-id><pub-id pub-id-type="pmid">36316342</pub-id></mixed-citation></ref><ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Mallick</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahnavard</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIver</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>LH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tickle</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weingart</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ren</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwager</surname>
+<given-names>EH</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Multivariable association discovery in population-scale meta-omics studies</article-title>. <source>PLoS Comput Biol</source>. <year>2021</year>;<volume>17</volume>:<fpage>e1009442</fpage>. doi: <pub-id pub-id-type="doi">10.1371/journal.pcbi.1009442</pub-id>.<pub-id pub-id-type="pmcid">PMC8714082</pub-id><pub-id pub-id-type="pmid">34784344</pub-id></mixed-citation></ref><ref id="cit0031"><label>31.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Vargas-Robles</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yap</surname>
+<given-names>YR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singha</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tien</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Purandare</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rojas-Correa</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madziar</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Picker</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dumont</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leftwich</surname>
+<given-names>HK</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Association of vaginal IL-4, IL-6, IL-8, IL-17, IFN-gamma, and dietary intake with IBD status and vaginal microbiota in pregnant individuals</article-title>. <source>PLoS One</source>. <year>2026</year>;<volume>21</volume>:<fpage>e0335178</fpage>. doi: <pub-id pub-id-type="doi">10.1371/journal.pone.0335178</pub-id>.<pub-id pub-id-type="pmcid">PMC12803450</pub-id><pub-id pub-id-type="pmid">41533698</pub-id></mixed-citation></ref><ref id="cit0032"><label>32.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Diaz-Diaz</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Díaz-Díaz</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Estremera-Rodriguez</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rojas-Correa</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quintana</surname>
+<given-names>MdC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madziar</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hickey</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vargas Robles</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Méndez</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santiago</surname>
+<given-names>A</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Diet quality, gut microbiome, and inflammatory signatures in Puerto Rican adults with crohn disease: a multidimensional analysis</article-title>. <source>Inflamm Bowel Dis</source>. <year>2026</year>. doi: <pub-id pub-id-type="doi">10.1093/ibd/izag161</pub-id>.<pub-id pub-id-type="pmid">42647084</pub-id></mixed-citation></ref><ref id="cit0033"><label>33.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>France</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gajer</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Humphrys</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holm</surname>
+<given-names>JB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waetjen</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brotman</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ravel</surname>
+<given-names>J</given-names>
+</string-name>
+</person-group>. <article-title>VALENCIA: a nearest centroid classification method for vaginal microbial communities based on composition</article-title>. <source>Microbiome</source>. <year>2020</year>;<volume>8</volume>:<fpage>166</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s40168-020-00934-6</pub-id>.<pub-id pub-id-type="pmcid">PMC7684964</pub-id><pub-id pub-id-type="pmid">33228810</pub-id></mixed-citation></ref><ref id="cit0034"><label>34.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gerede</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nikolettos</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vavoulidis</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Margioula-Siarkou</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petousis</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giourga</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fotinopoulos</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salagianni</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stavros</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dinas</surname>
+<given-names>K</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Vaginal microbiome and pregnancy complications: a review</article-title>. <source>J Clin Med</source>. <year>2024</year>;<volume>13</volume>:<fpage>3875</fpage>. doi: <pub-id pub-id-type="doi">10.3390/jcm13133875</pub-id>.<pub-id pub-id-type="pmcid">PMC11242209</pub-id><pub-id pub-id-type="pmid">38999442</pub-id></mixed-citation></ref><ref id="cit0035"><label>35.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rosier</surname>
+<given-names>BT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnston</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carda-Diéguez</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simpson</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cabello-Yeves</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Piela</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reilly</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Artacho</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Easton</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burleigh</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Nitrate reduction capacity of the oral microbiota is impaired in periodontitis: potential implications for systemic nitric oxide availability</article-title>. <source>Int J Oral Sci</source>. <year>2024</year>;<volume>16</volume>(<issue>1</issue>):<fpage>1</fpage>. doi: <pub-id pub-id-type="doi">10.1038/s41368-023-00266-9</pub-id>.<pub-id pub-id-type="pmcid">PMC10767001</pub-id><pub-id pub-id-type="pmid">38177101</pub-id></mixed-citation></ref><ref id="cit0036"><label>36.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Facchinetti</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Longo</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Piccinini</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neri</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Volpe</surname>
+<given-names>A</given-names>
+</string-name>
+</person-group>. <article-title>L-arginine infusion reduces blood pressure in preeclamptic women through nitric oxide release</article-title>. <source>J Soc Gynecol Investig</source>. <year>1999</year>;<volume>6</volume>:<fpage>202</fpage>–<lpage>207</lpage>. doi: <pub-id pub-id-type="doi">10.1016/s1071-5576(99)00017-9</pub-id>.<pub-id pub-id-type="pmid">10486782</pub-id></mixed-citation></ref><ref id="cit0037"><label>37.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yong</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ren</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Han</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Che</surname>
+<given-names>D</given-names>
+</string-name>
+</person-group>. <article-title>Supplementation with hArg during the rapid growth of the placenta modulates final placental angiogenesis and pregnancy outcomes</article-title>. <source>Nutrients</source>. <year>2025</year>;<volume>17</volume>:<fpage>3563</fpage>. doi: <pub-id pub-id-type="doi">10.3390/nu17223563</pub-id>.<pub-id pub-id-type="pmcid">PMC12655641</pub-id><pub-id pub-id-type="pmid">41305613</pub-id></mixed-citation></ref><ref id="cit0038"><label>38.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Celik</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muriuki</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuhnle</surname>
+<given-names>GGC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spencer</surname>
+<given-names>JPE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mills</surname>
+<given-names>CE</given-names>
+</string-name>
+</person-group>. <article-title>The impact of inorganic nitrate on endothelial function: a systematic review of randomized controlled trials and meta-analysis</article-title>. <source>Nutr Rev</source>. <year>2026</year>;<volume>84</volume>:<fpage>36</fpage>–<lpage>46</lpage>. doi: <pub-id pub-id-type="doi">10.1093/nutrit/nuaf132</pub-id>.<pub-id pub-id-type="pmcid">PMC12696370</pub-id><pub-id pub-id-type="pmid">40679494</pub-id></mixed-citation></ref><ref id="cit0039"><label>39.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Vanhatalo</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blackwell</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>L’Heureux</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Giezen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winyard</surname>
+<given-names>PG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>AM</given-names>
+</string-name>
+</person-group>. <article-title>Nitrate-responsive oral microbiome modulates nitric oxide homeostasis and blood pressure in humans</article-title>. <source>Free Radic Biol Med</source>. <year>2018</year>;<volume>124</volume>:<fpage>21</fpage>–<lpage>30</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.freeradbiomed.2018.05.078</pub-id>.<pub-id pub-id-type="pmcid">PMC6191927</pub-id><pub-id pub-id-type="pmid">29807159</pub-id></mixed-citation></ref><ref id="cit0040"><label>40.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gomez-Arango</surname>
+<given-names>LF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>HL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIntyre</surname>
+<given-names>HD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Callaway</surname>
+<given-names>LK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morrison</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dekker Nitert</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group>. <article-title>Increased systolic and diastolic blood pressure is associated with altered gut microbiota composition and butyrate production in early pregnancy</article-title>. <source>Hypertension</source>. <year>2016</year>;<volume>68</volume>:<fpage>974</fpage>–<lpage>981</lpage>. doi: <pub-id pub-id-type="doi">10.1161/HYPERTENSIONAHA.116.07910</pub-id>.<pub-id pub-id-type="pmid">27528065</pub-id></mixed-citation></ref><ref id="cit0041"><label>41.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lulla</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sioda</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winglee</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacobs</surname>
+<given-names>DR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shikany</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lloyd-Jones</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Launer</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fodor</surname>
+<given-names>AA</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Gut microbiota composition and blood pressure</article-title>. <source>Hypertension</source>. <year>2019</year>;<volume>73</volume>:<fpage>998</fpage>–<lpage>1006</lpage>. doi: <pub-id pub-id-type="doi">10.1161/HYPERTENSIONAHA.118.12109</pub-id>.<pub-id pub-id-type="pmcid">PMC6458072</pub-id><pub-id pub-id-type="pmid">30905192</pub-id></mixed-citation></ref><ref id="cit0042"><label>42.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jin</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yan</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>F</given-names>
+</string-name>
+</person-group>. <article-title>Fecal microbiota transplantation regulates blood pressure by altering gut microbiota composition and intestinal mucosal barrier function in spontaneously hypertensive rats</article-title>. <source>Probiotics Antimicrob Proteins</source>. <year>2025</year>;<volume>17</volume>:<fpage>4066</fpage>–<lpage>4079</lpage>. doi: <pub-id pub-id-type="doi">10.1007/s12602-024-10344-x</pub-id>.<pub-id pub-id-type="pmid">39172216</pub-id></mixed-citation></ref><ref id="cit0043"><label>43.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ercolini</surname>
+<given-names>D</given-names>
+</string-name>
+</person-group>. <article-title>Probiotics bifidobacterium lactis M8 and lactobacillus rhamnosus M9 prevent high blood pressure via modulating the gut microbiota composition and host metabolic products</article-title>. <source>mSystems</source>. <year>2023</year>;<volume>8</volume>:<elocation-id>e0033123</elocation-id>. doi: <pub-id pub-id-type="doi">10.1128/msystems.00331-23</pub-id>.<pub-id pub-id-type="pmcid">PMC10734487</pub-id><pub-id pub-id-type="pmid">37855616</pub-id></mixed-citation></ref><ref id="cit0044"><label>44.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rosier</surname>
+<given-names>BT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takahashi</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaura</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krom</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MartÍnez-Espinosa</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Breda</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marsh</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mira</surname>
+<given-names>A</given-names>
+</string-name>
+</person-group>. <article-title>The importance of nitrate reduction for oral health</article-title>. <source>J Dent Res</source>. <year>2022</year>;<volume>101</volume>:<fpage>887</fpage>–<lpage>897</lpage>. doi: <pub-id pub-id-type="doi">10.1177/00220345221080982</pub-id>.<pub-id pub-id-type="pmid">35196931</pub-id></mixed-citation></ref><ref id="cit0045"><label>45.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Pluznick</surname>
+<given-names>JL</given-names>
+</string-name>
+</person-group>. <article-title>Microbial short-chain fatty acids and blood pressure regulation</article-title>. <source>Curr Hypertens Rep</source>. <year>2017</year>;<volume>19</volume>:<fpage>25</fpage>. doi: <pub-id pub-id-type="doi">10.1007/s11906-017-0722-5</pub-id>.<pub-id pub-id-type="pmcid">PMC5584783</pub-id><pub-id pub-id-type="pmid">28315048</pub-id></mixed-citation></ref><ref id="cit0046"><label>46.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zou</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tian</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gu</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>T</given-names>
+</string-name>
+</person-group>. <article-title>Gut dysbiosis promotes preeclampsia by regulating macrophages and trophoblasts</article-title>. <source>Circ Res</source>. <year>2022</year>;<volume>131</volume>:<fpage>492</fpage>–<lpage>506</lpage>. doi: <pub-id pub-id-type="doi">10.1161/CIRCRESAHA.122.320771</pub-id>.<pub-id pub-id-type="pmid">35950704</pub-id></mixed-citation></ref><ref id="cit0047"><label>47.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Peng</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yin</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhong</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cai</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>W</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Pasteurized akkermansia muciniphila ameliorates preeclampsia in mice by enhancing gut barrier integrity, improving endothelial function, and modulating gut metabolic dysregulation</article-title>. <source>Microorganisms</source>. <year>2024</year>;<volume>12</volume>:<fpage>2483</fpage>. doi: <pub-id pub-id-type="doi">10.3390/microorganisms12122483</pub-id>.<pub-id pub-id-type="pmcid">PMC11727688</pub-id><pub-id pub-id-type="pmid">39770686</pub-id></mixed-citation></ref><ref id="cit0048"><label>48.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rakner</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silva</surname>
+<given-names>GB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mundal</surname>
+<given-names>SB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thaning</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elschot</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ostrop</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomsen</surname>
+<given-names>LCV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bjørge</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gierman</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iversen</surname>
+<given-names>A</given-names>
+</string-name>
+</person-group>. <article-title>Decidual and placental NOD1 is associated with inflammation in normal and preeclamptic pregnancies</article-title>. <source>Placenta</source>. <year>2021</year>;<volume>105</volume>:<fpage>23</fpage>–<lpage>31</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.placenta.2021.01.014</pub-id>.<pub-id pub-id-type="pmid">33529885</pub-id></mixed-citation></ref><ref id="cit0049"><label>49.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Serrano</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parikh</surname>
+<given-names>HI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brooks</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edwards</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arodz</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edupuganti</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Girerd</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bokhari</surname>
+<given-names>YA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bradley</surname>
+<given-names>SP</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Racioethnic diversity in the dynamics of the vaginal microbiome during pregnancy</article-title>. <source>Nat Med</source>. <year>2019</year>;<volume>25</volume>:<fpage>1001</fpage>–<lpage>1011</lpage>. doi: <pub-id pub-id-type="doi">10.1038/s41591-019-0465-8</pub-id>.<pub-id pub-id-type="pmcid">PMC6746180</pub-id><pub-id pub-id-type="pmid">31142850</pub-id></mixed-citation></ref><ref id="cit0050"><label>50.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>CY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yeh</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chao</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chin</surname>
+<given-names>C</given-names>
+</string-name>
+</person-group>. <article-title>Severe preeclampsia is associated with a higher relative abundance of prevotella bivia in the vaginal microbiota</article-title>. <source>Sci Rep</source>. <year>2020</year>;<volume>10</volume>:<elocation-id>18249</elocation-id>. doi: <pub-id pub-id-type="doi">10.1038/s41598-020-75534-3</pub-id>.<pub-id pub-id-type="pmcid">PMC7588441</pub-id><pub-id pub-id-type="pmid">33106556</pub-id></mixed-citation></ref><ref id="cit0051"><label>51.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ekalle</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>York</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gerard</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kerr</surname>
+<given-names>J</given-names>
+</string-name>
+</person-group>. <article-title>Association between vaginal community states and preeclampsia status in pregnant individuals</article-title>. <source>bioRxiv</source>. <year>2025</year>. doi: <pub-id pub-id-type="doi">10.1101/2025.09.18.677097</pub-id>.</mixed-citation></ref><ref id="cit0052"><label>52.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Shadid</surname>
+<given-names>ILC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee-Sarwar</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yadama</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laranjo</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carey</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Connor</surname>
+<given-names>GT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeiger</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bacharier</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guchelaar</surname>
+<given-names>H</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Early life gut microbiome in children following spontaneous preterm birth and maternal preeclampsia</article-title>. <source>iSci</source>. <year>2023</year>;<volume>26</volume>:<elocation-id>108311</elocation-id>. doi: <pub-id pub-id-type="doi">10.1016/j.isci.2023.108311</pub-id>.<pub-id pub-id-type="pmcid">PMC10679898</pub-id><pub-id pub-id-type="pmid">38025771</pub-id></mixed-citation></ref><ref id="cit0053"><label>53.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sim</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Powell</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cornwell</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simon Kroll</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaw</surname>
+<given-names>AG</given-names>
+</string-name>
+</person-group>. <article-title>Development of the gut microbiota during early life in premature and term infants</article-title>. <source>Gut Pathog</source>. <year>2023</year>;<volume>15</volume>:<fpage>3</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s13099-022-00529-6</pub-id>.<pub-id pub-id-type="pmcid">PMC9841687</pub-id><pub-id pub-id-type="pmid">36647112</pub-id></mixed-citation></ref><ref id="cit0054"><label>54.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yi</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nie</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yan</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>X</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Does preeclampsia impact the gut microbiota of preterm offspring during early infancy?</article-title>
+<source>J Transl Med</source>. <year>2025</year>;<volume>23</volume>:<fpage>84</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s12967-025-06120-2</pub-id>.<pub-id pub-id-type="pmcid">PMC11744873</pub-id><pub-id pub-id-type="pmid">39828685</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

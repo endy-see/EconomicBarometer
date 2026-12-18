@@ -322,10 +322,6 @@ function startFuncMedBgPoll() {
 }
 
 async function triggerFuncMedBackgroundTranslation(forceTrigger = false) {
-  if (state.domainId !== 'mine' || state.categoryId !== 'functional-medicine') {
-    _funcMedBgTriggeredForVisit = false;
-    return;
-  }
   if (_funcMedBgTriggeredForVisit && !forceTrigger) return;
   _funcMedBgTriggeredForVisit = true;
   try {
@@ -353,8 +349,6 @@ function renderNavList(autoSelectFirst = false) {
   const isFuncMed = state.domainId === 'mine' && state.categoryId === 'functional-medicine';
   if (isFuncMed) {
     triggerFuncMedBackgroundTranslation(false);
-  } else {
-    _funcMedBgTriggeredForVisit = false;
   }
 
   const hasSubGroups = Array.isArray(cat.subGroups) && cat.subGroups.length > 0;
@@ -1838,7 +1832,283 @@ async function fetchPaperTranslation(pmcid, rightBodyEl, paper, force = false) {
   }
 }
 
+let paperVideoPollTimer = null;
+
+function stopPaperVideoPoll() {
+  if (paperVideoPollTimer) {
+    clearInterval(paperVideoPollTimer);
+    paperVideoPollTimer = null;
+  }
+}
+
+function fmtDurationMinSec(sec) {
+  const s = Math.max(0, Math.round(Number(sec) || 0));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+}
+
+function renderPaperVideoSection(videoHostEl, pmcid, mediaCopy, videoStatus) {
+  if (!videoHostEl) return;
+  const st = videoStatus || { running: false, ready: false, progressPct: 0 };
+  const estStr = mediaCopy?.estimatedDurationSec ? fmtDurationMinSec(mediaCopy.estimatedDurationSec) : '约 05:00';
+  const durStr = st.durationSec ? fmtDurationMinSec(st.durationSec) : estStr;
+
+  let bodyHtml = '';
+  if (st.running) {
+    bodyHtml = `
+      <div class="paper-video-progress">
+        <div class="paper-video-progress-head">
+          <span>${escapeHtml(st.stage || '正在合成科普视频…')}</span>
+          <strong>${Number(st.progressPct || 0)}%</strong>
+        </div>
+        <div class="paper-video-bar"><div class="paper-video-bar-fill" style="width:${Math.max(4, Number(st.progressPct || 0))}%"></div></div>
+        <p class="card-meta" style="margin:6px 0 0">统一视觉体系 720p 高清渲染 + 中文神经网络配音 + 同步字幕，约需 15~30 秒…</p>
+      </div>
+    `;
+  } else if (st.ready && st.videoUrl) {
+    const cacheBust = `&t=${Date.now()}`;
+    bodyHtml = `
+      <div class="paper-video-ready">
+        <video class="paper-video-player" controls preload="metadata" src="${escapeHtml(st.videoUrl + cacheBust)}"></video>
+        <div class="paper-video-meta-row">
+          <span class="card-meta">时长：<b>${escapeHtml(durStr)}</b> · 大小：<b>${st.fileSizeMb ?? '--'} MB</b>${st.generatedAt ? ` · 生成于 ${escapeHtml(st.generatedAt)}` : ''}</span>
+          <div class="paper-video-actions">
+            <a class="paper-media-btn is-primary" href="${escapeHtml(st.downloadUrl || (st.videoUrl + '&download=1'))}" download="${escapeHtml(pmcid)}_functional_medicine.mp4">⬇ 导出下载 MP4</a>
+            <button type="button" class="paper-media-btn" data-action="regen-video">↻ 重新生成视频</button>
+          </div>
+        </div>
+      </div>
+    `;
+  } else {
+    bodyHtml = `
+      <div class="paper-video-empty">
+        ${st.error ? `<p class="paper-video-error">上次生成失败：${escapeHtml(st.error)}</p>` : ''}
+        <p class="card-meta" style="margin:0 0 10px">
+          将上方完整文案与 8 镜脚本一键合成 <b>${escapeHtml(estStr)}</b> 严谨科普视频（1280×720 HD · 统一临床科普视觉风格 · 神经网络中文配音 · 逐句同步字幕）。
+        </p>
+        <div class="paper-video-controls">
+          <label class="paper-voice-label">
+            配音音色：
+            <select class="paper-voice-select" id="paper-voice-select">
+              <option value="zh-CN-XiaoxiaoNeural" selected>晓晓（温和专业女声）</option>
+              <option value="zh-CN-YunxiNeural">云希（沉稳科普男声）</option>
+              <option value="zh-CN-XiaoyiNeural">晓伊（清爽知性女声）</option>
+            </select>
+          </label>
+          <button type="button" class="paper-media-btn is-primary" data-action="gen-video">🎬 生成并导出 5 分钟科普视频 (MP4)</button>
+        </div>
+      </div>
+    `;
+  }
+
+  videoHostEl.innerHTML = `
+    <div class="paper-video-box">
+      <div class="paper-video-head">
+        <h4>🎬 5 分钟严谨科普视频导出</h4>
+        <span class="paper-lang-badge">风格一致 · 1280×720 MP4</span>
+      </div>
+      ${bodyHtml}
+    </div>
+  `;
+
+  const startGen = async (force) => {
+    const voiceSel = videoHostEl.querySelector('#paper-voice-select');
+    const voice = voiceSel?.value || 'zh-CN-XiaoxiaoNeural';
+    renderPaperVideoSection(videoHostEl, pmcid, mediaCopy, {
+      running: true,
+      ready: false,
+      progressPct: 6,
+      stage: '正在启动视频渲染任务…',
+    });
+    try {
+      const resp = await fetch('/api/papers/video/generate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id: pmcid, force, voice }),
+      });
+      const stData = await resp.json();
+      if (!resp.ok) throw new Error(stData.error || '启动视频生成失败');
+      renderPaperVideoSection(videoHostEl, pmcid, mediaCopy, stData);
+      if (stData.running) {
+        pollPaperVideoStatus(videoHostEl, pmcid, mediaCopy);
+      }
+    } catch (err) {
+      renderPaperVideoSection(videoHostEl, pmcid, mediaCopy, {
+        running: false,
+        ready: false,
+        progressPct: 0,
+        error: err.message,
+      });
+    }
+  };
+
+  videoHostEl.querySelector('[data-action="gen-video"]')?.addEventListener('click', () => startGen(false));
+  videoHostEl.querySelector('[data-action="regen-video"]')?.addEventListener('click', () => startGen(true));
+
+  const videoEl = videoHostEl.querySelector('.paper-video-player');
+  if (videoEl) {
+    videoEl.muted = false;
+    videoEl.volume = 1.0;
+    videoEl.addEventListener('play', () => {
+      if (videoEl.volume === 0) videoEl.volume = 1.0;
+    });
+  }
+}
+
+function pollPaperVideoStatus(videoHostEl, pmcid, mediaCopy) {
+  stopPaperVideoPoll();
+  paperVideoPollTimer = setInterval(async () => {
+    if (state.currentDetail?.id !== pmcid) {
+      stopPaperVideoPoll();
+      return;
+    }
+    try {
+      const resp = await fetch(`/api/papers/video/status?id=${encodeURIComponent(pmcid)}`, { cache: 'no-store' });
+      if (!resp.ok) return;
+      const st = await resp.json();
+      renderPaperVideoSection(videoHostEl, pmcid, mediaCopy, st);
+      if (!st.running) {
+        stopPaperVideoPoll();
+      }
+    } catch (_) {
+      // Ignore transient poll errors
+    }
+  }, 2000);
+}
+
+function renderPaperMediaPane(mediaBodyEl, paper, mediaCopy, videoStatus) {
+  const pmcid = paper.pmcid;
+  if (!mediaCopy) {
+    mediaBodyEl.innerHTML = `
+      <div class="paper-media-empty">
+        <p>以<strong>资深营养师的深厚功能医学功底</strong>旁征博引，将本文核心发现整理为<strong>科学严谨、重点突出、高传播度</strong>的大众科普自媒体文案，并在下方导出风格统一的 <strong>5 分钟高清科普视频 (MP4)</strong>。</p>
+        <button type="button" class="paper-media-btn is-primary" id="paper-gen-media-btn">✨ 生成自媒体科普文案</button>
+      </div>
+    `;
+    mediaBodyEl.querySelector('#paper-gen-media-btn')?.addEventListener('click', () => {
+      fetchPaperMediaCopy(pmcid, mediaBodyEl, paper, false);
+    });
+    return;
+  }
+
+  const tagsHtml = (mediaCopy.tags || [])
+    .map((t) => `<span class="paper-media-tag">${escapeHtml(t)}</span>`)
+    .join('');
+  const altTitlesHtml = (mediaCopy.altTitles || []).length
+    ? `<div class="paper-media-alts"><span>备选爆款标题：</span>${mediaCopy.altTitles.map((t, i) => `<div class="paper-media-alt-item">${i + 1}. ${escapeHtml(t)}</div>`).join('')}</div>`
+    : '';
+  const scenesHtml = (mediaCopy.scenes || [])
+    .map(
+      (sc) => `
+      <div class="paper-scene-item">
+        <div class="paper-scene-head">
+          <span class="paper-scene-tag">${escapeHtml(sc.chapterTag || `0${sc.index}`)}</span>
+          <strong>${escapeHtml(sc.headline || '')}</strong>
+        </div>
+        <div class="paper-scene-pts">${(sc.keyPoints || []).map((k) => `<span>• ${escapeHtml(k)}</span>`).join('')}</div>
+        <p class="paper-scene-narr">${escapeHtml(sc.narration || '')}</p>
+      </div>
+    `,
+    )
+    .join('');
+
+  mediaBodyEl.innerHTML = `
+    <div class="paper-media-header-card">
+      <div class="paper-media-title-label">主推吸睛标题</div>
+      <h3 class="paper-media-hook">${escapeHtml(mediaCopy.hookTitle || '')}</h3>
+      ${altTitlesHtml}
+      <div class="paper-media-meta-tags">
+        <span class="card-meta">目标受众：${escapeHtml(mediaCopy.targetAudience || paper.subGroupLabel)}</span>
+        <span class="card-meta">口播字数：${mediaCopy.narrationChars || 0} 字 · 预计时长 ${fmtDurationMinSec(mediaCopy.estimatedDurationSec || 300)}</span>
+      </div>
+      <div class="paper-media-tags">${tagsHtml}</div>
+    </div>
+
+    <div class="paper-media-article-wrap">
+      <div class="paper-ai-block-head">
+        <h3>完整自媒体科普文案</h3>
+        <div class="paper-media-toolbar">
+          <button type="button" class="paper-media-btn" id="paper-copy-media-btn">📋 复制完整文案</button>
+          <button type="button" class="paper-media-btn" id="paper-regen-media-btn">↻ 重新生成文案</button>
+        </div>
+      </div>
+      <div class="paper-ai-markdown paper-media-article">${renderSimpleMarkdown(mediaCopy.fullArticle || '')}</div>
+    </div>
+
+    <details class="paper-scenes-details">
+      <summary>查看 8 分镜视频脚本与口播逐字稿（共 ${(mediaCopy.scenes || []).length} 镜）</summary>
+      <div class="paper-scenes-list">${scenesHtml}</div>
+    </details>
+
+    <div id="paper-video-section"></div>
+  `;
+
+  mediaBodyEl.querySelector('#paper-copy-media-btn')?.addEventListener('click', async (ev) => {
+    const btn = ev.currentTarget;
+    const fullText = [
+      mediaCopy.hookTitle || '',
+      '',
+      mediaCopy.fullArticle || '',
+      '',
+      (mediaCopy.tags || []).join(' '),
+    ].join('\n');
+    try {
+      await navigator.clipboard.writeText(fullText);
+      btn.textContent = '✓ 已复制';
+      setTimeout(() => {
+        btn.textContent = '📋 复制完整文案';
+      }, 1800);
+    } catch {
+      btn.textContent = '复制失败';
+    }
+  });
+
+  mediaBodyEl.querySelector('#paper-regen-media-btn')?.addEventListener('click', () => {
+    fetchPaperMediaCopy(pmcid, mediaBodyEl, paper, true);
+  });
+
+  const videoHost = mediaBodyEl.querySelector('#paper-video-section');
+  renderPaperVideoSection(videoHost, pmcid, mediaCopy, videoStatus);
+  if (videoStatus?.running) {
+    pollPaperVideoStatus(videoHost, pmcid, mediaCopy);
+  }
+}
+
+async function fetchPaperMediaCopy(pmcid, mediaBodyEl, paper, force = false) {
+  mediaBodyEl.innerHTML = `
+    <div class="paper-loading-box">
+      正在以资深营养师的功能医学功底旁征博引，创作高传播度自媒体科普文案与 5 分钟 8 分镜视频脚本…
+    </div>
+  `;
+  try {
+    const resp = await fetch('/api/papers/media-copy', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: pmcid, force }),
+    });
+    const data = await resp.json();
+    if (!resp.ok) throw new Error(data.error || '自媒体文案生成失败');
+    if (state.currentDetail?.id !== pmcid) return;
+    paper.mediaCopy = data;
+    const vResp = await fetch(`/api/papers/video/status?id=${encodeURIComponent(pmcid)}`, { cache: 'no-store' });
+    const vStatus = vResp.ok ? await vResp.json() : paper.videoStatus;
+    renderPaperMediaPane(mediaBodyEl, paper, data, vStatus);
+  } catch (err) {
+    mediaBodyEl.innerHTML = `
+      <div class="paper-loading-box">
+        文案生成失败：${escapeHtml(err.message)}<br/>
+        <button type="button" class="paper-media-btn" style="margin-top:10px" id="paper-retry-media-btn">重试生成文案</button>
+      </div>
+    `;
+    mediaBodyEl.querySelector('#paper-retry-media-btn')?.addEventListener('click', () => {
+      fetchPaperMediaCopy(pmcid, mediaBodyEl, paper, true);
+    });
+  }
+}
+
 function renderPaperDetail(detail) {
+  stopPaperVideoPoll();
   const p = detail.paper;
   const host = dom.paperDetailView;
   host.innerHTML = '';
@@ -1896,7 +2166,10 @@ function renderPaperDetail(detail) {
   `;
   splitGrid.appendChild(leftPane);
 
-  // Right Pane: Chinese Translation + AI Interpretation
+  // Right Column: Chinese Translation + AI Interpretation, followed by Self-Media Copywriting & Video Export
+  const rightCol = document.createElement('div');
+  rightCol.className = 'paper-right-col';
+
   const rightPane = document.createElement('section');
   rightPane.className = 'paper-pane';
   rightPane.innerHTML = `
@@ -1906,7 +2179,20 @@ function renderPaperDetail(detail) {
     </div>
     <div class="paper-pane-body" id="paper-right-body"></div>
   `;
-  splitGrid.appendChild(rightPane);
+  rightCol.appendChild(rightPane);
+
+  const mediaPane = document.createElement('section');
+  mediaPane.className = 'paper-pane paper-media-pane';
+  mediaPane.innerHTML = `
+    <div class="paper-pane-head">
+      <h2>自媒体文案 <span class="paper-lang-badge">资深营养师视角 · 5分钟科普视频</span></h2>
+      <span class="card-meta">${p.mediaCopy ? '已缓存' : '一键生成'}</span>
+    </div>
+    <div class="paper-pane-body paper-media-body" id="paper-media-body"></div>
+  `;
+  rightCol.appendChild(mediaPane);
+
+  splitGrid.appendChild(rightCol);
   host.appendChild(splitGrid);
 
   const rightBodyEl = rightPane.querySelector('#paper-right-body');
@@ -1915,6 +2201,9 @@ function renderPaperDetail(detail) {
   } else {
     fetchPaperTranslation(p.pmcid, rightBodyEl, p, false);
   }
+
+  const mediaBodyEl = mediaPane.querySelector('#paper-media-body');
+  renderPaperMediaPane(mediaBodyEl, p, p.mediaCopy || null, p.videoStatus || null);
 
   metaBar.querySelector('#paper-retranslate-btn')?.addEventListener('click', () => {
     fetchPaperTranslation(p.pmcid, rightBodyEl, p, true);
@@ -4338,6 +4627,7 @@ async function handleRefreshAll() {
     const info = await resp.json();
     if (!resp.ok) throw new Error(info.error || '刷新失败');
     await Promise.all([refreshHealth(), refreshCatalog(true)]);
+    triggerFuncMedBackgroundTranslation(true);
     if (dom.dataModePill && info.asOfDate) {
       dom.dataModePill.textContent = `已更新至 ${info.asOfDate}（行情 ${info.latestTradingDate}）`;
     }
@@ -4467,6 +4757,7 @@ async function init() {
 
   await refreshHealth();
   await refreshCatalog(false);
+  triggerFuncMedBackgroundTranslation(true);
 }
 
 init();

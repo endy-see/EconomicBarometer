@@ -1,0 +1,609 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="dom70254" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Diabetes Obes Metab</journal-id><journal-id journal-id-type="iso-abbrev">Diabetes Obes Metab</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">100883645</journal-id><journal-id journal-id-type="publisher-id">DOM</journal-id><journal-title-group><journal-title>Diabetes, Obesity &amp; Metabolism</journal-title></journal-title-group><issn pub-type="ppub">1462-8902</issn><issn pub-type="epub">1463-1326</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12673445</article-id><article-id pub-id-type="pmcid-ver">PMC12673445.1</article-id><article-id pub-id-type="pmcaid">12673445</article-id><article-id pub-id-type="pmcaiid">12673445</article-id><article-id pub-id-type="pmid">41178671</article-id><article-id pub-id-type="doi">10.1111/dom.70254</article-id><article-id pub-id-type="publisher-id">DOM70254</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Continuous glucose monitoring in early gestational diabetes improves maternal and neonatal outcomes—The Steady Sugar trial</article-title><alt-title alt-title-type="left-running-head">Elkind‐Hirsch et al.</alt-title></title-group><contrib-group><contrib id="dom70254-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Elkind‐Hirsch</surname><given-names initials="K">Karen</given-names></name><degrees>PhD</degrees><xref rid="dom70254-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="dom70254-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>karen.elkind-hirsch@dexcom.com</email></address></contrib><contrib id="dom70254-cr-0002" contrib-type="author"><name name-style="western"><surname>Armatta</surname><given-names initials="M">Missy</given-names></name><degrees>RDN</degrees><xref rid="dom70254-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="dom70254-cr-0003" contrib-type="author"><name name-style="western"><surname>Griffen</surname><given-names initials="C">Corbin</given-names></name><degrees>PhD</degrees><xref rid="dom70254-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="dom70254-cr-0004" contrib-type="author"><name name-style="western"><surname>Welsh</surname><given-names initials="JB">John B.</given-names></name><degrees>PhD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9243-5228</contrib-id><xref rid="dom70254-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="dom70254-cr-0005" contrib-type="author"><name name-style="western"><surname>Veillon</surname><given-names initials="E">Edward</given-names></name><degrees>MD</degrees><xref rid="dom70254-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="dom70254-cr-0006" contrib-type="author"><name name-style="western"><surname>Guedry</surname><given-names initials="S">Stacey</given-names></name><degrees>MA</degrees><xref rid="dom70254-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="dom70254-cr-0007" contrib-type="author"><name name-style="western"><surname>Ballard</surname><given-names initials="J">Jill</given-names></name><degrees>RDN</degrees><xref rid="dom70254-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="dom70254-cr-0008" contrib-type="author"><name name-style="western"><surname>Crawford</surname><given-names initials="MA">Margaret A.</given-names></name><degrees>PhD</degrees><xref rid="dom70254-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="dom70254-cr-0009" contrib-type="author"><name name-style="western"><surname>Monroy</surname><given-names initials="A">Angelo</given-names></name><degrees>BA</degrees><xref rid="dom70254-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="dom70254-cr-0010" contrib-type="author"><name name-style="western"><surname>Singh</surname><given-names initials="H">Harsimran</given-names></name><degrees>PhD</degrees><xref rid="dom70254-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="dom70254-cr-0011" contrib-type="author"><name name-style="western"><surname>Cappon</surname><given-names initials="G">Giacomo</given-names></name><degrees>PhD</degrees><xref rid="dom70254-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib></contrib-group><aff id="dom70254-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Clinical Affairs</named-content>
+<institution>Dexcom, Inc.</institution>
+<city>San Diego</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="dom70254-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Woman's Diabetes Clinic</named-content>
+<institution>Woman's Hospital</institution>
+<city>Baton Rouge</city>
+<named-content content-type="country-part">Louisiana</named-content>
+<country country="US">USA</country>
+</aff><aff id="dom70254-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Maternal‐Fetal Department</named-content>
+<institution>Woman's Hospital</institution>
+<city>Baton Rouge</city>
+<named-content content-type="country-part">Louisiana</named-content>
+<country country="US">USA</country>
+</aff><aff id="dom70254-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Behavioral Science</named-content>
+<institution>Dexcom, Inc.</institution>
+<city>San Diego</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="dom70254-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Information Engineering</named-content>
+<institution>University of Padova</institution>
+<city>Padova</city>
+<country country="IT">Italy</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Karen Elkind‐Hirsch, Clinical Affairs, Dexcom Inc., San Diego, CA. USA.<break/>
+Email: <email>karen.elkind-hirsch@dexcom.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>11</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>1</month><year>2026</year></pub-date><volume>28</volume><issue seq="650">1</issue><issue-id pub-id-type="pmc-issue-id">501736</issue-id><issue-id pub-id-type="doi">10.1111/dom.v28.1</issue-id><fpage>691</fpage><lpage>700</lpage><history><date date-type="rev-recd"><day>20</day><month>10</month><year>2025</year></date><date date-type="received"><day>12</day><month>9</month><year>2025</year></date><date date-type="accepted"><day>22</day><month>10</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>12</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>04</day><month>12</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-19 12:50:09.160"><day>19</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Diabetes, Obesity and Metabolism</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="DOM-28-691.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:DOM-28-691.pdf"/><related-article xmlns:xlink="http://www.w3.org/1999/xlink" related-article-type="correction-forward" xml:lang="en" xlink:title="correction" vol="28" journal-id="Diabetes Obes Metab" journal-id-type="nlm-ta" ext-link-type="pmc" xlink:href="PMC13652175"><article-title>Correction to “Continuous glucose monitoring in early gestational diabetes improves maternal and neonatal outcomes—The Steady Sugar trial”</article-title><volume>28</volume><issue seq="980">4</issue><date><day>2</day><month>2</month><year>2026</year></date><fpage>3453</fpage><lpage>3453</lpage><source>Diabetes, Obesity &amp; Metabolism</source><pub-id pub-id-type="doi">10.1111/dom.70544</pub-id><pub-id pub-id-type="pmcid">PMC13652175</pub-id><pub-id pub-id-type="pmid">41623212</pub-id></related-article><abstract><title>Abstract</title><sec id="dom70254-sec-0001"><title>Aims</title><p>Early detection and management of gestational diabetes mellitus (GDM) benefits both mother and infants. We aimed to compare continuous glucose monitoring (CGM) to routine self‐monitoring of blood glucose (SMBG) in a randomised controlled trial on glycaemic management and pregnancy outcomes in women with GDM diagnosed in gestational Weeks 8–26.</p></sec><sec id="dom70254-sec-0002"><title>Materials and Methods</title><p>From October 2021 to December 2023, 128 women with GDM were enrolled and 120 completed the trial after 2:1 randomisation to either the intervention (Dexcom G6 CGM, <italic toggle="no">n</italic> = 80) or the control group (SMBG 4×/day and monthly blinded CGM [Dexcom G6 Pro], <italic toggle="no">n</italic> = 40). Both groups received lifestyle and medication advice based on the CGM interpretation, clinical follow‐up and glucose monitoring until delivery. CGM metrics were evaluated with the automated glucose data analysis (AGATA) toolbox (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/gcappon/agata" ext-link-type="uri">https://github.com/gcappon/agata</ext-link>) and maternal and neonatal outcomes were collected from medical records. Participants completed the CGM Satisfaction survey prior to delivery.</p></sec><sec id="dom70254-sec-0003"><title>Results</title><p>While no significant differences between groups in time spent in the glucose target range (TIR) 63–140 mg/dL (primary outcome) were found (<italic toggle="no">p</italic> = 0.37), the intervention group experienced significantly lower unscheduled caesarean section rates (20.0% vs. 44.4%, <italic toggle="no">p</italic> = 0.046, <italic toggle="no">V</italic> = 0.19) and preterm deliveries (6.8% vs. 18.4%, <italic toggle="no">p</italic> = 0.041, <italic toggle="no">V</italic> = 0.19). Neonates experienced lower large‐for‐gestational‐age rates (5.0% vs. 18.4%, <italic toggle="no">p</italic> = 0.019, <italic toggle="no">V</italic> = 0.22) and neonatal intensive care unit admissions (22.5% vs. 44.7%, <italic toggle="no">p</italic> = 0.013, <italic toggle="no">V</italic> = 0.23) compared to the control group. Participants in the intervention group reported high CGM satisfaction and endorsed the behavioural and psychosocial benefits.</p></sec><sec id="dom70254-sec-0004"><title>Conclusions</title><p>For women with early GDM, despite no improvement in TIR, CGM improved maternal and neonatal outcomes versus SMBG. The effect may be mediated by improved awareness of glycaemic excursions and by facilitation of treatment regimen adjustments.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="dom70254-kwd-0001">continuous glucose monitoring (CGM)</kwd><kwd id="dom70254-kwd-0002">gestational diabetes</kwd><kwd id="dom70254-kwd-0003">patient reported outcomes</kwd><kwd id="dom70254-kwd-0004">randomised trial</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Dexcom</institution><institution-id institution-id-type="doi">10.13039/100015769</institution-id></institution-wrap>
+</funding-source><award-id>IIS‐2021‐056_6X</award-id></award-group></funding-group><counts><fig-count count="1"/><table-count count="3"/><page-count count="10"/><word-count count="6400"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.6 mode:remove_FC converted:03.12.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="dom70254-cit-9001">
+<string-name name-style="western">
+<surname>Elkind‐Hirsch</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Armatta</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffen</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Continuous glucose monitoring in early gestational diabetes improves maternal and neonatal outcomes—The Steady Sugar trial</article-title>. <source>Diabetes Obes Metab</source>. <year>2026</year>;<volume>28</volume>(<issue>1</issue>):<fpage>691</fpage>‐<lpage>700</lpage>. doi:<pub-id pub-id-type="doi">10.1111/dom.70254</pub-id>
+<pub-id pub-id-type="pmid">41178671</pub-id>
+<pub-id pub-id-type="pmcid">PMC12673445</pub-id></mixed-citation>
+</p><fn-group id="dom70254-ntgp-0001"><fn id="dom70254-note-0001"><p>This work was presented in part at the American Diabetes Association 85th Scientific Sessions, Chicago, IL, 20–23 June 2025.</p></fn></fn-group></notes></front><body id="dom70254-body-0001"><sec id="dom70254-sec-0005"><label>1</label><title>INTRODUCTION</title><p>Gestational diabetes mellitus (GDM) is defined as carbohydrate intolerance resulting in hyperglycaemia, with onset or first recognition during pregnancy, and is associated with significant complications in both mothers and infants.<xref rid="dom70254-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Women with GDM have an increased risk of numerous complications of pregnancy, including an increased risk of developing preeclampsia, shoulder dystocia and the necessity of undergoing a caesarean delivery, as well as developing chronic diabetes mellitus (DM) and cardiovascular disease in subsequent years.<xref rid="dom70254-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="dom70254-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> The neonatal outcomes attributed to maternal hyperglycaemia can be even more severe, including macrosomia, neonatal intensive care unit (NICU) stays, delayed foetal lung maturity, birth trauma, hypoglycaemia, hyperbilirubinemia and stillbirth.<xref rid="dom70254-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="dom70254-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> The risk of complications in women with GDM increases proportionally with the worsening of glucose levels. Glucose monitoring and therapy are indispensable to prevent these complications as even small increases in maternal glucose are related to poorer clinical outcomes. Two noteworthy prospective randomised controlled trials (RCTs) have confirmed that detection and management of GDM carry benefits for both mother and baby in terms of immediate pregnancy outcomes.<xref rid="dom70254-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="dom70254-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+</p><p>Glucose monitoring targets in pregnancy need to be tight<xref rid="dom70254-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="dom70254-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> with low thresholds for commencing pharmacotherapy or increasing insulin dosage. As such, frequent glucose monitoring is essential. Self‐monitoring of blood glucose (SMBG) is the most‐used method and standard of care to monitor glucose levels during pregnancy. However, the task is often neglected, and does not detect all glycaemic fluctuations, particularly those occurring overnight. Missing glucose data may contribute to suboptimal treatment decisions and outcomes.</p><p>The utilisation of continuous glucose monitoring (CGM) during pregnancy is preferred because it provides a detailed profile of fluctuations in glucose values for optimal glucose regulation and permits a better understanding of how glucose variability may influence acute and long‐term complications of diabetes. CGM offers a potential source of data required to improve the detection and management of glucose levels in pregnant women with diabetes. Recent attention has therefore focused on evaluating the role of CGM in pregnancy with studies providing normative data in pregnancies complicated by diabetes.<xref rid="dom70254-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="dom70254-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="dom70254-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> However, the effectiveness of CGM on improving pregnancy outcomes complicated by GDM is still understudied, with a limited number of currently published studies.<xref rid="dom70254-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="dom70254-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="dom70254-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="dom70254-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="dom70254-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="dom70254-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="dom70254-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="dom70254-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Therefore, this study aimed to investigate whether CGM improved glycaemic management, and maternal and foetal outcomes compared with SMBG‐blinded CGM use in women diagnosed with GDM.</p></sec><sec sec-type="materials-and-methods" id="dom70254-sec-0006"><label>2</label><title>MATERIALS AND METHODS</title><sec id="dom70254-sec-0007"><label>2.1</label><title>Study design and participants</title><p>The ‘Steady Sugar’ trial was a randomised single‐centre controlled trial assessing real‐time CGM (Intervention) versus SMBG‐blinded CGM use (Control) conducted at the Woman's Hospital in Baton Rouge, LA, USA. The study was registered at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://clinicaltrials.gov" ext-link-type="uri">ClinicalTrials.gov</ext-link> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:clinical-trial" xlink:href="NCT04948112">NCT04948112</ext-link>). One hundred twenty‐eight women with GDM diagnosed in gestational weeks &gt;8 and &lt;26 were enrolled and 120 completed the trial. Participants were diagnosed before 26 weeks of gestation using either a 2‐ or 3‐h oral glucose tolerance test (OGTT) following the American Diabetes Association (ADA) guidelines.<xref rid="dom70254-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p><p>After diagnosis, participants were educated on diet, exercise and how to use SMBG following standard of care guidelines.<xref rid="dom70254-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Participants were recruited from the Diabetes Clinic of Woman's Hospital, who had been referred by obstetric practices. The Woman's Hospital Institutional Review Board (WHIRB) approved both the protocol and the informed consent form.</p><p>Key inclusion criteria included female gender and &gt;8 to &lt;26 weeks gestation with a singleton pregnancy. Exclusion criteria included: (i) prior diagnosis of DM; (ii) presence of infection, significant systemic disease or other severe metabolic, endocrine or medical co‐morbidities; (iii) history of bariatric surgery or other surgeries that induce malabsorption; (iv) long‐term use (&gt;2 weeks) of systemic steroids prior to enrollment; (v) multiple pregnancy; (vi) prior use of insulin before diagnosis of GDM; (vii) foetal growth restriction due to placental dysfunction at study entry; (viii) history of major depressive or other severe psychiatric disorders or inpatient psychiatric treatment up to 1 year before enrollment and (ix) inability or refusal to comply with the protocol or currently participating or having participated in a clinical trial in the previous 3 months.</p></sec><sec id="dom70254-sec-0008"><label>2.2</label><title>Procedures</title><p>At baseline, maternal age, parity, history of GDM, family history, ethnicity, preconception diseases and obstetric history were recorded, along with height and weight. Participants received medical nutrition advice (isocaloric diet containing 40%–50% carbohydrate, 20% protein and 30%–35% fat) and physical activity recommendations (30 min/day). They were taught SMBG using glucose metres and were advised on capillary blood glucose measurement (fasting as well as 1 h after starting each meal).</p><p>At study entry, each participant was randomly allocated from a computer‐generated sequence to either the intervention (<italic toggle="yes">n</italic> = 87) or control (<italic toggle="yes">n</italic> = 41) group in a 2:1 ratio using a permuted block design (random block sizes of 3). Participants were randomised in a 2:1 ratio (CGM:SMBG), as we believed this would facilitate participant recruitment. The intervention group received antenatal care plus CGM (Dexcom G6; Dexcom, Inc., San Diego, CA) with recommended SMBG (2×/day), while the control group received antenatal care plus standard SMBG (4×/day) and blinded (10 days/month) CGM (Dexcom G6 Pro; Dexcom, Inc., San Diego, CA). The intervention group was allowed to view their CGM glucose concentration in real time or retrospectively via their smart phone and were encouraged to react appropriately. Glucose concentrations via CGM were not visible to participants in the control group either in real time or retrospectively (blinded CGM). The control group CGM was blinded via the CGM being set up via a receiver, which was then not provided to the participant. CGM and SMBG data were reviewed periodically (approximately every 10 days in the intervention group and at each study visit in the control group) and treatment plans were adjusted accordingly.</p><p>Follow‐up visits occurred monthly and included glucose data review, medication adjustments (if necessary), body weight measurement and routine ultrasounds (foetal biometry and umbilical artery Doppler, evaluated by medical staff). The maternal–foetal medicine clinicians managed all participants in the trial using glycaemic metrics derived from uncomplicated pregnancies targeting fasting glucose levels ≤90 mg/dL and 1 h postprandial ≤120 mg/dL to replicate the physiological glucose profile<xref rid="dom70254-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> as closely as possible.</p><p>Participants in the intervention group completed the CGM satisfaction scale (CGM‐SAT)<xref rid="dom70254-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="dom70254-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> at the end of trial participation prior to delivery, a validated 44‐item questionnaire designed to measure the impact of using CGM on diabetes management and satisfaction with the emotional, behavioural and cognitive effects of CGM use over the past 6 months. Participants rated their experience with CGM on a scale of 1–5, with higher scores indicating a more favourable impact of and satisfaction with CGM use.</p><p>Maternal and neonatal outcomes were collected from medical records, including pregnancy outcomes and laboratory data. Gestational age at the time of sampling for OGTT and the time of delivery were calculated from the last menstrual period (LMP). Gestational age was changed to the date calculated from the earliest available ultrasound if different by &gt;7 or 14 days in the first or second trimester, respectively, or if the LMP was unknown. Delivery mode was categorised as either repeat caesarean section (C‐section), failed induction with C‐section (primary C‐section) or vaginal delivery. No participants attempted vaginal delivery after a previous C‐section. Neonatal outcomes recorded included size for gestational age (defined by the 90th (LGA) and 10th (Small for gestational age [SGA]) percentiles for our population, respectively), hypoglycaemia (&lt;47 mg/dL), NICU admission and Apgar scores at 1 and 5 min.</p></sec><sec id="dom70254-sec-0009"><label>2.3</label><title>Outcomes</title><p>The primary objective of this study was to evaluate maternal glycaemic management in participants with GDM measured by CGM. Data were analysed using the automated glucose data analysis (AGATA) toolbox,<xref rid="dom70254-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> which computed customised glucose management metrics following the definitions recommended by an international consensus on CGM‐derived metrics for clinical trials involving pregnant women.<xref rid="dom70254-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> CGM metrics were calculated for the entire monitoring period, as well as for the daytime (06:00 AM to 23:59 PM) and nocturnal (00:00 to 05:59 AM) periods and were analysed across all data recorded during pregnancy. Our primary outcome was the percentage of time in the CGM glucose target range (TIR), defined as 63–140 mg/dL from enrollment to admission for delivery. Other CGM metrics can be seen in Tables <xref rid="dom70254-tbl-0002" ref-type="table">2</xref> and <xref rid="dom70254-supitem-0001" ref-type="supplementary-material">S1</xref>.</p><p>Perinatal and neonatal outcomes of interest included mode of delivery, preeclampsia, diabetes therapy (metformin, insulin with or without metformin) at the time of delivery, birth weight (g), gestational age at delivery, Apgar score, LGA rate, birth weight centile,<xref rid="dom70254-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> neonatal hypoglycaemia and NICU admission. Participant‐reported outcomes—the CGM‐SAT Benefits Subscale<xref rid="dom70254-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> total and individual item scores, were evaluated for the intervention group participants.</p></sec><sec id="dom70254-sec-0010"><label>2.4</label><title>Statistical analysis</title><p>Statistical analyses were performed using SPSS version 29.0.1. Personnel who performed the statistical analyses were not blinded to participant grouping. Data were analysed according to randomisation assignments. For CGM metrics, the Lilliefors test evaluated normality. For continuous metrics in primary CGM endpoints, a two‐sample <italic toggle="yes">t</italic> test was used if both samples were Gaussian; otherwise, the Mann–Whitney <italic toggle="yes">U</italic>‐test was applied. CGM endpoints are reported as means (95% confidence intervals (CI)) or means ± standard deviation (SD). To achieve 80% power at a two‐sided 5% significance level, we determined a sample size of 106 participants was required to detect a significant between‐group difference of at least 5% points in TIR, the primary outcome. To account for 20% attrition, the enrollment goal was 128 participants. For categorical metrics in secondary CGM endpoints (reported as percentages), the Fisher exact test determined group associations and the metric under study. Spearman correlation analysis was used to further explore the relationships between CGM metrics and pregnancy outcomes, such as gestational age at birth, birth weight and birth weight centile.</p><p>For maternal and neonatal outcomes, continuous variables were tested for normality using the Kolmogorov–Smirnov test and transformed if necessary. Continuous parameters are presented as means ± SD, and categorical data as counts and percentages. Descriptive statistics were used to summarise demographic data. The <italic toggle="yes">χ</italic>
+<sup>2</sup> test was used for comparisons of categorical variables, and one‐way analysis of variance was used for differences in mean continuous parameters between study groups. For all analyses, statistical significance was defined as <italic toggle="yes">p</italic> &lt; 0.05. Where statistical significance was detected, appropriate effect sizes are reported (i.e., Cohen's <italic toggle="yes">d</italic> for continuous CGM endpoints, eta squared (<italic toggle="yes">η</italic>
+<sup>2</sup>) for continuous maternal and neonatal outcomes, and Cramer's <italic toggle="yes">V</italic> for categorical variables). Standard interpretations of Cohen's <italic toggle="yes">d</italic> are: small effect, 0.20; medium effect, 0.50; large effect, 0.80; for <italic toggle="yes">η</italic>
+<sup>2</sup> are: small effect, 0.01; medium effect, 0.06; large effect, 0.14; and for Cramer's <italic toggle="yes">V</italic> are: small effect, 0.10; medium effect, 0.30; large effect, 0.50. CGM‐SAT Benefits Subscale total and item scores are presented as means ± SD.</p></sec></sec><sec sec-type="results" id="dom70254-sec-0011"><label>3</label><title>RESULTS</title><sec id="dom70254-sec-0012"><label>3.1</label><title>Participants</title><p>Between October 2021 and December 2023, a total of 128 women with GDM diagnosed &lt;26 weeks' gestation were enrolled in the study with the last participant completing the study in May 2024. Eight participants withdrew from the study: one in the control group (noncompliance) and seven in the intervention group (four noncompliant, two insurance changes and one adhesive skin reaction). Eighty intervention and 40 control participants had sufficient CGM data for analysis (Figure <xref rid="dom70254-fig-0001" ref-type="fig">1</xref>). Maternal baseline characteristics are shown in Table <xref rid="dom70254-tbl-0001" ref-type="table">1</xref>. Apart from a higher family history of diabetes in the control group (<italic toggle="yes">p</italic> = 0.03, <italic toggle="yes">V</italic> = 0.21), no significant baseline differences were found between groups. Family history of diabetes had no significant effect on outcome measures (<italic toggle="yes">p</italic> ≥ 0.19). Two participants (both in the control group) were not included in the analysis of delivery and pregnancy outcomes due to stillbirth (<italic toggle="yes">n</italic> = 1) and delivery occurring at an alternative hospital and inability to obtain delivery records (<italic toggle="yes">n</italic> = 1).</p><fig position="float" fig-type="FIGURE" id="dom70254-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Flow of participants in the trial. A total of 128 women with gestational diabetes mellitus diagnosed &lt;26 weeks enrolled in the study with 120 completers and 8 participants withdrawn from the study (1 in the control group [noncompliance] and 7 in the intervention group) (4 noncompliant, 2 insurance changes and 1 adhesive skin reaction). CGM, continuous glucose monitoring; RT‐CGM, realtime continuous glucose monitoring; SMBG, self‐monitoring of blood glucose.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="DOM-28-691-g001.jpg"/></fig><table-wrap position="float" id="dom70254-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline characteristics.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Parameter</th><th align="left" valign="bottom" rowspan="1" colspan="1">Intervention (<italic toggle="yes">n</italic> = 80)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Control (<italic toggle="yes">n</italic> = 40)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> Value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age, years (mean ± SD)</td><td align="left" valign="top" rowspan="1" colspan="1">33.1 ± 5.4</td><td align="left" valign="top" rowspan="1" colspan="1">31 ± 5.9</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.50</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Race/ethnicity, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">White</td><td align="left" valign="top" rowspan="1" colspan="1">53 (66.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">22 (55.0%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.49</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Black/African American</td><td align="left" valign="top" rowspan="1" colspan="1">24 (30.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">16 (40.0%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Other (Hispanic, Asian and Middle Eastern)</td><td align="left" valign="top" rowspan="1" colspan="1">3 (4.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">2 (5.0%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pre‐pregnancy BMI (kg/m<sup>2</sup>) (mean ± SD)</td><td align="left" valign="top" rowspan="1" colspan="1">36.0 ± 8.9</td><td align="left" valign="top" rowspan="1" colspan="1">39.0 ± 6.9</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BMI at study start (kg/m<sup>2</sup>) (early second trimester) (mean ± SD)</td><td align="left" valign="top" rowspan="1" colspan="1">37.5 ± 8.6</td><td align="left" valign="top" rowspan="1" colspan="1">41.0 ± 6.6</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.07</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Week of pregnancy for GDM diagnosis (mean ± SD)</td><td align="left" valign="top" rowspan="1" colspan="1">19.6 ± 4.6</td><td align="left" valign="top" rowspan="1" colspan="1">19.2 ± 4.5</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.80</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypertension history, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">37 (46.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">17 (43.0%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.85</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Family history of diabetes, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">59 (75.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">37 (92.5%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">
+<bold>0.03</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primiparous, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">25 (31.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">9 (22.5%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Nulliparous, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">55 (69.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">31 (77.5%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.42</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Previous diagnosis of GDM, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">38 (69.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">20 (64.5%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.55</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Baseline pharmacological treatment</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diet, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">40 (50.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">23 (57.5%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.27</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diet and metformin, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">23 (29.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (17.5%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diet and insulin, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">13 (16.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (12.5%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diet, metformin and insulin, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">4 (5.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (12.5%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot id="dom70254-ntgp-0002"><fn id="dom70254-note-0002"><p>
+<italic toggle="yes">Note</italic>: Results are given as means ± SD or categorical data as counts and percentages. Bold = statistically significant (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn><fn id="dom70254-note-0003"><p>Abbreviation: GDM, gestational diabetes mellitus; SD, standard deviation.</p></fn></table-wrap-foot></table-wrap></sec><sec id="dom70254-sec-0013"><label>3.2</label><title>
+<styled-content style="fixed-case" toggle="no">CGM</styled-content> metrics</title><p>The proportion of CGM values in various glucose concentration ranges and the proportion of participants meeting TIR‐, time below range (TBR)‐ and time above range (TAR)‐based goals are given in Tables <xref rid="dom70254-tbl-0002" ref-type="table">2</xref> and <xref rid="dom70254-supitem-0001" ref-type="supplementary-material">S1</xref>. No statistically significant differences occurred between groups for most CGM outcomes, including TIR (<italic toggle="yes">p</italic> = 0.37), with the proportion of participants achieving ≥70% TIR showing non‐significant (<italic toggle="yes">p</italic> = 0.08) trends favouring the intervention group. However, a significantly higher proportion of participants in the intervention group achieved &lt;25% TAR (95.0% vs. 82.5%, <italic toggle="yes">p</italic> = 0.04, <italic toggle="yes">V</italic> = 0.20). The proportion of subjects with &lt;4% TBR (night) was also significantly higher in the intervention group (100% vs. 92.5%, <italic toggle="yes">p</italic> = 0.035, <italic toggle="yes">V</italic> = 0.19). More hyperglycaemic episodes per week were able to be detected in the intervention group compared to the control group (13.30 [95% CI 8.60–18.90] vs. 10.45 [4.94–12.38], <italic toggle="yes">p</italic> = 0.03, <italic toggle="yes">d</italic> = 0.15), particularly in the daytime period (<italic toggle="yes">p</italic> = 0.028, <italic toggle="yes">d</italic> = 0.43), throughout pregnancy. No significant differences were found in hypoglycaemic events per week or in glucose variability measures (coefficient of variation [CV], SD) across the entire pregnancy (<italic toggle="yes">p</italic> &gt; 0.05 for all comparisons).</p><table-wrap position="float" id="dom70254-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Continuous glucose monitoring (CGM) outcomes.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Parameter</th><th align="left" valign="bottom" rowspan="1" colspan="1">Intervention (<italic toggle="yes">n</italic> = 80)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Control (<italic toggle="yes">n</italic> = 40)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> Value</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Time in range</p>
+<p>(TIR, 63–140 mg/dL) (%)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">88.6 [82.5–94.3]</td><td align="left" valign="top" rowspan="1" colspan="1">87.4 [79.1–93.9]</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.37</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Time in tight range</p>
+<p>(TITR, 63–120 mg/dL) (%)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">71.5 [63.1–81.4]</td><td align="left" valign="top" rowspan="1" colspan="1">70.2 [58.6–77.3]</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.31</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Time above range</p>
+<p>(TAR, &gt;140 mg/dL) (%)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">10.4 [5.3–17.1]</td><td align="left" valign="top" rowspan="1" colspan="1">11.0 [5.2–20.6]</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.52</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Time below range</p>
+<p>(TBR, &lt;63 mg/dL) (%)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">0.6 [0.3–0.9]</td><td align="left" valign="top" rowspan="1" colspan="1">0.7 [0.2–1.3]</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.85</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hyperglycaemic events per week</td><td align="left" valign="top" rowspan="1" colspan="1">13.3 [8.6–18.9]</td><td align="left" valign="top" rowspan="1" colspan="1">10.5 [4.9–12.4]</td><td align="char" char="." valign="top" rowspan="1" colspan="1">
+<bold>0.03</bold>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoglycaemic events per week</td><td align="left" valign="top" rowspan="1" colspan="1">1.3 [0.6–2.0]</td><td align="left" valign="top" rowspan="1" colspan="1">0.9 [0.3–2.2]</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.22</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mean glucose (mg/dL)</td><td align="left" valign="top" rowspan="1" colspan="1">109.1 [103.9–116.2]</td><td align="left" valign="top" rowspan="1" colspan="1">112.9 [105.3–119.4]</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.25</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Coefficient of variation (CV) (%)</td><td align="left" valign="top" rowspan="1" colspan="1">21.5 ± 4.4</td><td align="left" valign="top" rowspan="1" colspan="1">21.2 ± 4.1</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.73</td></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">Proportion of participants with</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">≥70% TIR (%)</td><td align="left" valign="top" rowspan="1" colspan="1">95.0</td><td align="left" valign="top" rowspan="1" colspan="1">85.0</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.08</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&lt;4% TBR (%)</td><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="left" valign="top" rowspan="1" colspan="1">97.5</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.33</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">&lt;25% TAR (%)</td><td align="left" valign="top" rowspan="1" colspan="1">95.0</td><td align="left" valign="top" rowspan="1" colspan="1">82.5</td><td align="char" char="." valign="top" rowspan="1" colspan="1">
+<bold>0.04</bold>
+</td></tr></tbody></table><table-wrap-foot id="dom70254-ntgp-0003"><fn id="dom70254-note-0004"><p>
+<italic toggle="yes">Note</italic>: Results are given over the entire CGM monitoring period as mean [95% confidence intervals], mean ± SD or categorical data as percentages. Bold = statistically significant (<italic toggle="yes">p</italic> &lt; 0.05). A hypoglycaemic event was defined as &gt;15 consecutive minutes of sensor glucose &lt;63 mg/dL and a hyperglycaemic event was defined as &gt;15 consecutive minutes of sensor glucose &gt;140 mg/dL.</p></fn><fn id="dom70254-note-0005"><p>Abbreviations: SD, standard deviation; TAR, time above range; TBR, time below range; TIR, target range; TITR, time in tight range.</p></fn></table-wrap-foot></table-wrap></sec><sec id="dom70254-sec-0014"><label>3.3</label><title>Delivery features and pregnancy outcomes</title><p>Maternal delivery features and neonatal outcomes are summarised in Table <xref rid="dom70254-tbl-0003" ref-type="table">3</xref>. Intervention group participants were less likely to have a failed induction leading to a C‐section than the control group, where the C‐section was a planned repeat delivery (20.0% vs. 44.4%, <italic toggle="yes">p</italic> = 0.046, <italic toggle="yes">V</italic> = 0.19). Gestational age at delivery was significantly higher in the intervention group (38 ± 1 weeks vs. 37 ± 2 weeks, <italic toggle="yes">p</italic> = 0.015, <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.05), with a lower preterm delivery rate (6.8% vs. 18.4%, <italic toggle="yes">p</italic> = 0.041, <italic toggle="yes">V</italic> = 0.22). The intervention group had a lower incidence of LGA infants (5.0% vs. 18.4%, <italic toggle="yes">p</italic> = 0.019, <italic toggle="yes">V</italic> = 0.22) and fewer NICU admissions (22.5% vs. 44.7%, <italic toggle="yes">p</italic> = 0.013, <italic toggle="yes">V</italic> = 0.23).</p><table-wrap position="float" id="dom70254-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Maternal and neonatal outcomes.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Parameter</th><th align="left" valign="bottom" rowspan="1" colspan="1">Intervention (<italic toggle="yes">n</italic> = 80)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Control (<italic toggle="yes">n</italic> = 38)</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> Value</th></tr></thead><tbody valign="top"><tr><td colspan="4" align="left" valign="top" rowspan="1">Mode of delivery</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Vaginal, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">34 (66.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">20 (55.0%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.33</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">C‐section, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">46 (30.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">18 (40.0%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">C‐section type‐scheduled, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">37 (80.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">10 (55.6%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Failed induction, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">9 (20.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">8 (44.4%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">
+<bold>0.046</bold>
+</td></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">Pregnancy disorders</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Preeclampsia, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">9 (11.2%)</td><td align="left" valign="top" rowspan="1" colspan="1">4 (10.5%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.91</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Shoulder dystocia, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (8.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">3 (7.9%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.88</td></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">Pharmacological treatment at time of delivery</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diet, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">16 (20.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">8 (21.0%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.93</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diet and metformin, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">12 (15.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">6 (15.8%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diet and insulin, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">30 (37.5%)</td><td align="left" valign="top" rowspan="1" colspan="1">12 (31.6%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diet, metformin and insulin, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">22 (27.5%)</td><td align="left" valign="top" rowspan="1" colspan="1">12 (36%)</td><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td colspan="4" align="left" valign="top" rowspan="1">Neonatal outcomes</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Infant female sex, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">45 (56.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">25 (66.0%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.42</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Gestational age at birth, weeks (mean ± SD)</td><td align="left" valign="top" rowspan="1" colspan="1">38 ± 1</td><td align="left" valign="top" rowspan="1" colspan="1">37 ± 2</td><td align="char" char="." valign="top" rowspan="1" colspan="1">
+<bold>0.015</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Birth weight (g) (mean ± SD)</td><td align="left" valign="top" rowspan="1" colspan="1">3173 ± 468</td><td align="left" valign="top" rowspan="1" colspan="1">3216 ± 527</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.49</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">LGA &gt;90 percentile, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">4 (5.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (18.4%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">
+<bold>0.019</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Apgar at 1 min (mean ± SD)</td><td align="left" valign="top" rowspan="1" colspan="1">7.71 ± 1.4</td><td align="left" valign="top" rowspan="1" colspan="1">7.5 ± 1.6</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.17</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Apgar at 5 min (mean ± SD)</td><td align="left" valign="top" rowspan="1" colspan="1">8.8 ± 0.4</td><td align="left" valign="top" rowspan="1" colspan="1">8.74 ± 0.45</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.14</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Neonatal hypoglycaemia, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">36 (46.0%)</td><td align="left" valign="top" rowspan="1" colspan="1">23 (65.0%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.062</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Preterm delivery (&lt;37 weeks), <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">5 (6.8%)</td><td align="left" valign="top" rowspan="1" colspan="1">7 (18.4%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">
+<bold>0.041</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">NICU hospital stay, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">18 (22.5%)</td><td align="left" valign="top" rowspan="1" colspan="1">17 (44.7%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">
+<bold>0.013</bold>
+</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Hyperbilirubinemia, <italic toggle="yes">n</italic> (%)</td><td align="left" valign="top" rowspan="1" colspan="1">9 (11.3%)</td><td align="left" valign="top" rowspan="1" colspan="1">3 (7.9%)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">0.57</td></tr></tbody></table><table-wrap-foot id="dom70254-ntgp-0004"><fn id="dom70254-note-0006"><p>
+<italic toggle="yes">Note</italic>: Results are given as means ± SD or categorical data as counts and percentages. Bold = statistically significant (<italic toggle="yes">p</italic> &lt; 0.05). <italic toggle="yes">n</italic> = 38 in the control group due to <italic toggle="yes">n</italic> = 2 not being included in the analysis as a result of stillbirth (<italic toggle="yes">n</italic> = 1) and delivery occurring at an alternative hospital and inability to obtain delivery records (<italic toggle="yes">n</italic> = 1).</p></fn><fn id="dom70254-note-0007"><p>Abbreviation: C‐section, caesarean section; NICU, neonatal intensive care unit; SD, standard deviation.</p></fn></table-wrap-foot></table-wrap></sec><sec id="dom70254-sec-0015"><label>3.4</label><title>Associations between <styled-content style="fixed-case" toggle="no">CGM</styled-content> metrics and pregnancy outcomes</title><p>In the control group, significant negative correlations were found between glucose variability (as measured by SD and CV) and gestational age at birth (<italic toggle="yes">ρ</italic> = −0.35, <italic toggle="yes">p</italic> = 0.030 for SD; <italic toggle="yes">ρ</italic> = −0.35, <italic toggle="yes">p</italic> = 0.031 for CV). Conversely, SD and CV were positively correlated with birth weight centile (<italic toggle="yes">ρ</italic> = 0.34, <italic toggle="yes">p</italic> = 0.036 for SD; <italic toggle="yes">ρ</italic> = 0.32, <italic toggle="yes">p</italic> = 0.050 for CV). In the intervention group, mean glucose and TAR were negatively correlated with gestational age at birth (<italic toggle="yes">ρ</italic> = −0.25, <italic toggle="yes">p</italic> = 0.027 for mean glucose; <italic toggle="yes">ρ</italic> = −0.23, <italic toggle="yes">p</italic> = 0.043 for TAR).</p><p>When considering the entire cohort, mean glucose (<italic toggle="yes">ρ</italic> = −0.27, <italic toggle="yes">p</italic> = 0.004), SD (<italic toggle="yes">ρ</italic> = −0.23, <italic toggle="yes">p</italic> = 0.012) and TAR (<italic toggle="yes">ρ</italic> = −0.25, <italic toggle="yes">p</italic> = 0.006) were negatively correlated with gestational age at birth, while these metrics also exhibited positive correlations with birth weight centile (<italic toggle="yes">ρ</italic> = 0.24, <italic toggle="yes">p</italic> = 0.009 for both mean glucose and SD; <italic toggle="yes">ρ</italic> = 0.20, <italic toggle="yes">p</italic> = 0.027 for TAR). TIR and time in tight range (TITR) showed positive correlations with gestational age at birth (<italic toggle="yes">ρ</italic> = 0.23, <italic toggle="yes">p</italic> = 0.012 for TIR; <italic toggle="yes">ρ</italic> = 0.24, <italic toggle="yes">p</italic> = 0.009 for TITR) and negative correlations with birth weight centile (<italic toggle="yes">ρ</italic> = −0.21, <italic toggle="yes">p</italic> = 0.020 for TIR; <italic toggle="yes">ρ</italic> = −0.23, <italic toggle="yes">p</italic> = 0.014 for TITR).</p></sec><sec id="dom70254-sec-0016"><label>3.5</label><title>Participant‐reported outcomes</title><p>Participants in the intervention group reported high satisfaction with CGM and strongly endorsed the benefits of CGM (CGM‐SAT Benefit Subscale total score: 4.3 ± 0.8, <italic toggle="yes">n</italic> = 79 with available CGM‐SAT data). The five highest‐scoring items in the CGM‐SAT Benefits Subscale included: <italic toggle="yes">Teaches me how eating affects blood sugar</italic> (4.7 ± 0.5), <italic toggle="yes">Has taught me new things about diabetes that I didn't know before</italic> (4.6 ± 0.6), <italic toggle="yes">Makes it clearer how some everyday habits affect blood sugar levels</italic> (4.6 ± 0.5), <italic toggle="yes">Helps me to be sure about making diabetes decisions</italic> (4.6 ± 0.8) and <italic toggle="yes">Shows patterns in blood sugars that we didn't see before</italic> (4.5 ± 0.6).</p></sec></sec><sec sec-type="conclusions" id="dom70254-sec-0017"><label>4</label><title>CONCLUSIONS</title><p>In this RCT, despite no significant difference in the primary endpoint, TIR, we found that CGM was associated with improvements in certain maternal and neonatal outcomes compared to SMBG.</p><p>We also found that CGM in pregnant women with GDM may be more effective in detecting hyperglycaemia and reducing nocturnal hypoglycaemia. Importantly, women in this study reported high satisfaction with CGM and strongly endorsed the behavioural and psychosocial benefits.</p><p>Consistent with previous work,<xref rid="dom70254-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> we hypothesise that CGM contributed positively to treatment effects due to clinicians having greater visibility of patients' glucose levels to moderate the strategies of their medication by altering dosage and frequency in response to glycaemic values. The information provided by CGM may have empowered the expectant mothers to make behavioural changes and participate in their treatment planning.</p><p>Although non‐significant differences in TIR were observed between the CGM and SMBG groups, the use of CGM in pregnant women with GDM was associated with significant improvements in secondary maternal and neonatal outcomes, suggesting enhanced management of glycaemic parameters beyond what is captured by TIR alone. We also found that CGM users had significantly lower rates of unplanned C‐sections and resulted in neonates having a significantly later gestational age at delivery. Furthermore, in comparing foetal outcomes, there were lower rates of LGA, preterm deliveries and NICU admissions with CGM use. These findings may have significant health‐economic implications.<xref rid="dom70254-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</p><p>Data from this study agrees with the findings of at least four prior studies<xref rid="dom70254-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="dom70254-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="dom70254-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="dom70254-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> but contrasts with a recent report from Switzerland<xref rid="dom70254-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> in which the use of CGM did not improve perinatal outcomes among women with GDM. Key differences between the aforementioned<xref rid="dom70254-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> and the present study which may explain the contradictory findings include the recommended SMBG monitoring in the control groups (6× vs. 4×/day), mean BMI at diagnosis (25.8 vs. 37.0 kg/m<sup>2</sup>), and the notable differences in the prevalence of adverse pregnancy and neonatal outcomes (e.g., overall NICU admission 3% vs. 30%). Furthermore, our findings agree with a recent systematic review aimed at assessing the effectiveness of CGM compared with SMBG in managing glycaemic control in women with GDM.<xref rid="dom70254-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> CGM detected more hyperglycaemic and hypoglycaemic events, particularly nocturnal fluctuations, leading to the conclusion that CGM offers substantial advantages over SMBG for managing GDM by enabling timely treatment adjustments.<xref rid="dom70254-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</p><p>High glycaemic variability is detrimental to pregnancies complicated by diabetes.<xref rid="dom70254-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> Importantly, however, the present study highlights that the magnitude of glucose excursions may be quantified to a greater extent using CGM compared to SMBG alone. Unlike SMBG or intermittent CGM use, continuous monitoring provides a more comprehensive assessment of glycaemic patterns, capturing fluctuations that would otherwise remain undetected. In this study, participants in the intervention group wore CGM continuously from enrollment to delivery, whereas the control group used CGM for only 10 days/month, offering a limited view of glycaemic variability. As anticipated, continuous CGM identified a greater number of hyperglycaemic episodes; however, a higher proportion of women achieved &lt;4% TBR overnight. These findings suggest the important value of continuous CGM in detecting clinically relevant glucose excursions and improving overall glycaemic assessment.</p><p>In agreement with our findings, Yu et al.<xref rid="dom70254-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> observed that CGM shortens the time spent in hypoglycaemia and Chen et al.<xref rid="dom70254-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> established that CGM detected hyper‐ and hypoglycaemic events better than SMBG in women with GDM. In another study,<xref rid="dom70254-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> CGM detected postprandial hyperglycaemia that was underestimated by SMBG. Furthermore, Yu et al.<xref rid="dom70254-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> reported that in a study with 340 women with GDM, CGM resulted in less glucose variability and better glycaemic control with the infants of mothers using CGM having significantly better outcomes compared with SMBG infants. The pregnant women using CGM had significantly lower rates of preeclampsia and C‐sections versus those using SMBG alone.<xref rid="dom70254-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Taken together, the current evidence base advocates for the superior use of CGM over SMBG for glycaemic control in women with GDM.</p><p>Women in this study reported high satisfaction with CGM and strongly endorsed the benefits of using CGM. Individual CGM‐SAT items illustrated the impact of CGM on supporting knowledge about lifestyle glucose management behaviours, including how eating and exercise impact glucose. Participants agreed that CGM helped identify patterns in glucose, supporting both patients and providers in identifying optimal glycaemic management behaviours and approaches which often change throughout pregnancy. Additionally, participants agreed that CGM helped them feel more confident in their diabetes decisions, which indicates CGM's impact on peace of mind in this population who were managing glucose while navigating pregnancy, a high cognitive burden in a time already known to be stressful. Overall, the CGM‐SAT indicated high satisfaction alongside CGM's support of knowledge, confidence and peace of mind in the GDM population. In agreement with our data, Amylidi‐Mohr et al.<xref rid="dom70254-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> also reported high satisfaction with CGM use and a preference over SMBG in women with GDM.</p><p>The present study has several strengths. First, we prospectively randomised participants to treatment. We included many participants with GDM who were connected to a CGM sensor during the second and third trimesters of pregnancy, and the CGM‐derived metrics provided comprehensive profiling of glucose homeostasis. Second, we collected a variety of maternal and neonatal parameters, which enabled us to explore associations of CGM‐derived metrics with common and major adverse maternal and neonatal outcomes, adjusting for a wide range of potential confounders.</p><p>There are also several limitations. First, this study included predominantly Caucasian and African American participants from a single centre, and thus the findings may not be generalisable to other populations or ethnicities, although we applied the ADA criteria for GDM diagnosis, which increases our comparability with other GDM populations. Second, our study only included women with early GDM (without overt diabetes in pregnancy but who had been diagnosed early in pregnancy at less than 26 weeks) and did not have a true control group, as they received advice based on blinded CGM which would not have been part of the standard of care. This may have contributed to the lack of statistical significance in our primary outcome and some individual adverse pregnancy outcomes.</p><p>While TIR did not differ significantly between groups, the study may have been underpowered to detect subtle differences. Given the anecdotally low SMBG adherence observed (SMBG adherence not reported), CGM provided more complete glycaemic data, capturing postprandial spikes and nocturnal hypoglycaemia. Real‐time feedback enabled timely lifestyle and treatment adjustments, which likely contributed to improved secondary maternal and neonatal outcomes. We also did not consistently collect maternal weight gain in pregnancy or glycosolated hemoglobin levels, and we are therefore unable to report on the impact on these pre‐specified variables. Both groups received lifestyle and medication advice based on the CGM data, and this may have led to a lack of statistically significant between‐groups differences in CGM metrics. Finally, the CGM devices were connected to participants after GDM diagnosis, which may have potentially altered their dietary habits or lifestyle factors. Based on the above limitations and as we report on positive secondary outcomes which were not statistically powered a priori, a multicentre and large‐scale prospective clinical trial with a true control group (receiving only standard of care) is needed to further establish the efficacy and utility of CGM for all women with GDM to validate our findings.</p><p>In conclusion, while CGM did not improve the primary outcome TIR greater than SMBG, secondary outcomes from this RCT suggest CGM may improve maternal and neonatal outcomes. The effect may have been mediated by improved awareness of glycaemic excursions with CGM, and by facilitation of treatment regimen adjustments. These data support the use of CGM in all expectant mothers diagnosed with GDM.</p></sec><sec id="dom70254-sec-0018"><title>AUTHOR CONTRIBUTIONS</title><p>KE‐H, MA and EV were involved in the conception, design and conduct of the study. MA, EV, SG and JB were responsible for clinical care and data collection. KE‐H, CG and JBW worked on the analysis and interpretation of the results. GC performed mathematical analyses of the CGM data, critically revised the manuscript and provided technical support. MAC, AM and HS performed all behavioural data analysis and contributed to the methods, results and discussion of this manuscript. KE‐H wrote the first draft of the manuscript, and CG, and JBW edited and reviewed the final version of the text. All the authors approved the final version of the manuscript. KE‐H is the guarantor of this work and, as such, had full access to all the data in the study and takes responsibility for the integrity of the data and the accuracy of the data analysis.</p></sec><sec sec-type="COI-statement" id="dom70254-sec-0020"><title>CONFLICT OF INTEREST STATEMENT</title><p>Funding and CGM supplies were provided by Dexcom. The study was funded by Dexcom as an Investigator Initiated Trial (IIT) during a period when the lead author was acting as an independent investigator. This trial was driven by the investigator's scientific curiosity and aimed to address gaps in existing medical knowledge, rather than pursue commercial objectives. The protocol was developed and the study conducted by Karen Elkind‐Hirsch and Edward Veillon at Woman's Hospital prior to Karen Elkind‐Hirsch's employment at Dexcom. Corbin Griffen, John B. Welsh, Margaret A. Crawford, Angelo Monroy and Harsimran Singh are employees of Dexcom and assisted in the writing and submission of this publication. During the conduct of this study, Karen Elkind‐Hirsch received grant support from Dexcom and Novo Nordisk and served on advisory boards for Eli Lilly and Novo Nordisk. No other potential conflicts of interest relevant to this article were reported.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="dom70254-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1.</bold> CGM outcomes over the daytime (06:00 AM to 23:59 PM) and nighttime (00:00 to 05:59 AM) periods.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="DOM-28-691-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="dom70254-sec-0019"><title>ACKNOWLEDGEMENTS</title><p>The authors thank all of the staff of the Woman's Diabetes Center and Maternal Fetal Medicine Department for their unrelenting efforts in patient care and assistance with this trial. We thank the study participants without whom this investigation and these analyses would not have been possible.</p></ack><sec sec-type="data-availability" id="dom70254-sec-0022"><title>DATA AVAILABILITY STATEMENT</title><p>Some or all datasets generated during and/or analysed during the current study are not publicly available but are available from the corresponding author on reasonable request.</p></sec><ref-list id="dom70254-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="dom70254-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="dom70254-cit-0001">
+<string-name name-style="western">
+<surname>Metzger</surname>
+<given-names>BE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coustan</surname>
+<given-names>DR</given-names>
+</string-name>. <article-title>Summary and recommendations of the Fourth International Workshop‐Conference on Gestational Diabetes Mellitus. The Organizing Committee</article-title>. <source>Diabetes Care</source>. <year>1998</year>;<volume>21</volume>(<issue>suppl 2</issue>):<fpage>B161</fpage>‐<lpage>B167</lpage>.<pub-id pub-id-type="pmid">9704245</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="dom70254-cit-0002">
+<string-name name-style="western">
+<surname>Buchanan</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiang</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Page</surname>
+<given-names>KA</given-names>
+</string-name>. <article-title>Gestational diabetes mellitus: risks and management during and after pregnancy</article-title>. <source>Nat Rev Endocrinol</source>. <year>2012</year>;<volume>8</volume>:<fpage>639</fpage>‐<lpage>649</lpage>. doi:<pub-id pub-id-type="doi">10.1038/nrendo.2012.96</pub-id>
+<pub-id pub-id-type="pmid">22751341</pub-id>
+<pub-id pub-id-type="pmcid">PMC4404707</pub-id></mixed-citation></ref><ref id="dom70254-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="dom70254-cit-0003">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Maternal outcomes and follow‐up after gestational diabetes mellitus</article-title>. <source>Diabet Med</source>. <year>2014</year>;<volume>31</volume>:<fpage>292</fpage>‐<lpage>301</lpage>. doi:<pub-id pub-id-type="doi">10.1111/dme.12382</pub-id>
+<pub-id pub-id-type="pmid">24341443</pub-id>
+<pub-id pub-id-type="pmcid">PMC3944879</pub-id></mixed-citation></ref><ref id="dom70254-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="dom70254-cit-0004">
+<string-name name-style="western">
+<surname>Crowther</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hiller</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moss</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McPhee</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeffries</surname>
+<given-names>WS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>JS</given-names>
+</string-name>. <article-title>Effect of treatment of gestational diabetes mellitus on pregnancy outcomes</article-title>. <source>N Engl J Med</source>. <year>2005</year>;<volume>352</volume>:<fpage>2477</fpage>‐<lpage>2486</lpage>. doi:<pub-id pub-id-type="doi">10.1056/NEJMoa042973</pub-id>
+<pub-id pub-id-type="pmid">15951574</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="dom70254-cit-0005">
+<string-name name-style="western">
+<surname>Landon</surname>
+<given-names>MB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spong</surname>
+<given-names>CY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thom</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>A multicenter, randomized trial of treatment for mild gestational diabetes</article-title>. <source>N Engl J Med</source>. <year>2009</year>;<volume>361</volume>:<fpage>1339</fpage>‐<lpage>1348</lpage>. doi:<pub-id pub-id-type="doi">10.1056/NEJMoa0902430</pub-id>
+<pub-id pub-id-type="pmid">19797280</pub-id>
+<pub-id pub-id-type="pmcid">PMC2804874</pub-id></mixed-citation></ref><ref id="dom70254-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="dom70254-cit-0006">
+<collab collab-type="authors">American Diabetes Association Professional Practice Committee</collab>
+. <article-title>15. Management of diabetes in pregnancy: standards of care in diabetes‐2025</article-title>. <source>Diabetes Care</source>. <year>2025</year>;<volume>48</volume>:<fpage>S306</fpage>‐<lpage>S320</lpage>. doi:<pub-id pub-id-type="doi">10.2337/dc25-S015</pub-id>
+<pub-id pub-id-type="pmid">39651985</pub-id>
+<pub-id pub-id-type="pmcid">PMC11635054</pub-id></mixed-citation></ref><ref id="dom70254-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="dom70254-cit-0007">
+<string-name name-style="western">
+<surname>Metzger</surname>
+<given-names>BE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabbe</surname>
+<given-names>SG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Persson</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>International Association of Diabetes and Pregnancy study groups recommendations on the diagnosis and classification of hyperglycemia in pregnancy</article-title>. <source>Diabetes Care</source>. <year>2010</year>;<volume>33</volume>:<fpage>676</fpage>‐<lpage>682</lpage>. doi:<pub-id pub-id-type="doi">10.2337/dc09-1848</pub-id>
+<pub-id pub-id-type="pmid">20190296</pub-id>
+<pub-id pub-id-type="pmcid">PMC2827530</pub-id></mixed-citation></ref><ref id="dom70254-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="dom70254-cit-0008">
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ding</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Effect of a CGMS and SMBG on maternal and neonatal outcomes in gestational diabetes mellitus: a randomized controlled trial</article-title>. <source>Sci Rep</source>. <year>2016</year>;<volume>6</volume>:<elocation-id>19920</elocation-id>. doi:<pub-id pub-id-type="doi">10.1038/srep19920</pub-id>
+<pub-id pub-id-type="pmid">26814139</pub-id>
+<pub-id pub-id-type="pmcid">PMC4728693</pub-id></mixed-citation></ref><ref id="dom70254-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="dom70254-cit-0009">
+<string-name name-style="western">
+<surname>Voormolen</surname>
+<given-names>DN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>DeVries</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanson</surname>
+<given-names>RME</given-names>
+</string-name>, et al. <article-title>Continuous glucose monitoring during diabetic pregnancy (GlucoMOMS): a multicentre randomized controlled trial</article-title>. <source>Diabetes Obes Metab</source>. <year>2018</year>;<volume>20</volume>:<fpage>1894</fpage>‐<lpage>1902</lpage>. doi:<pub-id pub-id-type="doi">10.1111/dom.13310</pub-id>
+<pub-id pub-id-type="pmid">29603547</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="dom70254-cit-0010">
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lv</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liang</surname>
+<given-names>Z</given-names>
+</string-name>, et al. <article-title>Continuous glucose monitoring effects on maternal glycemic control and pregnancy outcomes in patients with gestational diabetes mellitus: a prospective cohort study</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2014</year>;<volume>99</volume>:<fpage>4674</fpage>‐<lpage>4682</lpage>. doi:<pub-id pub-id-type="doi">10.1210/jc.2013-4332</pub-id>
+<pub-id pub-id-type="pmid">25057872</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="dom70254-cit-0011">
+<string-name name-style="western">
+<surname>Amylidi‐Mohr</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zennaro</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schneider</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raio</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mosimann</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Surbek</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Continuous glucose monitoring in the management of gestational diabetes in Switzerland (DipGluMo): an open‐label, single‐centre, randomised, controlled trial</article-title>. <source>Lancet Diabetes Endocrinol</source>. <year>2025</year>;<volume>13</volume>:<fpage>591</fpage>‐<lpage>599</lpage>. doi:<pub-id pub-id-type="doi">10.1016/S2213-8587(25)00063-4</pub-id>
+<pub-id pub-id-type="pmid">40441173</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="dom70254-cit-0012">
+<string-name name-style="western">
+<surname>Burk</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ross</surname>
+<given-names>GP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hernandez</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colagiuri</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sweeting</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Evidence for improved glucose metrics and perinatal outcomes with continuous glucose monitoring compared to self‐monitoring in diabetes during pregnancy</article-title>. <source>Am J Obstet Gynecol</source>. <year>2025</year>;<volume>233</volume>:<fpage>162</fpage>‐<lpage>175</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ajog.2025.04.010</pub-id>
+<pub-id pub-id-type="pmid">40216177</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="dom70254-cit-0013">
+<string-name name-style="western">
+<surname>Durnwald</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beck</surname>
+<given-names>RW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z</given-names>
+</string-name>, et al. <article-title>Continuous glucose monitoring profiles in pregnancies with and without gestational diabetes mellitus</article-title>. <source>Diabetes Care</source>. <year>2024</year>;<volume>47</volume>:<fpage>1333</fpage>‐<lpage>1341</lpage>. doi:<pub-id pub-id-type="doi">10.2337/dc23-2149</pub-id>
+<pub-id pub-id-type="pmid">38701400</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="dom70254-cit-0014">
+<string-name name-style="western">
+<surname>Valent</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rickert</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pagan</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ward</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunn</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rincon</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Real‐time continuous glucose monitoring in pregnancies with gestational diabetes: a randomized controlled trial</article-title>. <source>Diabetes Care</source>. <year>2025</year>;<volume>48</volume>:<fpage>1581</fpage>‐<lpage>1588</lpage>. doi:<pub-id pub-id-type="doi">10.2337/dc25-0115</pub-id>
+<pub-id pub-id-type="pmid">40730104</pub-id>
+<pub-id pub-id-type="pmcid">PMC12368369</pub-id></mixed-citation></ref><ref id="dom70254-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="dom70254-cit-0015">
+<string-name name-style="western">
+<surname>Kusinski</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atta</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>DL</given-names>
+</string-name>, et al. <article-title>Continuous glucose monitoring metrics and pregnancy outcome in women with gestational diabetes mellitus: a secondary analysis of the DiGest trial</article-title>. <source>Diabetes Care</source>. <year>2025</year>. doi:<pub-id pub-id-type="doi">10.2337/dc25-0452</pub-id>
+<pub-id pub-id-type="pmcid">PMC7618813</pub-id><pub-id pub-id-type="pmid">40828742</pub-id></mixed-citation></ref><ref id="dom70254-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="dom70254-cit-0016">
+<collab collab-type="authors">American Diabetes Association Professional Practice Committee</collab>
+. <article-title>2. Diagnosis and classification of diabetes: standards of care in diabetes‐2025</article-title>. <source>Diabetes Care</source>. <year>2025</year>;<volume>48</volume>:<fpage>S27</fpage>‐<lpage>S49</lpage>. doi:<pub-id pub-id-type="doi">10.2337/dc25-S002</pub-id>
+<pub-id pub-id-type="pmid">39651986</pub-id>
+<pub-id pub-id-type="pmcid">PMC11635041</pub-id></mixed-citation></ref><ref id="dom70254-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="dom70254-cit-0017">
+<collab collab-type="authors">Committee on Practice Bulletins‐Obstetrics</collab>
+. <article-title>ACOG practice bulletin No. 190: gestational diabetes mellitus</article-title>. <source>Obstet Gynecol</source>. <year>2018</year>;<volume>131</volume>:<fpage>e49</fpage>‐<lpage>e64</lpage>. doi:<pub-id pub-id-type="doi">10.1097/AOG.0000000000002501</pub-id>
+<pub-id pub-id-type="pmid">29370047</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="dom70254-cit-0018">
+<string-name name-style="western">
+<surname>Carlson</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beck</surname>
+<given-names>RW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Z</given-names>
+</string-name>, et al. <article-title>Glucose levels measured with continuous glucose monitoring in uncomplicated pregnancies</article-title>. <source>BMJ Open Diabetes Res Care</source>. <year>2024</year>;<volume>12</volume>:<elocation-id>e003989</elocation-id>. doi:<pub-id pub-id-type="doi">10.1136/bmjdrc-2023-003989</pub-id>
+<pub-id pub-id-type="pmcid">PMC11097821</pub-id><pub-id pub-id-type="pmid">38729771</pub-id></mixed-citation></ref><ref id="dom70254-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="dom70254-cit-0019">
+<string-name name-style="western">
+<surname>Couch</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pearson</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malhotra</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Continuous glucose monitoring in the management of congenital hyperinsulinism: a National User‐Satisfaction Survey, UK</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2025</year>. doi:<pub-id pub-id-type="doi">10.1210/clinem/dgaf313</pub-id>
+<pub-id pub-id-type="pmcid">PMC12712966</pub-id><pub-id pub-id-type="pmid">40418653</pub-id></mixed-citation></ref><ref id="dom70254-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="dom70254-cit-0020">
+<collab collab-type="authors">Juvenile Diabetes Research Foundation Continuous Glucose Monitoring Study Group</collab>
+. <article-title>Validation of measures of satisfaction with and impact of continuous and conventional glucose monitoring</article-title>. <source>Diabetes Technol Ther</source>. <year>2010</year>;<volume>12</volume>:<fpage>679</fpage>‐<lpage>684</lpage>. doi:<pub-id pub-id-type="doi">10.1089/dia.2010.0015</pub-id>
+<pub-id pub-id-type="pmid">20799388</pub-id>
+<pub-id pub-id-type="pmcid">PMC3045572</pub-id></mixed-citation></ref><ref id="dom70254-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="dom70254-cit-0021">
+<string-name name-style="western">
+<surname>Cappon</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sparacino</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Facchinetti</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>AGATA: a toolbox for automated glucose data analysis</article-title>. <source>J Diabetes Sci Technol</source>. <year>2024</year>;<volume>18</volume>:<fpage>1109</fpage>‐<lpage>1121</lpage>. doi:<pub-id pub-id-type="doi">10.1177/19322968221147570</pub-id>
+<pub-id pub-id-type="pmid">36602030</pub-id>
+<pub-id pub-id-type="pmcid">PMC11418538</pub-id></mixed-citation></ref><ref id="dom70254-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="dom70254-cit-0022">
+<string-name name-style="western">
+<surname>Battelino</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alexander</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amiel</surname>
+<given-names>SA</given-names>
+</string-name>, et al. <article-title>Continuous glucose monitoring and metrics for clinical trials: an international consensus statement</article-title>. <source>Lancet Diabetes Endocrinol</source>. <year>2023</year>;<volume>11</volume>:<fpage>42</fpage>‐<lpage>57</lpage>. doi:<pub-id pub-id-type="doi">10.1016/S2213-8587(22)00319-9</pub-id>
+<pub-id pub-id-type="pmid">36493795</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="dom70254-cit-0023">
+<string-name name-style="western">
+<surname>Norris</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seaton</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manktelow</surname>
+<given-names>BN</given-names>
+</string-name>, et al. <article-title>Updated birth weight centiles for England and Wales</article-title>. <source>Arch Dis Child Fetal Neonatal Ed</source>. <year>2018</year>;<volume>103</volume>:<fpage>F577</fpage>‐<lpage>F582</lpage>. doi:<pub-id pub-id-type="doi">10.1136/archdischild-2017-313452</pub-id>
+<pub-id pub-id-type="pmid">29217694</pub-id>
+<pub-id pub-id-type="pmcid">PMC6278652</pub-id></mixed-citation></ref><ref id="dom70254-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="dom70254-cit-0024">
+<string-name name-style="western">
+<surname>Kestila</surname>
+<given-names>KK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ekblad</surname>
+<given-names>UU</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ronnemaa</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Continuous glucose monitoring versus self‐monitoring of blood glucose in the treatment of gestational diabetes mellitus</article-title>. <source>Diabetes Res Clin Pract</source>. <year>2007</year>;<volume>77</volume>:<fpage>174</fpage>‐<lpage>179</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.diabres.2006.12.012</pub-id>
+<pub-id pub-id-type="pmid">17234297</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="dom70254-cit-0025">
+<string-name name-style="western">
+<surname>Cheah</surname>
+<given-names>IGS</given-names>
+</string-name>. <article-title>Economic assessment of neonatal intensive care</article-title>. <source>Transl Pediatr</source>. <year>2019</year>;<volume>8</volume>:<fpage>246</fpage>‐<lpage>256</lpage>. doi:<pub-id pub-id-type="doi">10.21037/tp.2019.07.03</pub-id>
+<pub-id pub-id-type="pmid">31413958</pub-id>
+<pub-id pub-id-type="pmcid">PMC6675687</pub-id></mixed-citation></ref><ref id="dom70254-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="dom70254-cit-0026">
+<string-name name-style="western">
+<surname>Balaji</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hannah</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Popova</surname>
+<given-names>PV</given-names>
+</string-name>, et al. <article-title>The use of continuous glucose monitoring in comparison to self‐monitoring of blood glucose in gestational diabetes: a systematic review</article-title>. <source>J Diabetes Sci Technol</source>. <year>2025</year>;<elocation-id>19322968251357873</elocation-id>. doi:<pub-id pub-id-type="doi">10.1177/19322968251357873</pub-id>
+<pub-id pub-id-type="pmid">40698417</pub-id>
+<pub-id pub-id-type="pmcid">PMC12286989</pub-id></mixed-citation></ref><ref id="dom70254-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="dom70254-cit-0027">
+<string-name name-style="western">
+<surname>Law</surname>
+<given-names>GR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ellison</surname>
+<given-names>GT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Secher</surname>
+<given-names>AL</given-names>
+</string-name>, et al. <article-title>Analysis of continuous glucose monitoring in pregnant women with diabetes: distinct temporal patterns of glucose associated with large‐for‐gestational‐age infants</article-title>. <source>Diabetes Care</source>. <year>2015</year>;<volume>38</volume>:<fpage>1319</fpage>‐<lpage>1325</lpage>. doi:<pub-id pub-id-type="doi">10.2337/dc15-0070</pub-id>
+<pub-id pub-id-type="pmid">25906785</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="dom70254-cit-0028">
+<string-name name-style="western">
+<surname>Scholl</surname>
+<given-names>TO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sowers</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lenders</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Maternal glucose concentration influences fetal growth, gestation, and pregnancy complications</article-title>. <source>Am J Epidemiol</source>. <year>2001</year>;<volume>154</volume>:<fpage>514</fpage>‐<lpage>520</lpage>. doi:<pub-id pub-id-type="doi">10.1093/aje/154.6.514</pub-id>
+<pub-id pub-id-type="pmid">11549556</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="dom70254-cit-0029">
+<string-name name-style="western">
+<surname>Taslimi</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Navabi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Acosta</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Helmer</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>El‐Sayed</surname>
+<given-names>YY</given-names>
+</string-name>. <article-title>Concealed maternal blood glucose excursions correlate with birth weight centile</article-title>. <source>J Diabetes Sci Technol</source>. <year>2008</year>;<volume>2</volume>:<fpage>456</fpage>‐<lpage>460</lpage>. doi:<pub-id pub-id-type="doi">10.1177/193229680800200315</pub-id>
+<pub-id pub-id-type="pmid">19885210</pub-id>
+<pub-id pub-id-type="pmcid">PMC2769734</pub-id></mixed-citation></ref><ref id="dom70254-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="dom70254-cit-0030">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yogev</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ben‐Haroush</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jovanovic</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hod</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillip</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Continuous glucose monitoring for the evaluation and improved control of gestational diabetes mellitus</article-title>. <source>J Matern Fetal Neonatal Med</source>. <year>2003</year>;<volume>14</volume>:<fpage>256</fpage>‐<lpage>260</lpage>. doi:<pub-id pub-id-type="doi">10.1080/jmf.14.4.256.260</pub-id>
+<pub-id pub-id-type="pmid">14738172</pub-id>
+</mixed-citation></ref><ref id="dom70254-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="dom70254-cit-0031">
+<string-name name-style="western">
+<surname>McLachlan</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jenkins</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Neal</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>The role of continuous glucose monitoring in clinical decision‐making in diabetes in pregnancy</article-title>. <source>Aust N Z J Obstet Gynaecol</source>. <year>2007</year>;<volume>47</volume>:<fpage>186</fpage>‐<lpage>190</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1479-828X.2007.00716.x</pub-id>
+<pub-id pub-id-type="pmid">17550484</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>
